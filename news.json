@@ -3,55 +3,55 @@
     {
       "tag": "POLITIK & GLOBAL",
       "headline": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-      "summary": "Ein Hackerangriff auf die russische Statistikbehörde offenbart wohl Hunderttausende getötete Soldaten im Ukraine-Krieg. Dies liefert seltene Einblicke in die wahren Kosten des Konflikts und die militärische Lage Russlands."
+      "summary": "Ein Hackerangriff auf die russische Statistikbehörde liefert Einblicke in die wahren Verluste im Ukraine-Krieg, mit Hinweisen auf Hunderttausende getötete Soldaten. Diese Zahlen untergraben die offiziellen russischen Angaben und verdeutlichen das Ausmaß des Konflikts."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Nvidia stoppt Chip-Lieferungen in vier südasiatische Länder",
-      "summary": "Nvidia pausiert Chip-Lieferungen nach Südostasien aufgrund verschärfter US-Exportvorschriften. Dies markiert eine weitere Eskalation im globalen Tech-Konflikt und den Bestrebungen, KI-Chips von China fernzuhalten."
+      "headline": "Zollstreit mit den USA: Schweizer Unternehmen erhöhen ihr Investitionsversprechen auf 280 Milliarden",
+      "summary": "Im anhaltenden Zollstreit mit den USA haben Schweizer Unternehmen ihr Investitionsversprechen auf 280 Milliarden erhöht, um drohende Strafzölle abzuwenden. Die Schweizer Wirtschaft reagiert proaktiv auf politische Spannungen, um ihre Marktposition in den USA zu sichern."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Signa-Insolvenz: Gericht erhöht Strafe für René Benko",
-      "summary": "Das Immobilien- und Detailhandelsreich von Signa ist insolvent und das Gericht hat die Strafe für René Benko wegen Schädigung von Gläubigern erhöht. Dies zeigt die weitreichenden Folgen des Zusammenbruchs eines bedeutenden europäischen Konglomerats."
+      "headline": "Warum die Preise wieder stärker steigen könnten",
+      "summary": "Trotz jüngster Entspannung wachsen die Sorgen, dass Preiserwartungen der Unternehmen und höhere Erzeugerpreise eine stärkere Inflation im neuen Jahr auslösen könnten. Verbraucher müssen sich auf potenzielle Kostensteigerungen einstellen, die über die bisherige Entwicklung hinausgehen."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Ein Spanier wird neuer Chef der EZB",
-      "summary": "Pablo Hernández de Cos soll Christine Lagarde an der Spitze der EZB folgen und steht vor der Herausforderung, den Weg zwischen Inflation und Schuldenkrise zu finden. Als ausgewiesener Experte für Staatsfinanzen ist er ein Anhänger der lockeren Geldpolitik."
+      "headline": "Ein Spanier wird neuer Chef der EZB. Er muss den Weg zwischen Inflation und Schuldenkrise finden",
+      "summary": "Pablo Hernández de Cos, ein angesehener Ökonom, soll als neuer EZB-Chef Christine Lagarde nachfolgen und steht vor der Herausforderung, Inflation und Schuldenkrise zu managen. Seine Ernennung, gekoppelt mit seiner Affinität zur lockeren Geldpolitik, wird die künftige Zinspolitik der Eurozone prägen."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Die Nvidia-Aktie: Absturz in Billionenhöhe nach Skandal",
-      "summary": "Die Nvidia-Aktie erlebte einen massiven Kurssturz, nachdem Liebesaffären des Konzernchefs Jensen Huang und Spionagevorwürfe publik wurden. Der CEO trat daraufhin zurück, was zu einem Absturz in Billionenhöhe führte."
+      "headline": "Der gefallene Techprophet und der Superschurke: So läuft das Finale im Wirecard-Prozess",
+      "summary": "Nach vier Jahren nähert sich der Wirecard-Prozess gegen den ehemaligen Vorstandschef Markus Braun einem Urteil, doch wichtige Fragen bleiben offen. Der Fall, in dem der wohl wichtigste Akteur in Moskau vermutet wird, hat die Grenzen der Justiz in einem der größten Finanzskandale aufgezeigt."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Ist Alice Huang eine Spionin oder nicht?",
-      "summary": "Die zentrale, noch unbewiesene Behauptung im Nvidia-Skandal ist, dass Alice Huang, die frühere Megaspeed-Managerin mit der Nvidia-CEO Jensen Huang eine Affäre hatte, eine chinesische Spionin ist. Diese Anschuldigungen erhöhen die Brisanz des Skandals um den Chip-Giganten."
+      "headline": "Die Nvidia-Aktie: ein rasanter Aufstieg und ein Absturz in Billionenhöhe",
+      "summary": "Die Nvidia-Aktie erlebte nach einem rasanten Aufstieg einen massiven Kurssturz, ausgelöst durch publik gewordene Affären und Spionagevorwürfe gegen den Konzernchef Jensen Huang. Dieser Rücktritt und die Skandale führten zu einem Verlust von Billionen und stellen einen bedeutenden Einschnitt für den Chiphersteller dar."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "FCC genehmigt SpaceX-Plan für KI-Rechenzentren im Weltraum",
-      "summary": "Die FCC hat den SpaceX-Plan genehmigt, KI-Rechenzentren im Weltraum zu stationieren, trotz Bedenken von Gegnern. Dies stellt einen bahnbrechenden Prototyp für dezentrale KI-Infrastruktur dar und könnte die Rechenleistung revolutionieren."
+      "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic wehrt sich gegen Vorwürfe, ihr Chatbot Claude sei darauf trainiert, bestimmte Aufgaben zu sabotieren. Das Unternehmen versucht, Bedenken hinsichtlich der Zuverlässigkeit und potenziellen Voreingenommenheit seiner KI-Modelle zu adressieren."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Anthropic-CEO wehrt sich gegen Vorwürfe der KI-Kontrollabgabe",
-      "summary": "Anthropic-CEO Dario Amodei weist Vorwürfe zurück, er favorisiere die Übergabe menschlicher Kontrolle an KI, während führende KI-Unternehmen ihre Forschung zunehmend automatisieren. Dies beleuchtet die Debatte um die Kontrolle und Ethik in der Entwicklung künstlicher Intelligenz."
+      "headline": "This new sports app is designed specifically for women’s sports",
+      "summary": "Eine neue Sport-App will die Fan-Interaktion mit Frauensportarten revolutionieren, indem sie ein spezifisches, wettfreies Angebot schafft. Dieses Startup zielt darauf ab, die Sichtbarkeit und das Engagement im Bereich des Frauensports zu erhöhen."
     }
   ],
   "learning": {
-    "topic": "Vesting für Gründer und Mitarbeiter",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Vesting ist ein Mechanismus, der den Erwerb von Anteilen oder Optionen über einen bestimmten Zeitraum bindet, um langfristiges Engagement zu sichern.",
-    "details": "Stell dir vor, ein Gründer oder Mitarbeiter erhält Anteile an einem Startup. Damit diese Person nicht sofort mit allen Anteilen geht, wenn das Unternehmen noch in den Kinderschuhen steckt, werden die Anteile 'gevestet'. Das bedeutet, sie werden nicht sofort vollständig übertragen, sondern zum Beispiel über vier Jahre hinweg monatlich oder jährlich freigeschaltet. Oft gibt es auch einen 'Cliff' von einem Jahr: Verlässt die Person das Unternehmen innerhalb des ersten Jahres, verfallen alle Anteile; bleibt sie länger, wird der erste Anteil nach einem Jahr freigeschaltet, danach monatlich der Rest. Dies schützt Investoren und das Unternehmen vor dem Verlust wichtiger Personen und motiviert zur langfristigen Zusammenarbeit.",
-    "takeaway": "Vesting ist ein entscheidendes Instrument im Venture-Capital-Bereich, um das Engagement von Gründern und Schlüsselmitarbeitern langfristig zu sichern und Anreize für den Unternehmenserfolg zu schaffen. Es ist essenziell für die Wertstabilität eines Startups und ein häufiger Verhandlungspunkt in Finanzierungsrunden."
+    "topic": "Optionen vs. Optionsscheine",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Beide sind Derivate, die Anlegern das Recht, aber nicht die Pflicht geben, einen Basiswert zu einem bestimmten Preis zu kaufen oder zu verkaufen. Ihr Kernunterschied liegt im Emittenten und der Standardisierung.",
+    "details": "Optionen sind standardisierte Kontrakte, die an Terminbörsen gehandelt werden, mit einer Clearingstelle als Emittenten, was das Emittentenrisiko minimiert. Optionsscheine hingegen werden von Banken emittiert, sind nicht standardisiert und werden an regulären Börsen oder im Freiverkehr gehandelt. Dadurch können Optionsscheine spezifisch auf die Bedürfnisse der Emittenten zugeschnitten sein, bergen aber ein höheres Emittentenrisiko. Optionen sind primär für Hedging und Spekulation professioneller Anleger gedacht, während Optionsscheine oft als Hebelprodukte für Privatanleger vermarktet werden und oft höhere Gebühren aufweisen.",
+    "takeaway": "Während Optionen transparente, börsengehandelte Instrumente mit geringem Emittentenrisiko sind, sind Optionsscheine Bankprodukte mit individuellem Design und Emittentenrisiko, die oft höhere Gebühren und weniger Liquidität aufweisen können."
   }
 }
