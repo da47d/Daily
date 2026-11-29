@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-      "summary": "Russland hat erneut ukrainische Regionen angegriffen und zivile Opfer gefordert. Gleichzeitig meldet der Kreml ukrainische Drohnenangriffe auf russisches Territorium, insbesondere im Raum Moskau."
+      "headline": "Spaniens Wahl: Sánchez räumt Niederlage ein",
+      "summary": "Bei der vorgezogenen Parlamentswahl in Spanien hat Ministerpräsident Sánchez seine Niederlage eingeräumt, während die konservative Volkspartei klar in Führung liegt. Dies deutet auf einen möglichen Regierungswechsel hin, der von einer Koalition mit einem rechten Partner abhängen könnte."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-      "summary": "Die Washington Post berichtet, dass der Iran den Satellitendienst Starlink von SpaceX-Chef Elon Musk für Angriffe auf US-Truppen genutzt haben soll. Dies wirft Fragen bezüglich der Nutzung von ziviler Technologie durch Kriegsparteien auf."
+      "headline": "Israel: Keine Einigung bei Regierungsbildung",
+      "summary": "Die Bemühungen um eine Einheitsregierung in Israel stagnieren, da Oppositionsführer Eisenkot und Premier Netanjahu ihre Gespräche ohne Ergebnis beendeten. Ein geplantes Folgetreffen wurde abgesagt, was die politische Unsicherheit in der Region erhöht."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Die UBS muss sich darauf einstellen, mehr Kapital vorzuhalten: Provoziert die Politik dadurch ihren Wegzug aus der Schweiz?",
-      "summary": "Der Schweizer Nationalrat hat strenge Kapitalvorgaben für Großbanken übernommen, was die UBS zu Überlegungen über einen möglichen Wegzug bewegen könnte. Ein solcher Schritt würde jedoch das Risiko bergen, wichtige Kunden zu verlieren."
+      "headline": "Schweizer Immobilien: Attraktive Vororte und Ferienobjekte",
+      "summary": "Angesichts hoher Preise in Städten boomen Schweizer Vororte und Agglomerationen als Wohnorte für Familien und Investoren. Auch Ferienimmobilien erfahren durch Home-Office und vermögende Pensionäre eine starke Nachfrage und Preissteigerung."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Signa-Insolvenz: Gericht erhöht Strafe für René Benko wegen Schädigung von Gläubigern auf 36 Monate",
-      "summary": "Im Zuge der Signa-Insolvenz wurde die Strafe für René Benko wegen Gläubigerschädigung auf 36 Monate erhöht, während sein Immobilien- und Detailhandelsreich zusammenbricht. Dies verdeutlicht die weitreichenden Konsequenzen für den insolventen Konzern und seine Stakeholder."
+      "headline": "Schweizer Immobilien: Investoren setzen auf Umland statt Stadt",
+      "summary": "Ökonomen fordern ein Umdenken bei Immobilieninvestitionen in der Schweiz, da Höchstpreise in Städten oft nur wenig Ertrag abwerfen. Kluge Investoren sollten sich auf die Chancen in den Vororten konzentrieren, wo sich attraktivere Renditen erzielen lassen."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Achtung, jetzt hackt die KI",
-      "summary": "Die Schweiz meldet erste bestätigte Fälle von Hacking-Angriffen, die von Agenten der künstlichen Intelligenz durchgeführt wurden. Erfolgreiche Angriffe wurden unter anderem an der Tessiner Universität verzeichnet."
+      "headline": "Starlink im Konflikt: Iran-Nutzung gegen US-Truppen bestritten",
+      "summary": "Ein Medienbericht der Washington Post legte nahe, dass Iran den Satellitendienst Starlink für Angriffe auf US-Truppen genutzt haben könnte. SpaceX-Chef Elon Musk dementierte dies umgehend und zeigte sich verärgert über die Anschuldigung."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "FCC approves SpaceX plan to put AI data centers in space",
-      "summary": "Die FCC hat den Plänen von SpaceX zugestimmt, KI-Rechenzentren im Weltraum zu stationieren, trotz Bedenken von Gegnern. Die Behörde wies Einwände bezüglich potenzieller Bedrohungen für die wissenschaftliche Forschung zurück, da diese außerhalb ihrer Zuständigkeit lägen."
+      "headline": "OpenAI verklagt Apple wegen 'unrechtmäßiger Druckausübung'",
+      "summary": "Nach einer Klage von Apple hat OpenAI mit einer eigenen Gegenklage reagiert. Das Unternehmen wirft Apple vor, 'unrechtmäßig Druck auf Anbieter' auszuüben, was einen neuen juristischen Streit zwischen den Tech-Giganten markiert."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "«Nico ist einer der cleversten Menschen, die ich kenne»: Der steile Aufstieg von Jensen Huangs Schwiegersohn aus Silvaplana",
-      "summary": "Nico Caprez, Schwiegersohn des Nvidia-CEOs Jensen Huang, hat einen rasanten Aufstieg in der KI-Branche hingelegt und treibt Nvidias Revolution mit voran. Innerhalb von sechs Jahren entwickelte er sich von einem Praktikanten zu einer zentralen Figur in der AI-Entwicklung."
+      "headline": "Neue Wearables: Tech am menschlichen Körper",
+      "summary": "Startups erforschen die nächste Grenze tragbarer Technologie, indem sie Elektronik direkt auf das menschliche Auge und die Haut bringen. Beispiele sind intelligente Kontaktlinsen und smarte Verbände, die neue Anwendungsfelder eröffnen."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Der CEO von Sakana AI betont, dass die selbstentwickelten KI-Modelle des Unternehmens nicht nur Japans nationale Sicherheit stärken sollen. Sakana AI strebt an, mit diesen Modellen die industrielle Wettbewerbsfähigkeit Japans signifikant zu verbessern."
+      "headline": "Indisches Startup Rocket stellt Betrieb ein",
+      "summary": "Das indische Startup Rocket, das von Accel und Salesforce Ventures unterstützt wurde, muss nach der Absage einer geplanten Finanzierungsrunde schließen. Es hatte nur noch wenige Monate Liquidität zur Verfügung, was die Schwierigkeiten im aktuellen Funding-Klima unterstreicht."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Pre-Money-Bewertung eines Startups ist sein Wert vor einer neuen Finanzierungsrunde, während die Post-Money-Bewertung den Wert des Unternehmens nach dieser Kapitalerhöhung widerspiegelt. Die Differenz zwischen beiden ist der Betrag des neu investierten Kapitals.",
-    "details": "Wenn ein Investor in ein Startup investiert, bekommt er dafür im Gegenzug Anteile am Unternehmen. Die Pre-Money-Bewertung ist entscheidend, um den Anteil des Investors zu berechnen: Sie legt fest, wie viele Anteile der Investor für sein Geld bekommt, bevor das neue Kapital in das Unternehmen fließt und somit den Gesamtwert erhöht. Die Post-Money-Bewertung ergibt sich aus der Addition der Pre-Money-Bewertung und dem Investmentbetrag; sie ist der Unternehmenswert direkt nach Abschluss der Finanzierungsrunde und zeigt, wie viel das gesamte Unternehmen nach der frischen Kapitalzufuhr wert ist. Dies ist wichtig für alle Beteiligten, da es die prozentuale Beteiligung der Gründer und bestehenden Investoren nach der Runde bestimmt und die Grundlage für zukünftige Finanzierungsrunden bildet.",
-    "takeaway": "Das Verständnis von Pre- und Post-Money ist entscheidend, um den tatsächlichen Wertzuwachs nach einer Finanzierungsrunde zu erkennen und die Verwässerung der Anteile bestehender Gesellschafter korrekt zu beurteilen. Es ist eine Kernkonzeptualisierung in der Startup-Finanzierung und bei VC-Deals."
+    "topic": "Strategischer vs. Finanzieller Käufer im M&A",
+    "category": "Finanz-Dechiffrierung",
+    "concept": "Bei Unternehmenstransaktionen gibt es zwei Hauptarten von Käufern: strategische, die Synergien suchen, und finanzielle, die auf reine Rendite aus sind.",
+    "details": "Ein strategischer Käufer ist typischerweise ein Unternehmen aus derselben oder einer komplementären Branche, das durch den Kauf des Zielunternehmens operative Vorteile wie Marktanteilserhöhung, Kosteneinsparungen oder Zugang zu neuen Technologien realisieren will. Ihr Fokus liegt auf der Integration und der langfristigen Wertsteigerung durch Synergien. Ein finanzieller Käufer hingegen ist meist eine Private-Equity-Firma oder ein Investmentfonds, dessen primäres Ziel die Maximierung der finanziellen Rendite ist. Sie kaufen Unternehmen, optimieren deren Betriebsabläufe, oft durch Restrukturierung oder Effizienzsteigerung, und verkaufen sie nach einigen Jahren mit Gewinn weiter. Sie sind weniger an operativen Synergien interessiert als an der finanziellen Hebelwirkung und dem Wiederverkaufswert.",
+    "takeaway": "Das Verständnis des Käufertyps ist entscheidend, da es die Bewertungsansätze, die Integrationsstrategie und die langfristigen Aussichten des Zielunternehmens maßgeblich beeinflusst."
   }
 }
