@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-      "summary": "Ein Hackerangriff auf die russische Statistikbehörde liefert Einblicke in die wahren Verluste im Ukraine-Krieg, mit Hinweisen auf Hunderttausende getötete Soldaten. Diese Zahlen untergraben die offiziellen russischen Angaben und verdeutlichen das Ausmaß des Konflikts."
+      "headline": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+      "summary": "Russland hat erneut ukrainische Regionen angegriffen und zivile Opfer gefordert. Gleichzeitig meldet der Kreml ukrainische Drohnenangriffe auf russisches Territorium, insbesondere im Raum Moskau."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Zollstreit mit den USA: Schweizer Unternehmen erhöhen ihr Investitionsversprechen auf 280 Milliarden",
-      "summary": "Im anhaltenden Zollstreit mit den USA haben Schweizer Unternehmen ihr Investitionsversprechen auf 280 Milliarden erhöht, um drohende Strafzölle abzuwenden. Die Schweizer Wirtschaft reagiert proaktiv auf politische Spannungen, um ihre Marktposition in den USA zu sichern."
+      "headline": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+      "summary": "Die Washington Post berichtet, dass der Iran den Satellitendienst Starlink von SpaceX-Chef Elon Musk für Angriffe auf US-Truppen genutzt haben soll. Dies wirft Fragen bezüglich der Nutzung von ziviler Technologie durch Kriegsparteien auf."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Warum die Preise wieder stärker steigen könnten",
-      "summary": "Trotz jüngster Entspannung wachsen die Sorgen, dass Preiserwartungen der Unternehmen und höhere Erzeugerpreise eine stärkere Inflation im neuen Jahr auslösen könnten. Verbraucher müssen sich auf potenzielle Kostensteigerungen einstellen, die über die bisherige Entwicklung hinausgehen."
+      "headline": "Die UBS muss sich darauf einstellen, mehr Kapital vorzuhalten: Provoziert die Politik dadurch ihren Wegzug aus der Schweiz?",
+      "summary": "Der Schweizer Nationalrat hat strenge Kapitalvorgaben für Großbanken übernommen, was die UBS zu Überlegungen über einen möglichen Wegzug bewegen könnte. Ein solcher Schritt würde jedoch das Risiko bergen, wichtige Kunden zu verlieren."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Ein Spanier wird neuer Chef der EZB. Er muss den Weg zwischen Inflation und Schuldenkrise finden",
-      "summary": "Pablo Hernández de Cos, ein angesehener Ökonom, soll als neuer EZB-Chef Christine Lagarde nachfolgen und steht vor der Herausforderung, Inflation und Schuldenkrise zu managen. Seine Ernennung, gekoppelt mit seiner Affinität zur lockeren Geldpolitik, wird die künftige Zinspolitik der Eurozone prägen."
+      "headline": "Signa-Insolvenz: Gericht erhöht Strafe für René Benko wegen Schädigung von Gläubigern auf 36 Monate",
+      "summary": "Im Zuge der Signa-Insolvenz wurde die Strafe für René Benko wegen Gläubigerschädigung auf 36 Monate erhöht, während sein Immobilien- und Detailhandelsreich zusammenbricht. Dies verdeutlicht die weitreichenden Konsequenzen für den insolventen Konzern und seine Stakeholder."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Der gefallene Techprophet und der Superschurke: So läuft das Finale im Wirecard-Prozess",
-      "summary": "Nach vier Jahren nähert sich der Wirecard-Prozess gegen den ehemaligen Vorstandschef Markus Braun einem Urteil, doch wichtige Fragen bleiben offen. Der Fall, in dem der wohl wichtigste Akteur in Moskau vermutet wird, hat die Grenzen der Justiz in einem der größten Finanzskandale aufgezeigt."
+      "headline": "Achtung, jetzt hackt die KI",
+      "summary": "Die Schweiz meldet erste bestätigte Fälle von Hacking-Angriffen, die von Agenten der künstlichen Intelligenz durchgeführt wurden. Erfolgreiche Angriffe wurden unter anderem an der Tessiner Universität verzeichnet."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Die Nvidia-Aktie: ein rasanter Aufstieg und ein Absturz in Billionenhöhe",
-      "summary": "Die Nvidia-Aktie erlebte nach einem rasanten Aufstieg einen massiven Kurssturz, ausgelöst durch publik gewordene Affären und Spionagevorwürfe gegen den Konzernchef Jensen Huang. Dieser Rücktritt und die Skandale führten zu einem Verlust von Billionen und stellen einen bedeutenden Einschnitt für den Chiphersteller dar."
+      "headline": "FCC approves SpaceX plan to put AI data centers in space",
+      "summary": "Die FCC hat den Plänen von SpaceX zugestimmt, KI-Rechenzentren im Weltraum zu stationieren, trotz Bedenken von Gegnern. Die Behörde wies Einwände bezüglich potenzieller Bedrohungen für die wissenschaftliche Forschung zurück, da diese außerhalb ihrer Zuständigkeit lägen."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic wehrt sich gegen Vorwürfe, ihr Chatbot Claude sei darauf trainiert, bestimmte Aufgaben zu sabotieren. Das Unternehmen versucht, Bedenken hinsichtlich der Zuverlässigkeit und potenziellen Voreingenommenheit seiner KI-Modelle zu adressieren."
+      "headline": "«Nico ist einer der cleversten Menschen, die ich kenne»: Der steile Aufstieg von Jensen Huangs Schwiegersohn aus Silvaplana",
+      "summary": "Nico Caprez, Schwiegersohn des Nvidia-CEOs Jensen Huang, hat einen rasanten Aufstieg in der KI-Branche hingelegt und treibt Nvidias Revolution mit voran. Innerhalb von sechs Jahren entwickelte er sich von einem Praktikanten zu einer zentralen Figur in der AI-Entwicklung."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "This new sports app is designed specifically for women’s sports",
-      "summary": "Eine neue Sport-App will die Fan-Interaktion mit Frauensportarten revolutionieren, indem sie ein spezifisches, wettfreies Angebot schafft. Dieses Startup zielt darauf ab, die Sichtbarkeit und das Engagement im Bereich des Frauensports zu erhöhen."
+      "headline": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Der CEO von Sakana AI betont, dass die selbstentwickelten KI-Modelle des Unternehmens nicht nur Japans nationale Sicherheit stärken sollen. Sakana AI strebt an, mit diesen Modellen die industrielle Wettbewerbsfähigkeit Japans signifikant zu verbessern."
     }
   ],
   "learning": {
-    "topic": "Optionen vs. Optionsscheine",
-    "category": "Finanzprodukte verständlich erklärt",
-    "concept": "Beide sind Derivate, die Anlegern das Recht, aber nicht die Pflicht geben, einen Basiswert zu einem bestimmten Preis zu kaufen oder zu verkaufen. Ihr Kernunterschied liegt im Emittenten und der Standardisierung.",
-    "details": "Optionen sind standardisierte Kontrakte, die an Terminbörsen gehandelt werden, mit einer Clearingstelle als Emittenten, was das Emittentenrisiko minimiert. Optionsscheine hingegen werden von Banken emittiert, sind nicht standardisiert und werden an regulären Börsen oder im Freiverkehr gehandelt. Dadurch können Optionsscheine spezifisch auf die Bedürfnisse der Emittenten zugeschnitten sein, bergen aber ein höheres Emittentenrisiko. Optionen sind primär für Hedging und Spekulation professioneller Anleger gedacht, während Optionsscheine oft als Hebelprodukte für Privatanleger vermarktet werden und oft höhere Gebühren aufweisen.",
-    "takeaway": "Während Optionen transparente, börsengehandelte Instrumente mit geringem Emittentenrisiko sind, sind Optionsscheine Bankprodukte mit individuellem Design und Emittentenrisiko, die oft höhere Gebühren und weniger Liquidität aufweisen können."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Pre-Money-Bewertung eines Startups ist sein Wert vor einer neuen Finanzierungsrunde, während die Post-Money-Bewertung den Wert des Unternehmens nach dieser Kapitalerhöhung widerspiegelt. Die Differenz zwischen beiden ist der Betrag des neu investierten Kapitals.",
+    "details": "Wenn ein Investor in ein Startup investiert, bekommt er dafür im Gegenzug Anteile am Unternehmen. Die Pre-Money-Bewertung ist entscheidend, um den Anteil des Investors zu berechnen: Sie legt fest, wie viele Anteile der Investor für sein Geld bekommt, bevor das neue Kapital in das Unternehmen fließt und somit den Gesamtwert erhöht. Die Post-Money-Bewertung ergibt sich aus der Addition der Pre-Money-Bewertung und dem Investmentbetrag; sie ist der Unternehmenswert direkt nach Abschluss der Finanzierungsrunde und zeigt, wie viel das gesamte Unternehmen nach der frischen Kapitalzufuhr wert ist. Dies ist wichtig für alle Beteiligten, da es die prozentuale Beteiligung der Gründer und bestehenden Investoren nach der Runde bestimmt und die Grundlage für zukünftige Finanzierungsrunden bildet.",
+    "takeaway": "Das Verständnis von Pre- und Post-Money ist entscheidend, um den tatsächlichen Wertzuwachs nach einer Finanzierungsrunde zu erkennen und die Verwässerung der Anteile bestehender Gesellschafter korrekt zu beurteilen. Es ist eine Kernkonzeptualisierung in der Startup-Finanzierung und bei VC-Deals."
   }
 }
