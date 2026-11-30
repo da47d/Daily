@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Spaniens Wahl: Sánchez räumt Niederlage ein",
-      "summary": "Bei der vorgezogenen Parlamentswahl in Spanien hat Ministerpräsident Sánchez seine Niederlage eingeräumt, während die konservative Volkspartei klar in Führung liegt. Dies deutet auf einen möglichen Regierungswechsel hin, der von einer Koalition mit einem rechten Partner abhängen könnte."
+      "headline": "Ukraine im fünften Kriegswinter: Kiews Kraftwerke im Fokus",
+      "summary": "Die Ukraine bereitet sich auf den fünften Kriegswinter vor, nachdem Russlands Angriffe die wichtigsten Kraftwerke in Kiew mehr als 50 Mal getroffen haben. Die Behörden stehen vor großen Herausforderungen, um die Energieversorgung zu sichern."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Israel: Keine Einigung bei Regierungsbildung",
-      "summary": "Die Bemühungen um eine Einheitsregierung in Israel stagnieren, da Oppositionsführer Eisenkot und Premier Netanjahu ihre Gespräche ohne Ergebnis beendeten. Ein geplantes Folgetreffen wurde abgesagt, was die politische Unsicherheit in der Region erhöht."
+      "headline": "Schweden: Kristersson setzt Regierungsarbeit fort",
+      "summary": "Ulf Kristersson kann in Schweden trotz des zweiten Platzes seiner Partei bei der Parlamentswahl als Ministerpräsident einer neuen Minderheitsregierung weitermachen. Dies wurde durch den Wechsel der Zentrumspartei ermöglicht."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Schweizer Immobilien: Attraktive Vororte und Ferienobjekte",
-      "summary": "Angesichts hoher Preise in Städten boomen Schweizer Vororte und Agglomerationen als Wohnorte für Familien und Investoren. Auch Ferienimmobilien erfahren durch Home-Office und vermögende Pensionäre eine starke Nachfrage und Preissteigerung."
+      "headline": "DAX kann Plus nicht halten – Monat endet im Minus",
+      "summary": "Der DAX verabschiedet sich mit einem ruhigen Handelstag von einem spektakulären Börsenmonat, konnte jedoch sein anfängliches Plus nicht halten. Trotz weiter sinkender Inflation driftete der Leitindex leicht ins Minus."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Schweizer Immobilien: Investoren setzen auf Umland statt Stadt",
-      "summary": "Ökonomen fordern ein Umdenken bei Immobilieninvestitionen in der Schweiz, da Höchstpreise in Städten oft nur wenig Ertrag abwerfen. Kluge Investoren sollten sich auf die Chancen in den Vororten konzentrieren, wo sich attraktivere Renditen erzielen lassen."
+      "headline": "Brasilien ernennt Grossbanker zum Finanzminister",
+      "summary": "Brasiliens linker Präsident Lula überrascht die Finanzmärkte mit der Ernennung des Grossbankers Luiz Carlos Trabuco zum Finanzminister. Diese unerwartete Wahl soll die Staatsfinanzen sanieren und Vertrauen schaffen."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Starlink im Konflikt: Iran-Nutzung gegen US-Truppen bestritten",
-      "summary": "Ein Medienbericht der Washington Post legte nahe, dass Iran den Satellitendienst Starlink für Angriffe auf US-Truppen genutzt haben könnte. SpaceX-Chef Elon Musk dementierte dies umgehend und zeigte sich verärgert über die Anschuldigung."
+      "headline": "Warnung vor KI-Hacking in der Schweiz und UK",
+      "summary": "Die Schweiz meldet erste bestätigte Fälle von Hacking durch Künstliche Intelligenz-Agenten, unter anderem an der Tessiner Universität. Auch in Grossbritannien kam es zu einem «KI-gestützten» Cyberangriff auf das Sozialamt."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "OpenAI verklagt Apple wegen 'unrechtmäßiger Druckausübung'",
-      "summary": "Nach einer Klage von Apple hat OpenAI mit einer eigenen Gegenklage reagiert. Das Unternehmen wirft Apple vor, 'unrechtmäßig Druck auf Anbieter' auszuüben, was einen neuen juristischen Streit zwischen den Tech-Giganten markiert."
+      "headline": "Nvidia-Chef Huang muss sich im Spionagefall verantworten",
+      "summary": "Nvidia-Chef Jensen Huang wird sich nach Berichten über eine mutmassliche Affäre mit einer chinesischen Spionin vor dem Kongress verantworten müssen. Er trat bereits von seinem Posten zurück, nachdem weitere Liaisons publik wurden."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Neue Wearables: Tech am menschlichen Körper",
-      "summary": "Startups erforschen die nächste Grenze tragbarer Technologie, indem sie Elektronik direkt auf das menschliche Auge und die Haut bringen. Beispiele sind intelligente Kontaktlinsen und smarte Verbände, die neue Anwendungsfelder eröffnen."
+      "headline": "Next-Gen CPU-Startup Nuvacore erreicht 2,2 Mrd. USD Bewertung",
+      "summary": "Das erst acht Monate alte Startup Nuvacore, spezialisiert auf Next-Gen CPUs, hat in einer Series-A-Runde 200 Millionen US-Dollar eingesammelt. Damit erreicht es eine beeindruckende Bewertung von 2,2 Milliarden US-Dollar."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Indisches Startup Rocket stellt Betrieb ein",
-      "summary": "Das indische Startup Rocket, das von Accel und Salesforce Ventures unterstützt wurde, muss nach der Absage einer geplanten Finanzierungsrunde schließen. Es hatte nur noch wenige Monate Liquidität zur Verfügung, was die Schwierigkeiten im aktuellen Funding-Klima unterstreicht."
+      "headline": "KI-Startup prognostiziert Gebäudeeinstürze aus dem All",
+      "summary": "Das Startup Caelus Space nutzt Künstliche Intelligenz und Satellitenbilder, um winzige strukturelle Verschiebungen zu erkennen. So kann es frühzeitig vor potenziellen Gebäuden- und Brückeneinstürzen warnen."
     }
   ],
   "learning": {
-    "topic": "Strategischer vs. Finanzieller Käufer im M&A",
+    "topic": "Startup-Slang im VC-Bereich: ARR, Burn Rate & Churn",
     "category": "Finanz-Dechiffrierung",
-    "concept": "Bei Unternehmenstransaktionen gibt es zwei Hauptarten von Käufern: strategische, die Synergien suchen, und finanzielle, die auf reine Rendite aus sind.",
-    "details": "Ein strategischer Käufer ist typischerweise ein Unternehmen aus derselben oder einer komplementären Branche, das durch den Kauf des Zielunternehmens operative Vorteile wie Marktanteilserhöhung, Kosteneinsparungen oder Zugang zu neuen Technologien realisieren will. Ihr Fokus liegt auf der Integration und der langfristigen Wertsteigerung durch Synergien. Ein finanzieller Käufer hingegen ist meist eine Private-Equity-Firma oder ein Investmentfonds, dessen primäres Ziel die Maximierung der finanziellen Rendite ist. Sie kaufen Unternehmen, optimieren deren Betriebsabläufe, oft durch Restrukturierung oder Effizienzsteigerung, und verkaufen sie nach einigen Jahren mit Gewinn weiter. Sie sind weniger an operativen Synergien interessiert als an der finanziellen Hebelwirkung und dem Wiederverkaufswert.",
-    "takeaway": "Das Verständnis des Käufertyps ist entscheidend, da es die Bewertungsansätze, die Integrationsstrategie und die langfristigen Aussichten des Zielunternehmens maßgeblich beeinflusst."
+    "concept": "Diese Schlüsselmetriken helfen Venture Capitalists (VCs), die finanzielle Gesundheit, das Wachstumspotenzial und die Nachhaltigkeit von Startups zu bewerten.",
+    "details": "ARR (Annual Recurring Revenue) ist der jährlich wiederkehrende Umsatz, typischerweise aus Abonnements, und ein Indikator für die Planbarkeit der Einnahmen eines SaaS-Unternehmens. Die Burn Rate beziffert, wie schnell ein Startup seine liquiden Mittel pro Monat verbraucht; eine hohe Rate kann schnelles Wachstum bedeuten, aber auch Risiken aufzeigen. Churn (Kundenabwanderung) ist der Prozentsatz der Kunden oder des Umsatzes, der in einem bestimmten Zeitraum verloren geht, und ein entscheidender Faktor für die langfristige Skalierbarkeit.",
+    "takeaway": "Ein tiefes Verständnis dieser Kennzahlen ist für Finance-Studenten essenziell, um das Wachstum und die Risiken von Startups jenseits traditioneller Gewinnzahlen zu analysieren und in Investorengesprächen zu glänzen."
   }
 }
