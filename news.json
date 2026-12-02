@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Ukraine im fünften Kriegswinter: Kiews Kraftwerke im Fokus",
-      "summary": "Die Ukraine bereitet sich auf den fünften Kriegswinter vor, nachdem Russlands Angriffe die wichtigsten Kraftwerke in Kiew mehr als 50 Mal getroffen haben. Die Behörden stehen vor großen Herausforderungen, um die Energieversorgung zu sichern."
+      "headline": "Xi empfängt Kim in Peking",
+      "summary": "Nordkoreas Machthaber Kim Jong Un wurde in Peking mit militärischen Ehren empfangen, was als diplomatischer Erfolg für Nordkorea gilt. Das Treffen zwischen Kim und dem chinesischen Präsidenten Xi Jinping birgt auch strategische Interessen für China."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Schweden: Kristersson setzt Regierungsarbeit fort",
-      "summary": "Ulf Kristersson kann in Schweden trotz des zweiten Platzes seiner Partei bei der Parlamentswahl als Ministerpräsident einer neuen Minderheitsregierung weitermachen. Dies wurde durch den Wechsel der Zentrumspartei ermöglicht."
+      "headline": "US-Demokraten wählen Schumer zum Mehrheitsführer im Senat",
+      "summary": "Nach dem Sieg bei den Zwischenwahlen wählten die US-Demokraten Senator Schumer zum Mehrheitsführer im Senat. Dies markiert einen Erfolg der moderaten Kräfte innerhalb der Partei und festigt die politische Führung im Oberhaus."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "DAX kann Plus nicht halten – Monat endet im Minus",
-      "summary": "Der DAX verabschiedet sich mit einem ruhigen Handelstag von einem spektakulären Börsenmonat, konnte jedoch sein anfängliches Plus nicht halten. Trotz weiter sinkender Inflation driftete der Leitindex leicht ins Minus."
+      "headline": "Ford stellt Kölner Autoproduktion nach fast 100 Jahren ein",
+      "summary": "Ford beendet ab 2028 nach fast einem Jahrhundert die Autoproduktion in Köln, wodurch etwa 2.300 Stellen wegfallen. Diese Entscheidung ist ein schwerer Schlag für die Belegschaft und hat weitreichende Auswirkungen auf die Wirtschaftsregion Köln."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Brasilien ernennt Grossbanker zum Finanzminister",
-      "summary": "Brasiliens linker Präsident Lula überrascht die Finanzmärkte mit der Ernennung des Grossbankers Luiz Carlos Trabuco zum Finanzminister. Diese unerwartete Wahl soll die Staatsfinanzen sanieren und Vertrauen schaffen."
+      "headline": "Washington warnt US-Firmen vor schlechterem Geschäftsklima in China",
+      "summary": "Die USA warnen ihre Unternehmen vor einer drastischen Verschlechterung des Geschäftsklimas in China, bedingt durch neue Dekrete zur nationalen Sicherheit. Peking schränkt damit die Spielräume ausländischer Firmen durch Ausreiseverbote und Beschlagnahmungen ein."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Warnung vor KI-Hacking in der Schweiz und UK",
-      "summary": "Die Schweiz meldet erste bestätigte Fälle von Hacking durch Künstliche Intelligenz-Agenten, unter anderem an der Tessiner Universität. Auch in Grossbritannien kam es zu einem «KI-gestützten» Cyberangriff auf das Sozialamt."
+      "headline": "Nvidia-Chef Huang muss sich wegen Affäre vor Kongress verantworten",
+      "summary": "Nvidia-Chef Jensen Huang muss sich vor dem Kongress verantworten, nachdem er von seinem Posten zurücktrat und später wiederkehrte. Hintergrund ist eine mutmaßliche Affäre mit einer chinesischen Spionin, die weitreichende Diskussionen ausgelöst hat."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia-Chef Huang muss sich im Spionagefall verantworten",
-      "summary": "Nvidia-Chef Jensen Huang wird sich nach Berichten über eine mutmassliche Affäre mit einer chinesischen Spionin vor dem Kongress verantworten müssen. Er trat bereits von seinem Posten zurück, nachdem weitere Liaisons publik wurden."
+      "headline": "Meta’s Muse Charm ist offiziell auf dem Markt",
+      "summary": "Metas neue KI-Wearables namens „Muse Charm“ sind offiziell auf dem Markt erhältlich. Die High-Tech-Geräte gehören zu den teureren Weihnachtsgeschenken dieses Jahres."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Next-Gen CPU-Startup Nuvacore erreicht 2,2 Mrd. USD Bewertung",
-      "summary": "Das erst acht Monate alte Startup Nuvacore, spezialisiert auf Next-Gen CPUs, hat in einer Series-A-Runde 200 Millionen US-Dollar eingesammelt. Damit erreicht es eine beeindruckende Bewertung von 2,2 Milliarden US-Dollar."
+      "headline": "AI data startup Eon raises $250M at $7B valuation",
+      "summary": "Das KI-Daten-Startup Eon hat eine Finanzierungsrunde über 250 Millionen Dollar abgeschlossen und erreicht damit eine Bewertung von 7 Milliarden Dollar. Dies unterstreicht das enorme Wachstum des Unternehmens innerhalb eines Jahres von zuvor 4 Milliarden Dollar."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "KI-Startup prognostiziert Gebäudeeinstürze aus dem All",
-      "summary": "Das Startup Caelus Space nutzt Künstliche Intelligenz und Satellitenbilder, um winzige strukturelle Verschiebungen zu erkennen. So kann es frühzeitig vor potenziellen Gebäuden- und Brückeneinstürzen warnen."
+      "headline": "Bankrottes Character.AI plant Verkauf von Nutzerdaten",
+      "summary": "Das insolvente KI-Startup Character.AI, einst über eine Milliarde Dollar wert, steht vor dem Verkauf seiner Nutzerdaten für 10 Millionen Dollar. Mehrere Generalstaatsanwälte versuchen, diesen Deal zu blockieren, da die Datenschutzrichtlinien des Chatbots nicht eingehalten werden könnten."
     }
   ],
   "learning": {
-    "topic": "Startup-Slang im VC-Bereich: ARR, Burn Rate & Churn",
-    "category": "Finanz-Dechiffrierung",
-    "concept": "Diese Schlüsselmetriken helfen Venture Capitalists (VCs), die finanzielle Gesundheit, das Wachstumspotenzial und die Nachhaltigkeit von Startups zu bewerten.",
-    "details": "ARR (Annual Recurring Revenue) ist der jährlich wiederkehrende Umsatz, typischerweise aus Abonnements, und ein Indikator für die Planbarkeit der Einnahmen eines SaaS-Unternehmens. Die Burn Rate beziffert, wie schnell ein Startup seine liquiden Mittel pro Monat verbraucht; eine hohe Rate kann schnelles Wachstum bedeuten, aber auch Risiken aufzeigen. Churn (Kundenabwanderung) ist der Prozentsatz der Kunden oder des Umsatzes, der in einem bestimmten Zeitraum verloren geht, und ein entscheidender Faktor für die langfristige Skalierbarkeit.",
-    "takeaway": "Ein tiefes Verständnis dieser Kennzahlen ist für Finance-Studenten essenziell, um das Wachstum und die Risiken von Startups jenseits traditioneller Gewinnzahlen zu analysieren und in Investorengesprächen zu glänzen."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Diese beiden Bewertungen sind entscheidend, um den Wert eines Startups vor und nach einer Finanzierungsrunde zu verstehen. Sie zeigen, wie viel das Unternehmen vor dem neuen Kapital wert war und wie sich dieser Wert durch die Investition verändert hat.",
+    "details": "Die Pre-Money-Bewertung ist der Wert eines Startups vor dem Erhalt einer neuen Investition und dient oft als Basis für den Aktienpreis. Die Post-Money-Bewertung hingegen ist der Wert des Startups, nachdem das neue Kapital hinzugefügt wurde. Sie errechnet sich aus Pre-Money-Bewertung plus dem investierten Betrag. Ein Startup mit einer Pre-Money-Bewertung von 10 Millionen Euro, das 2 Millionen Euro erhält, hat eine Post-Money-Bewertung von 12 Millionen Euro. Für Investoren ist die Post-Money-Bewertung relevant für die Berechnung ihres Anteils und für Gründer essenziell, um die Verwässerung ihrer Anteile zu verstehen.",
+    "takeaway": "Die Post-Money-Bewertung ist der entscheidende Wert für Investoren, da sie den tatsächlichen Unternehmenswert nach ihrer Kapitalzufuhr und damit die Basis für ihren prozentualen Anteil darstellt. Für Gründer ist es wichtig, beide zu verstehen, um die Verwässerung ihrer Anteile zu managen."
   }
 }
