@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Kampf gegen Russlands Schattenflotte soll Ölpreise dämpfen",
-      "summary": "Der Westen plant, den Druck auf Russlands Schattenflotte zu erhöhen, um durch ein Überangebot die Öleinnahmen Moskaus zu schmälern. Dies könnte langfristig zu günstigeren Preisen für Benzin, Diesel und Heizöl führen."
+      "headline": "General Breuer warnt vor brandgefährlicher NATO-Lage",
+      "summary": "Die massiven russischen Angriffe auf die Ukraine markieren laut dem künftigen NATO-Militärchef die gefährlichste Phase seit Jahrzehnten. Das Bündnis müsse seine Prozesse drastisch beschleunigen, um nicht von den Ereignissen überholt zu werden."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "EU alarmiert über US-Exportbeschränkungen für Chips",
-      "summary": "Ein neues US-Gesetz könnte Washington die Kontrolle über Export und Wartung europäischer Technologieprodukte in der globalen Chipindustrie sichern. Die EU zeigt sich besorgt über diesen harten Eingriff in europäische Handelsstrukturen."
+      "headline": "EU übt massiven Druck auf die Schweiz aus",
+      "summary": "Angesichts steigender Kosten für die Ukraine-Hilfe fordert die EU von der Schweiz eine deutlich stärkere finanzielle und politische Unterstützung. Gleichzeitig kämpft Bern mit haushaltspolitischen Blockaden im Nationalrat."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Marktbericht: Anleger warten gespannt auf US-Jobdaten",
-      "summary": "Vor der Veröffentlichung des monatlichen US-Arbeitsmarktberichts halten sich Investoren spürbar zurück. Da die Daten maßgeblich für die Zinspolitik der Notenbank sind, birgt ein zu starker Jobmarkt Abwärtsrisiken für den Aktienmarkt."
+      "headline": "EZB-Chefin Lagarde wechselt an die WEF-Spitze",
+      "summary": "Christine Lagarde vollzieht ihren vorzeitigen Rückzug von der Europäischen Zentralbank und übernimmt den Vorsitz des World Economic Forums in der Schweiz. Sie tritt damit in die Fußstapfen von Klaus Schwab und soll die Organisation neu ausrichten."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "T. Rowe Price sammelt 880 Millionen US-Dollar für Startups ein",
-      "summary": "Der etablierte Vermögensverwalter hat frisches Kapital in Höhe von rund 880 Millionen US-Dollar eingesammelt. Damit sollen gezielt fortgeschrittene Startups wie Anthropic und Datibricks vor ihrem geplanten Börsengang finanziert werden."
+      "headline": "DAX trotzt KI-Unsicherheit an der Wall Street",
+      "summary": "Zum Wochenschluss hat sich der deutsche Leitindex stark gezeigt und nähert sich wieder der Marke von 26.000 Punkten an. Anleger greifen trotz geopolitischer Risiken und Diskussionen um Chip-Exportbeschränkungen wieder vermehrt zu."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia-Chef Jensen Huang räumt Chip-Umleitung vor dem US-Senat ein",
-      "summary": "Nvidia-CEO Jensen Huang bestätigte in einer Senatsanhörung, dass hochentwickelte KI-Chips illegal nach China gelangt sind. Die Vorwürfe und seine Verwicklung in politische Kontroversen setzen das Unternehmen massiv unter Druck."
+      "headline": "Nvidia-CEO Jensen Huang gerät im US-Senat unter Druck",
+      "summary": "Nach einer Befragung im Kongress wegen mutmaßlicher China-Chip-Deals fordern US-Senatoren eine harte juristische Prüfung des Managements. Die Enthüllungen rund um interne Vorgänge haben die Unsicherheit an den Märkten massiv verstärkt."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Frankreich plant acht neue Atomreaktoren für den KI-Boom",
-      "summary": "Präsident Emmanuel Macron treibt den massiven Ausbau der Kernenergie voran, um Frankreich im globalen Wettbewerb um künstliche Intelligenz mit ausreichend Strom zu versorgen. Der enorme Energiebedarf von Rechenzentren macht diesen Schritt notwendig."
+      "headline": "TSMC investiert 100 Milliarden Dollar in Arizona",
+      "summary": "Wegen des ungebrochenen weltweiten Hungers nach KI-Prozessoren baut der Halbleiterriese TSMC seine Fabrikkapazitäten in den USA massiv aus. Der enorme Kapitalbedarf unterstreicht die immensen Infrastrukturkosten des aktuellen Technologiebooms."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Inferenz-Startup Baseten sichert sich 3 Milliarden Bewertung",
-      "summary": "Nur sechs Monate nach seiner letzten großen Finanzierungsrunde verdoppelt Baseten seine Bewertung auf nunmehr 30 Milliarden US-Dollar. Der rasante Anstieg spiegelt das ungebrochene Investoreninteresse an Infrastruktur für künstliche Intelligenz wider."
+      "headline": "T. Rowe Price sammelt 880 Millionen Dollar für späte Startup-Phasen",
+      "summary": "Der traditionsreiche Vermögensverwalter hat frisches Kapital eingeworben, um sich gezielt vor dem Börsengang an führenden KI-Giganten wie Anthropic und Databricks zu beteiligen. Damit drängen institutionelle Investoren verstärkt in das Private-Market-Segment."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "KI-Coding-Pionier Cognition erreicht 78 Milliarden US-Dollar Bewertung",
-      "summary": "Cognition setzt seinen rasanten Höhenflug fort und steigert seine Bewertung innerhalb von nur drei Monaten von 48 auf 78 Milliarden US-Dollar. Das Unternehmen verzeichnet ein starkes jährliches Umsatzwachstum und treibt den Megarunden-Trend im VC-Markt an."
+      "headline": "KI-Boom treibt Rekordzahl an neuen Milliardären",
+      "summary": "Getrieben durch den globalen Technologie- und Halbleitersektor ist die Zahl der Superreichen weltweit sprunghaft angestiegen. Vor allem in den USA dominieren technologiezentrierte Selfmade-Milliardäre die aktuellen Vermögenslisten."
     }
   ],
   "learning": {
-    "topic": "Der Short Squeeze",
-    "category": "Finanzprodukte verständlich erklärt",
-    "concept": "Ein Short Squeeze beschreibt eine explosive Kettenreaktion am Aktienmarkt, bei der fallende Kurse durch plötzliche Käufe rasant nach oben getrieben werden.",
-    "details": "Spekulanten (Shortseller) leihen sich Aktien, verkaufen sie sofort in der Hoffnung auf sinkende Kurse, um sie später billiger zurückzukaufen. Steigt der Kurs einer solchen Aktie unerwartet stark an – etwa durch gute News oder konzertierte Käufe –, geraten die Shortseller unter Handlungsdruck. Sie müssen die Aktien sofort teuer am Markt zurückkaufen, um ihre Verluste zu begrenzen, was den Kurs durch diese künstliche Zusatznachfrage wie eine aufgespannte Feder noch rasanter nach oben katapultiert.",
-    "takeaway": "Hohe Short-Quoten bei Aktien sind ein zweischneidiges Schwert: Sie bieten Potenzial für extreme Kursgewinne nach oben, bergen für Leerverkäufer jedoch das Risiko unbegrenzter Verluste."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Unterscheidung zwischen Unternehmenswert vor und nach einer frischen Kapitalspritze entscheidet über die tatsächlichen Anteile von Gründern und Investoren.",
+    "details": "Die Pre-Money-Bewertung ist der vereinbarte Wert eines Startups vor der Investition. Addiert man dazu das neu eingesammelte Kapital (Investment), erhält man exakt die Post-Money-Bewertung. Der prozentuale Anteil, den der Investor für sein Geld erhält, errechnet sich stets als Investitionssumme geteilt durch die Post-Money-Bewertung. Für Gründer ist dieser Mechanismus essenziell, da eine Verwässerung ihrer Anteile direkt von der Höhe der Post-Money-Bewertung abhängt.",
+    "takeaway": "Achte bei Term Sheets immer darauf, ob eine genannte Bewertung auf Pre- oder Post-Money-Basis berechnet wurde – ein Missverständnis hierbei kann den Eigentümeranteil massiv verschieben."
   }
 }
