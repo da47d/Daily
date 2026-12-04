@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Xi empfängt Kim in Peking",
-      "summary": "Nordkoreas Machthaber Kim Jong Un wurde in Peking mit militärischen Ehren empfangen, was als diplomatischer Erfolg für Nordkorea gilt. Das Treffen zwischen Kim und dem chinesischen Präsidenten Xi Jinping birgt auch strategische Interessen für China."
+      "headline": "Kampf gegen Russlands Schattenflotte soll Ölpreise dämpfen",
+      "summary": "Der Westen plant, den Druck auf Russlands Schattenflotte zu erhöhen, um durch ein Überangebot die Öleinnahmen Moskaus zu schmälern. Dies könnte langfristig zu günstigeren Preisen für Benzin, Diesel und Heizöl führen."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "US-Demokraten wählen Schumer zum Mehrheitsführer im Senat",
-      "summary": "Nach dem Sieg bei den Zwischenwahlen wählten die US-Demokraten Senator Schumer zum Mehrheitsführer im Senat. Dies markiert einen Erfolg der moderaten Kräfte innerhalb der Partei und festigt die politische Führung im Oberhaus."
+      "headline": "EU alarmiert über US-Exportbeschränkungen für Chips",
+      "summary": "Ein neues US-Gesetz könnte Washington die Kontrolle über Export und Wartung europäischer Technologieprodukte in der globalen Chipindustrie sichern. Die EU zeigt sich besorgt über diesen harten Eingriff in europäische Handelsstrukturen."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Ford stellt Kölner Autoproduktion nach fast 100 Jahren ein",
-      "summary": "Ford beendet ab 2028 nach fast einem Jahrhundert die Autoproduktion in Köln, wodurch etwa 2.300 Stellen wegfallen. Diese Entscheidung ist ein schwerer Schlag für die Belegschaft und hat weitreichende Auswirkungen auf die Wirtschaftsregion Köln."
+      "headline": "Marktbericht: Anleger warten gespannt auf US-Jobdaten",
+      "summary": "Vor der Veröffentlichung des monatlichen US-Arbeitsmarktberichts halten sich Investoren spürbar zurück. Da die Daten maßgeblich für die Zinspolitik der Notenbank sind, birgt ein zu starker Jobmarkt Abwärtsrisiken für den Aktienmarkt."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Washington warnt US-Firmen vor schlechterem Geschäftsklima in China",
-      "summary": "Die USA warnen ihre Unternehmen vor einer drastischen Verschlechterung des Geschäftsklimas in China, bedingt durch neue Dekrete zur nationalen Sicherheit. Peking schränkt damit die Spielräume ausländischer Firmen durch Ausreiseverbote und Beschlagnahmungen ein."
+      "headline": "T. Rowe Price sammelt 880 Millionen US-Dollar für Startups ein",
+      "summary": "Der etablierte Vermögensverwalter hat frisches Kapital in Höhe von rund 880 Millionen US-Dollar eingesammelt. Damit sollen gezielt fortgeschrittene Startups wie Anthropic und Datibricks vor ihrem geplanten Börsengang finanziert werden."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia-Chef Huang muss sich wegen Affäre vor Kongress verantworten",
-      "summary": "Nvidia-Chef Jensen Huang muss sich vor dem Kongress verantworten, nachdem er von seinem Posten zurücktrat und später wiederkehrte. Hintergrund ist eine mutmaßliche Affäre mit einer chinesischen Spionin, die weitreichende Diskussionen ausgelöst hat."
+      "headline": "Nvidia-Chef Jensen Huang räumt Chip-Umleitung vor dem US-Senat ein",
+      "summary": "Nvidia-CEO Jensen Huang bestätigte in einer Senatsanhörung, dass hochentwickelte KI-Chips illegal nach China gelangt sind. Die Vorwürfe und seine Verwicklung in politische Kontroversen setzen das Unternehmen massiv unter Druck."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Meta’s Muse Charm ist offiziell auf dem Markt",
-      "summary": "Metas neue KI-Wearables namens „Muse Charm“ sind offiziell auf dem Markt erhältlich. Die High-Tech-Geräte gehören zu den teureren Weihnachtsgeschenken dieses Jahres."
+      "headline": "Frankreich plant acht neue Atomreaktoren für den KI-Boom",
+      "summary": "Präsident Emmanuel Macron treibt den massiven Ausbau der Kernenergie voran, um Frankreich im globalen Wettbewerb um künstliche Intelligenz mit ausreichend Strom zu versorgen. Der enorme Energiebedarf von Rechenzentren macht diesen Schritt notwendig."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "AI data startup Eon raises $250M at $7B valuation",
-      "summary": "Das KI-Daten-Startup Eon hat eine Finanzierungsrunde über 250 Millionen Dollar abgeschlossen und erreicht damit eine Bewertung von 7 Milliarden Dollar. Dies unterstreicht das enorme Wachstum des Unternehmens innerhalb eines Jahres von zuvor 4 Milliarden Dollar."
+      "headline": "Inferenz-Startup Baseten sichert sich 3 Milliarden Bewertung",
+      "summary": "Nur sechs Monate nach seiner letzten großen Finanzierungsrunde verdoppelt Baseten seine Bewertung auf nunmehr 30 Milliarden US-Dollar. Der rasante Anstieg spiegelt das ungebrochene Investoreninteresse an Infrastruktur für künstliche Intelligenz wider."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Bankrottes Character.AI plant Verkauf von Nutzerdaten",
-      "summary": "Das insolvente KI-Startup Character.AI, einst über eine Milliarde Dollar wert, steht vor dem Verkauf seiner Nutzerdaten für 10 Millionen Dollar. Mehrere Generalstaatsanwälte versuchen, diesen Deal zu blockieren, da die Datenschutzrichtlinien des Chatbots nicht eingehalten werden könnten."
+      "headline": "KI-Coding-Pionier Cognition erreicht 78 Milliarden US-Dollar Bewertung",
+      "summary": "Cognition setzt seinen rasanten Höhenflug fort und steigert seine Bewertung innerhalb von nur drei Monaten von 48 auf 78 Milliarden US-Dollar. Das Unternehmen verzeichnet ein starkes jährliches Umsatzwachstum und treibt den Megarunden-Trend im VC-Markt an."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Diese beiden Bewertungen sind entscheidend, um den Wert eines Startups vor und nach einer Finanzierungsrunde zu verstehen. Sie zeigen, wie viel das Unternehmen vor dem neuen Kapital wert war und wie sich dieser Wert durch die Investition verändert hat.",
-    "details": "Die Pre-Money-Bewertung ist der Wert eines Startups vor dem Erhalt einer neuen Investition und dient oft als Basis für den Aktienpreis. Die Post-Money-Bewertung hingegen ist der Wert des Startups, nachdem das neue Kapital hinzugefügt wurde. Sie errechnet sich aus Pre-Money-Bewertung plus dem investierten Betrag. Ein Startup mit einer Pre-Money-Bewertung von 10 Millionen Euro, das 2 Millionen Euro erhält, hat eine Post-Money-Bewertung von 12 Millionen Euro. Für Investoren ist die Post-Money-Bewertung relevant für die Berechnung ihres Anteils und für Gründer essenziell, um die Verwässerung ihrer Anteile zu verstehen.",
-    "takeaway": "Die Post-Money-Bewertung ist der entscheidende Wert für Investoren, da sie den tatsächlichen Unternehmenswert nach ihrer Kapitalzufuhr und damit die Basis für ihren prozentualen Anteil darstellt. Für Gründer ist es wichtig, beide zu verstehen, um die Verwässerung ihrer Anteile zu managen."
+    "topic": "Der Short Squeeze",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Ein Short Squeeze beschreibt eine explosive Kettenreaktion am Aktienmarkt, bei der fallende Kurse durch plötzliche Käufe rasant nach oben getrieben werden.",
+    "details": "Spekulanten (Shortseller) leihen sich Aktien, verkaufen sie sofort in der Hoffnung auf sinkende Kurse, um sie später billiger zurückzukaufen. Steigt der Kurs einer solchen Aktie unerwartet stark an – etwa durch gute News oder konzertierte Käufe –, geraten die Shortseller unter Handlungsdruck. Sie müssen die Aktien sofort teuer am Markt zurückkaufen, um ihre Verluste zu begrenzen, was den Kurs durch diese künstliche Zusatznachfrage wie eine aufgespannte Feder noch rasanter nach oben katapultiert.",
+    "takeaway": "Hohe Short-Quoten bei Aktien sind ein zweischneidiges Schwert: Sie bieten Potenzial für extreme Kursgewinne nach oben, bergen für Leerverkäufer jedoch das Risiko unbegrenzter Verluste."
   }
 }
