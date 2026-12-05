@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "General Breuer warnt vor brandgefährlicher NATO-Lage",
-      "summary": "Die massiven russischen Angriffe auf die Ukraine markieren laut dem künftigen NATO-Militärchef die gefährlichste Phase seit Jahrzehnten. Das Bündnis müsse seine Prozesse drastisch beschleunigen, um nicht von den Ereignissen überholt zu werden."
+      "headline": "Krieg gegen die Ukraine: Hohe Opferzahlen und festgefahrene Fronten",
+      "summary": "Nach fast fünf Jahren Krieg beziffert der britische Geheimdienst die Zahl getöteter russischer Soldaten auf über 600.000. An der Front kommt die russische Armee derweil kaum weiter voran."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "EU übt massiven Druck auf die Schweiz aus",
-      "summary": "Angesichts steigender Kosten für die Ukraine-Hilfe fordert die EU von der Schweiz eine deutlich stärkere finanzielle und politische Unterstützung. Gleichzeitig kämpft Bern mit haushaltspolitischen Blockaden im Nationalrat."
+      "headline": "Kanadischer Premierminister Carney erhält Karlspreis",
+      "summary": "Der kanadische Regierungschef wird für seine Verdienste um die europäische Einigung ausgezeichnet. Damit geht die renommierte Auszeichnung erstmals an einen Preisträger aus Kanada."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "EZB-Chefin Lagarde wechselt an die WEF-Spitze",
-      "summary": "Christine Lagarde vollzieht ihren vorzeitigen Rückzug von der Europäischen Zentralbank und übernimmt den Vorsitz des World Economic Forums in der Schweiz. Sie tritt damit in die Fußstapfen von Klaus Schwab und soll die Organisation neu ausrichten."
+      "headline": "TSMC investiert 100 Milliarden US-Dollar in Chipfabrik in Arizona",
+      "summary": "Wegen des ungebrochen hohen weltweiten Bedarfs an Halbleitern stockt TSMC seine Investitionen in den USA massiv auf. Der Ausbau unterstreicht die strategische Bedeutung der Chip-Lieferketten."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "DAX trotzt KI-Unsicherheit an der Wall Street",
-      "summary": "Zum Wochenschluss hat sich der deutsche Leitindex stark gezeigt und nähert sich wieder der Marke von 26.000 Punkten an. Anleger greifen trotz geopolitischer Risiken und Diskussionen um Chip-Exportbeschränkungen wieder vermehrt zu."
+      "headline": "Frankreich plant Bau von acht neuen Atomreaktoren für KI",
+      "summary": "Präsident Emmanuel Macron treibt den Ausbau der Kernenergie voran, um Frankreich im globalen Wettbewerb um Künstliche Intelligenz als Standort zu stärken. Die enormen Strombedarfe künftiger Rechenzentren erfordern massive Investitionen in die Infrastruktur."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia-CEO Jensen Huang gerät im US-Senat unter Druck",
-      "summary": "Nach einer Befragung im Kongress wegen mutmaßlicher China-Chip-Deals fordern US-Senatoren eine harte juristische Prüfung des Managements. Die Enthüllungen rund um interne Vorgänge haben die Unsicherheit an den Märkten massiv verstärkt."
+      "headline": "Nvidia verschiebt Quartalsbericht nach Affäre um CEO Huang",
+      "summary": "Inmitten interner Untersuchungen und einer verschobenen Bilanzvorlage kämpft Nvidia mit Turbulenzen an der Unternehmensspitze. CEO Jensen Huang sah sich zudem mit einer harten Kongressanhörung konfrontiert."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "TSMC investiert 100 Milliarden Dollar in Arizona",
-      "summary": "Wegen des ungebrochenen weltweiten Hungers nach KI-Prozessoren baut der Halbleiterriese TSMC seine Fabrikkapazitäten in den USA massiv aus. Der enorme Kapitalbedarf unterstreicht die immensen Infrastrukturkosten des aktuellen Technologiebooms."
+      "headline": "OpenAI verzeichnet annualisierten Umsatz von rund 50 Milliarden Dollar",
+      "summary": "Trotz zeitweise stagnierender Quartalserlöse und Abrechnungsproblemen bei neueren KI-Modellen bleibt das kommerzielle Wachstum von OpenAI enorm. Das Unternehmen steht jedoch auch intern wegen des Umgangs mit unabhängigen Sicherheitsprüfern in der Kritik."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "T. Rowe Price sammelt 880 Millionen Dollar für späte Startup-Phasen",
-      "summary": "Der traditionsreiche Vermögensverwalter hat frisches Kapital eingeworben, um sich gezielt vor dem Börsengang an führenden KI-Giganten wie Anthropic und Databricks zu beteiligen. Damit drängen institutionelle Investoren verstärkt in das Private-Market-Segment."
+      "headline": "Indien schafft regulatorische Klarheit für globale Startup-Investoren",
+      "summary": "Nach monatelanger Lobbyarbeit und steuerlichen Unsicherheiten gibt Indien ausländischen Investoren einen verlässlichen Leitfaden an die Hand. Dies soll grenzüberschreitende Beteiligungen und den Zufluss von Venture Capital erleichtern."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "KI-Boom treibt Rekordzahl an neuen Milliardären",
-      "summary": "Getrieben durch den globalen Technologie- und Halbleitersektor ist die Zahl der Superreichen weltweit sprunghaft angestiegen. Vor allem in den USA dominieren technologiezentrierte Selfmade-Milliardäre die aktuellen Vermögenslisten."
+      "headline": "Pebble bringt KI-Ring für 75 US-Dollar auf den Markt",
+      "summary": "Das Startup positioniert den 'Index 01'-Ring als erschwingliches Gadget, das KI-gestützte Notizen und Erinnerungen direkt am Finger bündelt. Solche hardware-basierten Wearables zielen darauf ab, den Zugang zu KI-Agenten im Alltag zu vereinfachen."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Unterscheidung zwischen Unternehmenswert vor und nach einer frischen Kapitalspritze entscheidet über die tatsächlichen Anteile von Gründern und Investoren.",
-    "details": "Die Pre-Money-Bewertung ist der vereinbarte Wert eines Startups vor der Investition. Addiert man dazu das neu eingesammelte Kapital (Investment), erhält man exakt die Post-Money-Bewertung. Der prozentuale Anteil, den der Investor für sein Geld erhält, errechnet sich stets als Investitionssumme geteilt durch die Post-Money-Bewertung. Für Gründer ist dieser Mechanismus essenziell, da eine Verwässerung ihrer Anteile direkt von der Höhe der Post-Money-Bewertung abhängt.",
-    "takeaway": "Achte bei Term Sheets immer darauf, ob eine genannte Bewertung auf Pre- oder Post-Money-Basis berechnet wurde – ein Missverständnis hierbei kann den Eigentümeranteil massiv verschieben."
+    "topic": "Das Short Squeeze-Phänomen",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Ein Short Squeeze beschreibt eine plötzliche Kursrallye bei Aktien, bei der Leerverkäufer (Shortseller) massenhaft zum schnellen Rückkauf gezwungen werden.",
+    "details": "Wer eine Aktie leerverkauft, leiht sie sich, verkauft sie sofort am Markt und spekuliert auf sinkende Kurse, um sie später billiger zurückzugeben. Steigt der Kurs stattdessen unerwartet stark an, entstehen den Shortsellern massive Verluste. Um ihre Positionen glattzustellen und den Margin-Call der Broker zu bedienen, müssen sie die Aktien am Markt zurückkaufen – dieser zusätzliche Kaufdruck treibt den Preis weiter in die Höhe und löst eine dramatische Kettenreaktion aus.",
+    "takeaway": "Hohe Short-Quoten an einer Aktie sind wie trockenes Pulver: Sie bergen das Risiko explosionsartiger Kursanstiege, sobald positive Nachrichten den Markt überraschen."
   }
 }
