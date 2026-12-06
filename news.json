@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Libanon verschärft Kurs gegenüber Hisbollah",
-      "summary": "Die Regierung in Beirut geht härter gegen die proiranische Miliz vor, während Hisbollah-Chef Qassem angesichts zunehmender Gewalt auf der Straße von einem Existenzkampf spricht. Die Situation birgt erhebliche geopolitische Risiken für die gesamte Region."
+      "headline": "Eisenkot meldet erfolgreiche Regierungsbildung in Israel",
+      "summary": "Ex-Militärchef Eisenkot hat kurz vor Fristablauf eine neue Koalition zur Ablösung von Netanjahu geschmiedet. Nun muss die Regierung ein entscheidendes Vertrauensvotum im Parlament bestehen."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Israelischer Militärchef im Gazastreifen getötet",
-      "summary": "Das israelische Militär hat mit Nafez Sabih den fünften Militärchef der Hamas seit Beginn des Konflikts eliminiert. Diese anhaltenden militärischen Auseinandersetzungen prägen weiterhin die instabile Sicherheitslage im Nahen Osten."
+      "headline": "Huthi-Miliz verübt Drohnenangriff auf Wolkenkratzer in Riad",
+      "summary": "Das markante Faisalijah-Gebäude in Saudi-Arabiens Hauptstadt wurde von einem Geschoss getroffen. Zu der Attacke bekannte sich offiziell die Huthi-Miliz."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "TSMC investiert 100 Milliarden US-Dollar in Arizona",
-      "summary": "Wegen der weltweit ungebrochen hohen Nachfrage nach Halbleitern stockt TSMC seine Investitionen in das neue US-Werk massiv auf. Dieser Schritt unterstreicht die strategische Bedeutung von globalen Lieferketten und Chip-Produktion."
+      "headline": "Bank Vontobel veröffentlicht Top-Aktien für 2027",
+      "summary": "Das Analysehaus hat seine zehn attraktivsten Anlagewerte für das kommende Jahr gekürt. Darunter befinden sich Schweizer KI-Perlen sowie ein prominenter gefallener Börsenstar."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Indien schafft steuerliche Klarheit für Investoren",
-      "summary": "Nach intensivem Branchenlobbyismus bietet Indien internationalen Startup-Investoren nun ein eindeutiges Regelwerk zur Inanspruchnahme von Steuerabkommen. Dies soll ausländisches Kapital verlässlicher anlocken."
+      "headline": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "summary": "Der Autobauer setzt in der aktuellen Transformation auf den Erhalt der heimischen Produktionsstandorte. Dies geht aus aktuellen Wirtschaftsmeldungen hervor."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia verschiebt Quartalsbericht nach Affäre um CEO",
-      "summary": "Interne Untersuchungen und die schwere Krise um den zurückgetretenen und wiedergekehrten Nvidia-Chef Jensen Huang zwingen den Chip-Giganten zur Verschiebung wichtiger Finanzberichte. Die SEC-Untersuchung kritisiert offenkundig mangelnde Kontrollstrukturen in der Führungsetage."
+      "headline": "Nvidia-Chef Jensen Huang unter Beschuss nach Senatsanhörung",
+      "summary": "Die Befragung des Nvidia-Chefs im US-Senat geriet zum Fiasko und schlug weltweit hohe Wellen. Nun weitet das Unternehmen interne Untersuchungen aus und verschiebt den Quartalsbericht."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "OpenAI und Anthropic sehen keine unmittelbare Krypto-Gefahr",
-      "summary": "Trotz Alarmanlagen bei Bundesbehörden wegen neuer kryptografischer Schwachstellen geben die führenden KI-Labore Entwarnung. Die Debatte verdeutlicht jedoch die ständige Wachsamkeit im Bereich digitaler Sicherheitsarchitekturen."
+      "headline": "Krypto-Gigant Binance feiert trotz fallender Bitcoin-Kurse",
+      "summary": "Trotz stark sinkender Kurse zeigte sich die Stimmung auf der Blockchain Week in Bangkok extrem ausgelassen. Binance treibt konsequent seine Vision einer globalen Finanz-App voran."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "OpenAI verzeichnet annualisierten Umsatz von 50 Milliarden Dollar",
-      "summary": "Trotz kurzzeitig stagnierender Quartalserlöse und Abrechnungsproblemen bei neuen Modellen wächst der KI-Pionier finanziell rasant. Das beeindruckende Volumen zeigt das enorme kommerzielle Gewicht generativer KI im Venture-Markt."
+      "headline": "KI-App-Builder Anything stellt den Betrieb ein",
+      "summary": "Das Startup Anything schließt nur ein Jahr nach Erreichen einer Bewertung von 100 Millionen Dollar seine Pforten. Kunden wird empfohlen, zum Konkurrenten Replit zu migrieren."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Pebble bringt 75-Dollar-Ring mit KI-Agenten auf den Markt",
-      "summary": "Das Hardware-Startup kombiniert smarte Notizfunktionen mit kompakter Wearable-Technologie zu einem erschwinglichen Preis. Solche innovativen Gadgets unterstreichen den Trend, künstliche Intelligenz direkt in den Alltag zu integrieren."
+      "headline": "Pebble bringt smarten KI-Ring auf den Markt",
+      "summary": "Mit dem Modell Index 01 für 75 US-Dollar bringt Pebble einen kompakten Ring auf den Markt, der Notizen und Erinnerungen verarbeitet. Das Gadget setzt stark auf integrierte KI-Funktionen."
     }
   ],
   "learning": {
-    "topic": "Asset Deal vs. Share Deal",
-    "category": "M&A-Unterschiede",
-    "concept": "Beim M&A-Prozess wird grundsätzlich unterschieden, ob einzelne Wirtschaftsgüter eines Unternehmens (Asset Deal) oder die Unternehmensanteile als Ganzes (Share Deal) gekauft werden.",
-    "details": "Beim Share Deal kauft der Investor die rechtlichen Anteile (z.B. Aktien oder GmbH-Anteile) mitsamt aller bestehenden Risiken, Verträge und Verbindlichkeiten, was die Abwicklung oft vereinfacht. Beim Asset Deal hingegen werden gezielt einzelne Vermögenswerte wie Maschinen, Patente oder Kundenstämme erworben, während Altlasten und juristische Risiken in der alten Gesellschaft verbleiben. Käufer bevorzugen steuerlich oft den Asset Deal (Abschreibungspotenzial), während Verkäufer wegen der direkten Gewinnrealisierung häufig den Share Deal bevorzugen.",
-    "takeaway": "Die Wahl der Transaktionsstruktur ist ein zentraler Verhandlungshebel bei Unternehmensübernahmen, da sie das Haftungsrisiko und die steuerliche Last drastisch beeinflusst."
+    "topic": "Das Short Squeeze Phänomen",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Ein Short Squeeze beschreibt eine explosive Kursrally, die durch panikartige Käufe von Leerverkäufern ausgelöst wird. Sie müssen ihre geliehenen Aktien dringend zurückkaufen, um Verluste zu begrenzen.",
+    "details": "Wenn Investoren auf fallende Kurse wetten (Short Selling), leihen sie sich Aktien und verkaufen sie sofort in der Hoffnung, sie später billiger zurückzugeben. Steigt der Kurs einer solchen Aktie plötzlich unerwartet an – etwa durch positive Nachrichten oder kooperierte Käufe –, geraten die Leerverkäufer unter enormen Druck. Da ihre Verluste theoretisch unbegrenzt sind, müssen sie die Aktien zu jedem beliebigen Preis am Markt zurückkaufen. Diese erzwungene Kaufwelle treibt den Preis weiter rasant nach oben und verstärkt den Effekt lawinenartig.",
+    "takeaway": "Bei stark geshorteten Aktien besteht immer das Risiko einer unkontrollierten Kursexplosion, da steigende Preise eine Kettenreaktion von Rückkäufen auslösen."
   }
 }
