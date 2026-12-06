@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Krieg gegen die Ukraine: Hohe Opferzahlen und festgefahrene Fronten",
-      "summary": "Nach fast fünf Jahren Krieg beziffert der britische Geheimdienst die Zahl getöteter russischer Soldaten auf über 600.000. An der Front kommt die russische Armee derweil kaum weiter voran."
+      "headline": "Libanon verschärft Kurs gegenüber Hisbollah",
+      "summary": "Die Regierung in Beirut geht härter gegen die proiranische Miliz vor, während Hisbollah-Chef Qassem angesichts zunehmender Gewalt auf der Straße von einem Existenzkampf spricht. Die Situation birgt erhebliche geopolitische Risiken für die gesamte Region."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Kanadischer Premierminister Carney erhält Karlspreis",
-      "summary": "Der kanadische Regierungschef wird für seine Verdienste um die europäische Einigung ausgezeichnet. Damit geht die renommierte Auszeichnung erstmals an einen Preisträger aus Kanada."
+      "headline": "Israelischer Militärchef im Gazastreifen getötet",
+      "summary": "Das israelische Militär hat mit Nafez Sabih den fünften Militärchef der Hamas seit Beginn des Konflikts eliminiert. Diese anhaltenden militärischen Auseinandersetzungen prägen weiterhin die instabile Sicherheitslage im Nahen Osten."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "TSMC investiert 100 Milliarden US-Dollar in Chipfabrik in Arizona",
-      "summary": "Wegen des ungebrochen hohen weltweiten Bedarfs an Halbleitern stockt TSMC seine Investitionen in den USA massiv auf. Der Ausbau unterstreicht die strategische Bedeutung der Chip-Lieferketten."
+      "headline": "TSMC investiert 100 Milliarden US-Dollar in Arizona",
+      "summary": "Wegen der weltweit ungebrochen hohen Nachfrage nach Halbleitern stockt TSMC seine Investitionen in das neue US-Werk massiv auf. Dieser Schritt unterstreicht die strategische Bedeutung von globalen Lieferketten und Chip-Produktion."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Frankreich plant Bau von acht neuen Atomreaktoren für KI",
-      "summary": "Präsident Emmanuel Macron treibt den Ausbau der Kernenergie voran, um Frankreich im globalen Wettbewerb um Künstliche Intelligenz als Standort zu stärken. Die enormen Strombedarfe künftiger Rechenzentren erfordern massive Investitionen in die Infrastruktur."
+      "headline": "Indien schafft steuerliche Klarheit für Investoren",
+      "summary": "Nach intensivem Branchenlobbyismus bietet Indien internationalen Startup-Investoren nun ein eindeutiges Regelwerk zur Inanspruchnahme von Steuerabkommen. Dies soll ausländisches Kapital verlässlicher anlocken."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia verschiebt Quartalsbericht nach Affäre um CEO Huang",
-      "summary": "Inmitten interner Untersuchungen und einer verschobenen Bilanzvorlage kämpft Nvidia mit Turbulenzen an der Unternehmensspitze. CEO Jensen Huang sah sich zudem mit einer harten Kongressanhörung konfrontiert."
+      "headline": "Nvidia verschiebt Quartalsbericht nach Affäre um CEO",
+      "summary": "Interne Untersuchungen und die schwere Krise um den zurückgetretenen und wiedergekehrten Nvidia-Chef Jensen Huang zwingen den Chip-Giganten zur Verschiebung wichtiger Finanzberichte. Die SEC-Untersuchung kritisiert offenkundig mangelnde Kontrollstrukturen in der Führungsetage."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "OpenAI verzeichnet annualisierten Umsatz von rund 50 Milliarden Dollar",
-      "summary": "Trotz zeitweise stagnierender Quartalserlöse und Abrechnungsproblemen bei neueren KI-Modellen bleibt das kommerzielle Wachstum von OpenAI enorm. Das Unternehmen steht jedoch auch intern wegen des Umgangs mit unabhängigen Sicherheitsprüfern in der Kritik."
+      "headline": "OpenAI und Anthropic sehen keine unmittelbare Krypto-Gefahr",
+      "summary": "Trotz Alarmanlagen bei Bundesbehörden wegen neuer kryptografischer Schwachstellen geben die führenden KI-Labore Entwarnung. Die Debatte verdeutlicht jedoch die ständige Wachsamkeit im Bereich digitaler Sicherheitsarchitekturen."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Indien schafft regulatorische Klarheit für globale Startup-Investoren",
-      "summary": "Nach monatelanger Lobbyarbeit und steuerlichen Unsicherheiten gibt Indien ausländischen Investoren einen verlässlichen Leitfaden an die Hand. Dies soll grenzüberschreitende Beteiligungen und den Zufluss von Venture Capital erleichtern."
+      "headline": "OpenAI verzeichnet annualisierten Umsatz von 50 Milliarden Dollar",
+      "summary": "Trotz kurzzeitig stagnierender Quartalserlöse und Abrechnungsproblemen bei neuen Modellen wächst der KI-Pionier finanziell rasant. Das beeindruckende Volumen zeigt das enorme kommerzielle Gewicht generativer KI im Venture-Markt."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Pebble bringt KI-Ring für 75 US-Dollar auf den Markt",
-      "summary": "Das Startup positioniert den 'Index 01'-Ring als erschwingliches Gadget, das KI-gestützte Notizen und Erinnerungen direkt am Finger bündelt. Solche hardware-basierten Wearables zielen darauf ab, den Zugang zu KI-Agenten im Alltag zu vereinfachen."
+      "headline": "Pebble bringt 75-Dollar-Ring mit KI-Agenten auf den Markt",
+      "summary": "Das Hardware-Startup kombiniert smarte Notizfunktionen mit kompakter Wearable-Technologie zu einem erschwinglichen Preis. Solche innovativen Gadgets unterstreichen den Trend, künstliche Intelligenz direkt in den Alltag zu integrieren."
     }
   ],
   "learning": {
-    "topic": "Das Short Squeeze-Phänomen",
-    "category": "Finanzprodukte verständlich erklärt",
-    "concept": "Ein Short Squeeze beschreibt eine plötzliche Kursrallye bei Aktien, bei der Leerverkäufer (Shortseller) massenhaft zum schnellen Rückkauf gezwungen werden.",
-    "details": "Wer eine Aktie leerverkauft, leiht sie sich, verkauft sie sofort am Markt und spekuliert auf sinkende Kurse, um sie später billiger zurückzugeben. Steigt der Kurs stattdessen unerwartet stark an, entstehen den Shortsellern massive Verluste. Um ihre Positionen glattzustellen und den Margin-Call der Broker zu bedienen, müssen sie die Aktien am Markt zurückkaufen – dieser zusätzliche Kaufdruck treibt den Preis weiter in die Höhe und löst eine dramatische Kettenreaktion aus.",
-    "takeaway": "Hohe Short-Quoten an einer Aktie sind wie trockenes Pulver: Sie bergen das Risiko explosionsartiger Kursanstiege, sobald positive Nachrichten den Markt überraschen."
+    "topic": "Asset Deal vs. Share Deal",
+    "category": "M&A-Unterschiede",
+    "concept": "Beim M&A-Prozess wird grundsätzlich unterschieden, ob einzelne Wirtschaftsgüter eines Unternehmens (Asset Deal) oder die Unternehmensanteile als Ganzes (Share Deal) gekauft werden.",
+    "details": "Beim Share Deal kauft der Investor die rechtlichen Anteile (z.B. Aktien oder GmbH-Anteile) mitsamt aller bestehenden Risiken, Verträge und Verbindlichkeiten, was die Abwicklung oft vereinfacht. Beim Asset Deal hingegen werden gezielt einzelne Vermögenswerte wie Maschinen, Patente oder Kundenstämme erworben, während Altlasten und juristische Risiken in der alten Gesellschaft verbleiben. Käufer bevorzugen steuerlich oft den Asset Deal (Abschreibungspotenzial), während Verkäufer wegen der direkten Gewinnrealisierung häufig den Share Deal bevorzugen.",
+    "takeaway": "Die Wahl der Transaktionsstruktur ist ein zentraler Verhandlungshebel bei Unternehmensübernahmen, da sie das Haftungsrisiko und die steuerliche Last drastisch beeinflusst."
   }
 }
