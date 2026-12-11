@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "EU plant Zölle gegen Chinas Wirtschaftsdruck",
-      "summary": "Die EU schlägt ein neues Handelsinstrument vor, um protektionistische Druckversuche Chinas abzuwehren. Diese Maßnahme erfolgt auch auf gezielten Wunsch des deutschen Bundeskanzlers Friedrich Merz."
+      "headline": "Putin stimmt laut Trump zwei Feuerpausen zu",
+      "summary": "Nach einem laut US-Präsident Trump sehr produktiven Telefonat haben sich Kremlchef Putin und Präsident Selenskyj auf zwei zeitlich begrenzte Feuerpausen geeinigt. Der Schritt könnte erste diplomatische Entlastung in den Märkten bringen."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Israel: Eisenkot schließt Koalition",
-      "summary": "Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine knappe Regierungsbeteiligung geeinigt. Am Donnerstag stimmt das Parlament über die neue Koalition ab."
+      "headline": "Russische Teams werden von Sportwettbewerben in EU verbannt",
+      "summary": "Neue EU-Sanierungswellen und Strafen greifen nun auch härter im Sportbereich, wobei russische Mannschaften komplett von EU-Wettbewerben ausgeschlossen werden. Für Einzelsportler sind jedoch gezielte Ausnahmen vorgesehen."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Fed erhöht Leitzins erneut trotz Trump-Druck",
-      "summary": "Die US-Notenbank stemmt sich gegen die ausufernde Inflation und hebt den Leitzins abermals an. Eine Intervention von Donald Trump für eine Zinssenkung lief dabei komplett ins Leere."
+      "headline": "Die SNB bleibt sich treu und hält an den Nullzinsen fest",
+      "summary": "Bei ihrer geldpolitischen Lagebeurteilung hat die Schweizerische Nationalbank die Leitzinsen unverändert belassen. Während einige Beobachter dies als verpasste Chance sehen, dient der Schweizer Markt weiter als Hort der Sicherheit."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "DAX trotzt Zinssorgen und VW-Gewinnwarnung",
-      "summary": "Der deutsche Leitindex zeigte sich zur Wochenmitte robust und legte trotz trüber Aussichten zu. Belastend wirkten neben den US-Zinsaussichten vor allem anhaltende Hiobsbattagen aus der Automobilbranche."
+      "headline": "Steigende Zinsen bedrohen das vierjährige Aktien-Rally",
+      "summary": "Anhaltender Inflationsdruck und Sorgen um die Finanzierung des KI-Booms drücken die Börsen in den USA und in Asien massiv in die Tiefe. Dem konnten sich auch die europäischen Indizes zum Wochenende nicht entziehen."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "AI-Suchstart-up Exa sammelt 500 Millionen Dollar ein",
-      "summary": "Das auf KI-Agenten spezialisierte Such-Start-up hat in nur sieben Monaten eine massive Bewertung von 7 Milliarden Dollar erreicht. Die Mission lautet ambitioniert, das gesamte Weltwissen analog zu frühen Google-Tagen zu organisieren."
+      "headline": "Jensen Huang verspricht Besserung und kündigt neues Nvidia-Geschäftsmodell an",
+      "summary": "Nvidia reagiert auf wachsenden politischen Druck und will den Chip-Schmuggel nach China durch ein reines Mietmodell für Rechenzentren unterbinden. Unterdessen gab die Nvidia-Aktie nach vorheriger Euphorie einen Grossteil der jüngsten Gewinne wieder ab."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "ChatGPT wieder an der App-Store-Spitze",
-      "summary": "OpenAIs Flaggschiff ist erneut die meistgeladene kostenlose iPhone-App in den USA. Dahinter folgen Konkurrenten wie Google Gemini und TikTok."
+      "headline": "Streamingplattformen im Wandel: Spotify entlässt trotz Wachstum Mitarbeitende",
+      "summary": "Der schwedische Streaming-Riese baut kurz vor Weihnachten weltweit 400 Stellen ab, während gleichzeitig die Flut an KI-generierter Musik zunimmt. Gewerkschaften kritisieren diese Entwicklung als äusserst besorgniserregend."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "AgentPhone stattet KI-Agenten mit Nummern aus",
-      "summary": "Das YC-gestützte Start-up sammelte 4,5 Millionen US-Dollar ein, um autonom agierenden KI-Agenten eigene Telefonnummern zu verschaffen. Damit können sie plattformübergreifend kommunizieren und sich selbstständig registrieren."
+      "headline": "Runlayer sichert sich 90 Millionen Dollar in rasanter Finanzierungsrunde",
+      "summary": "Das Startup hat in einer extrem schnellen Vorab-Runde Kapital von prominenter Seite wie Iconiq, Satya Nadella und Mustafa Suleyman eingesammelt. Die Gesamtfinanzierung klettert damit innerhalb eines Jahres auf 132 Millionen US-Dollar."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Hercules holt 41 Millionen für Vibe Coding",
-      "summary": "Gegründet von Köpfen hinter früheren Tech-Exits, will das von a16z unterstützte Unternehmen Firmen beim Ersetzen klassischer Standardsoftware durch KI-generierte Spezial-Apps helfen. Das frische Kapital soll die Skalierung beschleunigen."
+      "headline": "SpaceX-inspirierte Wärmepumpen-Startup Karman sammelt 320 Millionen Dollar ein",
+      "summary": "Karman will mit hocheffizienten Wärmepumpen konventionelle Kühlsysteme für rechenintensive Data Center ersetzen und dabei signifikant Energie einsparen. Das frische Kapital treibt die Skalierung dieser grünen Tech-Infrastruktur massiv voran."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Pre-Money-Bewertung beschreibt den Wert eines Start-ups vor dem Investment, während die Post-Money-Bewertung exakt diesen Wert plus das frische Kapital umfasst.",
-    "details": "Wenn ein Investor 2 Millionen Euro in ein Start-up mit einer Pre-Money-Bewertung von 8 Millionen Euro steckt, beträgt die Post-Money-Bewertung folglich 10 Millionen Euro. Der Investor hält nach dem Deal genau 20 Prozent Anteile (2 Mio. geteilt durch 10 Mio.). Gründer müssen diesen Unterschied in Verhandlungen zwingend beherrschen, da Verwässerungseffekte direkt an der Post-Money-Logik hängen.",
-    "takeaway": "Achte bei jedem Term Sheet penibel darauf, ob genannte Bewertungen auf Pre- oder Post-Money-Basis berechnet wurden – sie entscheiden über den realen prozentualen Eigentümeranteil."
+    "topic": "Das Black-Swan-Konzept (Schwarzer Schwan)",
+    "category": "Historische Finanzereignisse & Krisen",
+    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, globalen Auswirkungen, das im Nachhinein oft logisch rationalisiert wird.",
+    "details": "Geprägt von Nassim Nicholas Taleb bricht dieses Konzept mit der klassischen Statistik, die von normalverteilten Risiken ausgeht. Märkte und Risikomanager unterschätzen fatale Extremereignisse (wie die Finanzkrise 2008 oder die Pandemie), weil sie in historischen Daten schlicht nicht vorkamen. Für Investoren bedeutet dies, dass Portfolios nicht nur gegen wahrscheinliche Marktschwankungen, sondern strukturell auch gegen absolute Tail-Risk-Szenarien abgesichert sein müssen.",
+    "takeaway": "Verlasse dich bei der Portfolio-Konstruktion niemals blind auf historische Modelle, sondern kalkurihe immer das Undenkbare ein."
   }
 }
