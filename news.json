@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "USA wollen Waffenstillstand im Handelskonflikt mit China verlängern",
-      "summary": "Vor dem G-20-Gipfel signalisiert US-Präsident Trump Entgegenkommen. Das Stillhalteabkommen bei Zöllen und Technologiestreitigkeiten soll über den Januar hinaus fortgeführt werden."
+      "headline": "G20-Gipfel in Miami: Trump und Xi wollen Handelskonflikt einfrieren",
+      "summary": "Beim opulenten G20-Gipfel in den USA zeichnet sich ein Waffenstillstand im Zollstreit zwischen den USA und China ab. Kanzler Merz nutzte das Treffen zudem für deutliche Worte Richtung Moskau."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
-      "summary": "Nach monatelangen Querelen über ein hartes Sparpaket ist die Fünf-Parteien-Koalition gescheitert. König Philippe hat den Rücktritt angenommen, während Neuwahlen im Raum stehen."
+      "headline": "Australien will KI-Konzerne nach Hacking-Welle in die Pflicht nehmen",
+      "summary": "Nach einer massiven Hacking-Welle auf Unternehmen und Behörden sucht Premierminister Anthony Albanese beim G20-Gipfel den direkten Schulterschluss mit Big-Tech-Chefs. Ziel ist eine stärkere Regulierung und Verantwortung der KI-Anbieter."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Steigende Zinsen bedrohen das vierjährige Aktien-Rally",
-      "summary": "Anhaltender Inflationsdruck und die enormen Kosten zur Finanzierung des KI-Booms setzen die Börsen in den USA und Asien massiv unter Druck. Der Schweizer Markt erweist sich dagegen als sicherer Hafen."
+      "headline": "EZB präsentiert neue Euro-Banknoten mit Tiermotiven",
+      "summary": "Nach einer breiten Bürgerbefragung hat die Europäische Zentralbank das designierte Design der künftigen Euro-Scheine vorgestellt. Anstelle historischer Persönlichkeiten zieren künftig europäische Vögel wie der Basstölpel die Banknoten."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Schweiz rüstet sich mit Massnahmenkatalog gegen US-Pharma-Offensive",
-      "summary": "Um den Druck niedrigerer US-Medikamentenpreise auf den heimischen Markt abzufedern, hat der Bundesrat neue Preismodelle und Notfallfonds vorgestellt. Ziel ist es, den Pharmastandort und Arbeitsplätze zu schützen."
+      "headline": "Schweizer Pensionskassen profitieren vom Börsenboom",
+      "summary": "Während die AHV mit Milliardenlücken kämpft, verzeichnen Schweizer Pensionskassen dank starker Kapitalmärkte exzellente Renditen. Die Differenz zwischen den Top-Performern und Nachzüglern bleibt allerdings enorm."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia kündigt neues Geschäftsmodell an",
-      "summary": "Um den Schmuggel von Computerchips nach China zu unterbinden, sollen Rechenzentren in ausgewählten Regionen die High-End-Produkte künftig nur noch mieten statt kaufen. Damit reagiert CEO Jensen Huang auf massiven politischen Druck."
+      "headline": "Perplexity sichert sich Bewertung von 35 Milliarden Dollar",
+      "summary": "Die KI-Suchplattform Perplexity schließt eine neue Finanzierungsrunde mit prominenter Beteiligung von Nvidia ab. Der massive Bewertungssprung spiegelt den erfolgreichen Pivot hin zu Enterprise-KI-Lösungen wider."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Massive Cyberangriffe in Australien und Schweiz",
-      "summary": "Hacker erbeuteten in Australien Millionen Datensätze von Ministerien und Banken, während Zürich-Chef Mario Greco vor der Unterschätzung digitaler Angriffe warnt. Kriege und Konflikte würden zunehmend im Cyberraum ausgetragen."
+      "headline": "Microsoft untersucht europaweiten Ausfall von Microsoft 365",
+      "summary": "Eine neue Störung legt weltweit wichtige Cloud-Dienste wie Teams, SharePoint und OneDrive lahm. Die meisten Fehlermeldungen konzentrieren sich dabei auf den europäischen Raum."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "SpaceX-inspirierte Klimatech-Firma holt 320 Millionen US-Dollar",
-      "summary": "Das Startup Karman hat in einer massiven Finanzierungsrunde Kapital eingesammelt, um hocheffiziente Wärmepumpen zur Kühlung von gigantischen Rechenzentren zu bauen. Die Technologie soll den Stromverbrauch drastisch senken."
+      "headline": "Antares Nuclear sammelt 935 Millionen Dollar für Mini-Reaktoren ein",
+      "summary": "Getrieben vom massiven Energiebedarf der KI-Industrie hat das Fissions-Startup Antares Nuclear in Rekordzeit frisches Kapital für kleine modulare Reaktoren eingeworben. Die Technologie soll unter anderem das US-Militär versorgen."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Anthropic-Mitgründer treibt Ausbau in der Schweiz voran",
-      "summary": "Im Interview betont der Forschungschef der führenden KI-Schmiede, dass es beim Ausbau der Standorte in Zürich keine Obergrenze gibt. Gleichzeitig plädiert das Unternehmen für eine stärkere Regulierung der KI-Branche."
+      "headline": "ClickHouse verdoppelt Bewertung auf 25 Milliarden Dollar",
+      "summary": "Das auf Datenbanken für KI-Agenten spezialisierte Startup ClickHouse hat in einer neuen Runde 500 Millionen Dollar von Goldman Sachs eingesammelt. Damit verdoppelte sich die Unternehmensbewertung innerhalb von nur einem Jahr."
     }
   ],
   "learning": {
-    "topic": "Das Bretton-Woods-System",
+    "topic": "Das Black-Swan-Konzept",
     "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Ein nach dem Zweiten Weltkrieg geschaffenes Währungssystem, das feste Wechselkurse etablierte und den US-Dollar als globale Ankerwährung an Gold koppelte.",
-    "details": "Im Jahr 1944 trafen sich Vertreter von 44 Staaten im US-amerikanischen Bretton Woods, um das internationale Währungssystem nach der Großen Depression und dem Weltkrieg zu stabilisieren. Man einigte sich darauf, dass alle Währungen feste Wechselkurse zum US-Dollar haben sollten, während die USA gleichzeitig garantierten, Dollar-Reserven anderer Zentralbanken jederzeit zum fixen Preis von 35 Dollar pro Unze in Gold einzutauschen. Dieses System gab dem globalen Handel jahrzehntelang enorme Stabilität, geriet jedoch in den späten 1960er Jahren durch steigende US-Schulden und Inflation unter Druck. Im Jahr 1971 beendete US-Präsident Richard Nixon den Goldstandard einseitig, womit das Bretton-Woods-System endgültig kollabierte und die Ära der heute üblichen flexiblen Wechselkurse begann.",
-    "takeaway": "Das Verständnis des Bretton-Woods-Systems ist essenziell, da es den Grundstein für die heutige Hegemonie des US-Dollars als globale Leitwährung und die Entstehung von Institutionen wie dem IWF und der Weltbank legte."
+    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, globalen Auswirkungen, das im Nachhinein oft rationalisiert wird.",
+    "details": "Der Begriff wurde durch den Autor Nassim Nicholas Taleb geprägt und beschreibt Ereignisse, die außerhalb der normalen statistischen Erwartung liegen (Fat-Tail-Risiken). Weil solche Schocks wie die Finanzkrise 2008 oder die Covid-19-Pandemie in herkömmlichen Risikomodellen (wie Value-at-Risk) unterschätzt werden, führen sie regelmäßig zu Systemkaskaden und dramatischen Marktreaktionen. Für Investoren bedeutet dies, dass Portfolios nicht nur gegen wahrscheinliche Risiken, sondern auch strukturell gegen extreme Unwägbarkeiten abgesichert sein müssen.",
+    "takeaway": "Verlasse dich bei Risikoanalysen niemals blind auf historische Daten, da die wichtigsten Marktereignisse oft völlig neuartig und unberechenbar sind."
   }
 }
