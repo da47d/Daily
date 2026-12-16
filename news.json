@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "G20-Gipfel in Miami: Trump und Xi wollen Handelskonflikt einfrieren",
-      "summary": "Beim opulenten G20-Gipfel in den USA zeichnet sich ein Waffenstillstand im Zollstreit zwischen den USA und China ab. Kanzler Merz nutzte das Treffen zudem für deutliche Worte Richtung Moskau."
+      "headline": "G20-Gipfel in Miami: KI, Energie und Handelskonflikte im Fokus",
+      "summary": "Beim G20-Gipfel dominierten Zukunftsthemen wie künstliche Intelligenz und sichere Energiequellen die Gespräche. Zudem zeichnet sich ab, dass China und die USA ihren Handelskonflikt vorerst einfrieren."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Australien will KI-Konzerne nach Hacking-Welle in die Pflicht nehmen",
-      "summary": "Nach einer massiven Hacking-Welle auf Unternehmen und Behörden sucht Premierminister Anthony Albanese beim G20-Gipfel den direkten Schulterschluss mit Big-Tech-Chefs. Ziel ist eine stärkere Regulierung und Verantwortung der KI-Anbieter."
+      "headline": "Krieg in der Ukraine: Selenskyj bietet Rücktritt für Frieden an",
+      "summary": "Der ukrainische Präsident hat überraschend seinen Rücktritt für den Fall eines KriegsEndes in Aussicht gestellt. Währenddessen erschüttern neue Angriffe auf Kiew und ein historischer Gefangenenaustausch das Land."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "EZB präsentiert neue Euro-Banknoten mit Tiermotiven",
-      "summary": "Nach einer breiten Bürgerbefragung hat die Europäische Zentralbank das designierte Design der künftigen Euro-Scheine vorgestellt. Anstelle historischer Persönlichkeiten zieren künftig europäische Vögel wie der Basstölpel die Banknoten."
+      "headline": "DAX unter Druck: Märkte leiden unter Konjunktur- und Zinssorgen",
+      "summary": "Entgegen dem saisonalen Trend kommt der deutsche Leitindex aktuell nicht voran und fällt deutlich zurück. Belastet wird das Parkett vor allem von anhaltenden Ängsten bezüglich der Zinsentwicklung und der allgemeinen Wirtschaftslage."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Schweizer Pensionskassen profitieren vom Börsenboom",
-      "summary": "Während die AHV mit Milliardenlücken kämpft, verzeichnen Schweizer Pensionskassen dank starker Kapitalmärkte exzellente Renditen. Die Differenz zwischen den Top-Performern und Nachzüglern bleibt allerdings enorm."
+      "headline": "EU-Industriepolitik: Protektionismus mit Schweizer Ausnahme",
+      "summary": "Die EU bevorzugt bei öffentlichen Ausschreibungen künftig verstärkt europäische Firmen, gewährt der Schweiz jedoch einen Sonderstatus. Damit sollen drohende Nachteile für Schweizer Unternehmen im Binnenmarkt abgewendet werden."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Perplexity sichert sich Bewertung von 35 Milliarden Dollar",
-      "summary": "Die KI-Suchplattform Perplexity schließt eine neue Finanzierungsrunde mit prominenter Beteiligung von Nvidia ab. Der massive Bewertungssprung spiegelt den erfolgreichen Pivot hin zu Enterprise-KI-Lösungen wider."
+      "headline": "Milliarden-Deal: Netflix sichert sich Rechte für Fussball-WM",
+      "summary": "Der Streaming-Riese zahlt knapp 4 Milliarden Dollar für die Übertragungsrechte der kommenden zwei Fussball-Weltmeisterschaften. Damit setzt das Unternehmen massiv auf Live-Sport, um weiteres Wachstum zu generieren."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Microsoft untersucht europaweiten Ausfall von Microsoft 365",
-      "summary": "Eine neue Störung legt weltweit wichtige Cloud-Dienste wie Teams, SharePoint und OneDrive lahm. Die meisten Fehlermeldungen konzentrieren sich dabei auf den europäischen Raum."
+      "headline": "Tesla erhält EU-Freigabe für fortschrittliches Fahrassistenzsystem",
+      "summary": "Die Europäische Union hat offiziell grünes Licht für Teslas Fahrassistenzsoftware gegeben. Dies ist ein wichtiger Meilenstein für den Autobauer auf dem europäischen Markt und für Elon Musks weitreichende Ziele."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Antares Nuclear sammelt 935 Millionen Dollar für Mini-Reaktoren ein",
-      "summary": "Getrieben vom massiven Energiebedarf der KI-Industrie hat das Fissions-Startup Antares Nuclear in Rekordzeit frisches Kapital für kleine modulare Reaktoren eingeworben. Die Technologie soll unter anderem das US-Militär versorgen."
+      "headline": "Goodfire sichert sich 200 Millionen US-Dollar bei hoher Bewertung",
+      "summary": "Das erst 2024 gegründete Startup Goodfire hat in einer neuen Finanzierungsrunde 200 Millionen Dollar bei einer Bewertung von 2,1 Milliarden Dollar eingesammelt. Das Unternehmen agiert als KI-Sicherheitsauditor für OpenAI."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "ClickHouse verdoppelt Bewertung auf 25 Milliarden Dollar",
-      "summary": "Das auf Datenbanken für KI-Agenten spezialisierte Startup ClickHouse hat in einer neuen Runde 500 Millionen Dollar von Goldman Sachs eingesammelt. Damit verdoppelte sich die Unternehmensbewertung innerhalb von nur einem Jahr."
+      "headline": "Ex-Sequoia-Investoren gründen neuen Fonds über 335 Millionen US-Dollar",
+      "summary": "Drei ehemalige Partner von Sequoia Capital haben einen neuen Venture-Capital-Fonds aufgelegt. Das Kapital ist gezielt für Investitionen in indische Gründer mit Check-Größen zwischen 5 und 30 Millionen Dollar bestimmt."
     }
   ],
   "learning": {
-    "topic": "Das Black-Swan-Konzept",
-    "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, globalen Auswirkungen, das im Nachhinein oft rationalisiert wird.",
-    "details": "Der Begriff wurde durch den Autor Nassim Nicholas Taleb geprägt und beschreibt Ereignisse, die außerhalb der normalen statistischen Erwartung liegen (Fat-Tail-Risiken). Weil solche Schocks wie die Finanzkrise 2008 oder die Covid-19-Pandemie in herkömmlichen Risikomodellen (wie Value-at-Risk) unterschätzt werden, führen sie regelmäßig zu Systemkaskaden und dramatischen Marktreaktionen. Für Investoren bedeutet dies, dass Portfolios nicht nur gegen wahrscheinliche Risiken, sondern auch strukturell gegen extreme Unwägbarkeiten abgesichert sein müssen.",
-    "takeaway": "Verlasse dich bei Risikoanalysen niemals blind auf historische Daten, da die wichtigsten Marktereignisse oft völlig neuartig und unberechenbar sind."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Unterscheidung zwischen Pre-Money und Post-Money ist entscheidend, um den tatsächlichen Wert eines Startups vor und nach einer Finanzierungsrunde zu berechnen.",
+    "details": "Die Pre-Money-Bewertung ist der Unternehmenswert, bevor das frische Kapital des Investors fließt. Addiert man diesen Betrag zum Investment (den sogenannten 'Cash in'), erhält man die Post-Money-Bewertung. Letztere ist die mathematische Basis, anhand derer die prozentuale Beteiligung des Investors ('Dilution') direkt ermittelt wird.",
+    "takeaway": "Achte bei Verhandlungen immer darauf, ob von Pre- oder Post-Money gesprochen wird – ein Missverständnis führt sofort zu falschen Anteilsberechnungen."
   }
 }
