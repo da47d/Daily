@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Zoll-Deal mit den USA bringt Schweizer Exportbranchen Entlastung",
-      "summary": "Die Geschäftsprüfungskommission der Schweiz übt zwar Kritik an der intransparenten Entstehung des Zoll-Deals mit den USA vom November 2025. Für die betroffenen Exportbranchen bedeutete die Vereinbarung jedoch eine spürbare wirtschaftliche Entlastung."
+      "headline": "Milliarden-Rüstungsdeal zwischen Deutschland und Israel besiegelt",
+      "summary": "Die Bundeswehr beschafft in einem 4,3-Milliarden-Euro-Geschäft hochentwickelte Raketen aus Israel. Später ist auch eine Produktion direkt in Deutschland geplant."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Auswärtiges Amt sieht fragile Stabilisierung in Syrien",
-      "summary": "Einem vertraulichen Lagebericht des Auswärtigen Amtes zufolge verbessert sich die Sicherheitslage in Syrien zwar, bleibt jedoch hochgradig fragil. Solche geopolitischen Unsicherheiten in Krisenregionen beeinflussen oft indirekt die globalen Energiemärkte."
+      "headline": "US-Kongress überstimmt Trump beim Epstein-Gesetz",
+      "summary": "Sowohl Repräsentantenhaus als auch Senat haben das Veto von Präsident Trump erfolgreich überstimmt. Damit tritt das Gesetz zur umfassenden Aufarbeitung des Skandals offiziell in Kraft."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "DAX startet stark und deutsche Wirtschaft zeigt mehr Zuversicht",
-      "summary": "Gestützt von positiven US-Halbleiterwerten und steigenden Industrieaufträgen ist der DAX über die Marke von 25.000 Punkten gestartet. Zudem stieg der ifo-Geschäftsklima-Index im Dezember zum achten Mal in Folge auf den höchsten Stand seit Frühjahr 2023."
+      "headline": "EZB erhöht Leitzinsen zum dritten Mal im laufenden Jahr",
+      "summary": "Angesichts der hartnäckig hohen Inflation zieht die Europäische Zentralbank die Zinszügel weiter an. Der DAX zeigte sich von dem Schritt unbeeindruckt und hielt seine Gewinne."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Spanier Hernández de Cos wird neuer EZB-Präsident",
-      "summary": "In der europäischen Geldpolitik stehen personelle Weichenstellungen an, da der Spanier Hernández de Cos die Nachfolge an der EZB-Spitze antreten soll. Seine künftige Zinspolitik wird maßgeblich über die Liquidität und Inflation im Euroraum entscheiden."
+      "headline": "Bundestag beschließt milliardenschwere Investitionspflicht für Streamingdienste",
+      "summary": "Internationale Plattformen wie Netflix und Amazon Prime werden künftig zu festen Finanzbeiträgen für deutsche Produktionen verpflichtet. Ziel ist die Stärkung des heimischen Medienstandorts durch massive Reinvestitionen."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "EU-Kommission verhängt Rekordstrafe von 1,9 Milliarden Euro gegen TikTok",
-      "summary": "Wegen Verstößen gegen das Gesetz über digitale Dienste und eines süchtig machenden Designs muss TikTok eine Milliardenstrafe zahlen. Zudem fordert die EU einen grundlegenden Umbau der Plattform zum Schutz Minderjähriger."
+      "headline": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen Tiktok",
+      "summary": "Die EU-Kommission wirft dem Videoportal vor, Kinder mit süchtig machenden Algorithmen zu gefährden. Neben der saftigen Geldbusse fordert Brüssel tiefgreifende Korrekturen am Geschäftsmodell."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia-Chef Jensen Huang nach Affären-Skandal im Fokus",
-      "summary": "Medienberichten zufolge räumte Nvidia-CEO Jensen Huang im Zuge einer Affäre um eine mutmaßliche chinesische Spionin weitere Vorkommnisse ein. Der Fall führte zu einem vorübergehenden Rücktritt und einer bemerkenswerten Rückkehr an die Konzernspitze."
+      "headline": "Nvidia-Affäre: US-Handelsminister kündigt baldige Anklage an",
+      "summary": "Der Fall um den CEO Jensen Huang und eine mutmassliche chinesische Spionin zieht Kreise. US-Handelsminister Lutnick kündigte rechtliche Schritte an, während der Druck auf das Unternehmen wächst."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Ribbit Capital plant 1,5 Milliarden US-Dollar für drei neue Fonds",
-      "summary": "Der bekannte Fintech-VC Ribbit Capital legt drei neue Investmentvehikel auf, die jeweils ein Fundraising-Ziel von 500 Millionen US-Dollar verfolgen. Damit unterstreicht der Investor seinen anhaltenden Fokus auf wachstumsstarke Finanztechnologien."
+      "headline": "Finnisches Startup will italienischen Raketenbauer Avio übernehmen",
+      "summary": "Mit dem Deal will sich das nordische Unternehmen als europäischer Konkurrent zu SpaceX positionieren. In Rom stößt der geplante Ausverkauf von Schlüsseltechnologie allerdings auf harten politischen Widerstand."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Tesla treibt regulatorischen Vorstoß für Robotaxis in Kalifornien voran",
-      "summary": "Tesla hat die zweite Stufe im langwierigen behördlichen Prozess zur Einführung eines kommerziellen Robotaxi-Dienstes in Kalifornien eingeleitet. Dafür wurde offiziell eine Testgenehmigung für völlig driverless fahrende Fahrzeuge beantragt."
+      "headline": "Mistral AI greift Chinas Open-Source-Modelle an",
+      "summary": "Das französische KI-Einhorn hat zwei kompakte, hocheffiziente Open-Weight-Modelle veröffentlicht. Damit will das Startup im globalen Wettlauf um die leistungsfähigste Open-Source-KI an die Spitze rücken."
     }
   ],
   "learning": {
-    "topic": "Das Black-Swan-Konzept",
+    "topic": "Das Bretton-Woods-System",
     "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, globalen Auswirkungen, das im Nachhinein oft rationalisiert wird.",
-    "details": "Der Begriff wurde durch den Autor und ehemaligen Trader Nassim Nicholas Taleb populär gemacht. An den Finanzmärkten führen solche Schocks – wie der Ausbruch der Finanzkrise 2008 oder die COVID-19-Pandemie – zu panikartigen Kursverbrüchen, weil klassische Risikomodelle (wie der Value at Risk) extrem seltene Extremwerte statistisch ausschließen. Investoren versuchen sich dagegen abzusichern, indem sie asymmetrische Portfolios aufbauen, die von extremen Marktbewegungen überproportional profitieren.",
-    "takeaway": "Verlasse dich bei der Portfoliostrukturierung niemals blind auf historische Normalverteilungen, sondern plane stets Puffer für unvorhersehbare, systemische Extremereignisse ein."
+    "concept": "Ein nach dem Zweiten Weltkrieg geschaffenes Währungssystem, das feste Wechselkurse an den US-Dollar koppelte, welcher seinerseits an Gold gebunden war.",
+    "details": "Im Jahr 1944 trafen sich Delegierte aus 44 Staaten im US-amerikanischen Bretton Woods, um ein stabiles Nachkriegsfinanzsystem zu etablieren und Währungskriege zu verhindern. Der US-Dollar wurde zur globalen Leitwährung ernannt und zum festen Kurs von 35 US-Unzen pro Feinunze Gold konvertiert, während alle anderen Währungen feste Wechselkurse zum Dollar hielten. Dieses System brach in den 1970er Jahren endgültig zusammen, da die USA aufgrund steigender Staatsausgaben nicht mehr genügend Goldreserven zur Einlösung aller im Ausland zirkulierenden Dollars besaßen, was zum Übergang zu flexiblen Wechselkursen führte.",
+    "takeaway": "Das Bretton-Woods-System legte den Grundstein für globale Institutionen wie den IWF und die Weltbank, zeigt aber historisch, dass starre Goldbindungen in wachsenden Volkswirtschaften enormen Druck erzeugen."
   }
 }
