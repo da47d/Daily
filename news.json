@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "USA planen strikte Sperren für geschmuggelte Halbleiter nach China",
-      "summary": "Handelsminister Lutnick kündigt an, dass Chiphersteller Software integrieren müssen, um exportkontrollierte Prozessoren bei einem Schmuggel nach China unbrauchbar zu machen. Gleichzeitig will der US-Kongress den heimischen Markt durch ein langfristiges Verbot chinesischer Autos vor günstiger Konkurrenz schützen."
+      "headline": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
+      "summary": "Deutschland und Frankreich halten künftig gleich viele Anteile am Rüstungskonzern KNDS, dem Hersteller des Leopard 2. Der milliardenschwere Einstieg unterstreicht die zunehmende Verflechtung von Staat und Rüstungsindustrie in Europa."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Ukraine greift Krim-Brücke an und verschärft geopolitische Spannungen",
-      "summary": "Nach russischen Angaben hat die Ukraine erneut die strategisch wichtige Krim-Brücke attackiert, woraufhin der Verkehr eingestellt wurde. Die Route dient der russischen Armee primär für den Transport militärischer Ausrüstung in die Krisenregion."
+      "headline": "Ex-Kanzler Schröder lässt Position bei russischer Supermarktkette ruhen",
+      "summary": "Infolge neuer EU-Sanierungen gegen Russland zieht sich Altkanzler Gerhard Schröder aus dem Aufsichtsrat der Supermarktkette Hyperglobus zurück. Der Schritt verdeutlicht den anhaltenden wirtschaftlichen Druck auf westliche Exponenten in Russland."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "EZB erhöht Leitzinsen zum dritten Mal in Folge",
-      "summary": "Angesichts der hartnäckigen Inflation reagiert die Europäische Zentralbank mit einem weiteren Zinsschritt nach oben. Der zukünftige Kurs bleibt jedoch unter dem Nachfolger der scheidenden Präsidentin Christine Lagarde ungewiss."
+      "headline": "Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
+      "summary": "Mit einer erneuten Anhebung auf 1,5 Prozent stemmt sich die japanische Notenbank gegen die anhaltende Yen-Schwäche. Damit folgt sie dem globalen Trend restriktiver Geldpolitik zur Inflationsbekämpfung."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Bank of Japan hebt Leitzins auf das Niveau von 1995 an",
-      "summary": "In ihrer dritten Zinsanhebung seit Juni treibt die japanische Notenbank den Leitzins auf 1,5 Prozent. Die anhaltende Schwäche des Yen schürt dabei Spekulationen über mögliche Interventionen am Devisenmarkt."
+      "headline": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
+      "summary": "Die Europäische Zentralbank reagiert mit dem Zinsschritt auf die hartnäckig hohe Inflation im Euroraum. Der zukünftige Kurs bleibt jedoch ungewiss und hängt stark von der Nachfolgeregelung an der EZB-Spitze ab."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
       "headline": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen Tiktok",
-      "summary": "Wegen süchtig machender Algorithmen und des verbotenen Werbens um Kinder muss die Videoplattform eine massive Geldstrafe zahlen. Zudem fordert die EU tiefgreifende Anpassungen am Geschäftsmodell."
+      "summary": "Wegen süchtig machender Algorithmen und des Schutzes von Minderjährigen geht die EU-Kommission hart gegen die Social-Media-Plattform vor. Neben der massiven Geldbusse fordert Brüssel fundamentale Änderungen am Geschäftsmodell."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Kongress überstimmt Trumps Veto beim Epstein-Gesetz",
-      "summary": "Trotz der Blockadeversuche des US-Präsidenten setzt der Kongress die Aufklärung des Epstein-Skandals durch. Damit steht die Freigabe sensibler Regierungsakten bevor."
+      "headline": "Deutsche Handballerinnen erreichen EM-Finale",
+      "summary": "Durch einen 29:25-Halbfinalsieg gegen Ungarn stehen die DHB-Frauen erstmals seit 32 Jahren im Finale einer Europameisterschaft. Damit ist den Spielerinnen die Silbermedaille bereits sicher."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Indische Deep-Tech-Startups kämpfen mit sinkender Risikobereitschaft",
-      "summary": "Die Zahl der indischen Start-ups aus dem Deep-Tech-Sektor, die eine erste Finanzierung erhielten, ist im Jahresvergleich stark eingebrochen. Venture Capitalists zeigen sich bei kapitalintensiven Zukunftstechnologien deutlich zurückhaltender."
+      "headline": "Thinking Machines launcht Echtzeit-KI-Modell",
+      "summary": "Das von Mira Murati gegründete Startup hat nach turbulenten Monaten eine erste Vorschau seines Echtzeit-KI-Modells veröffentlicht. Dies markiert einen wichtigen frühen Meilenstein im hart umkämpften KI-Markt."
     },
     {
-      "tag": "STARTUPS & VC",
-      "headline": "Mistral AI kontert chinesische Vorherrschaft mit neuen offenen Modellen",
-      "summary": "Das französische KI-Startup hat zwei kleinere, hocheffiziente Open-Weight-Modelle veröffentlicht, die es mit führenden asiatischen Konkurrenten aufnehmen können. Damit positioniert sich das Unternehmen an der europäischen KI-Front."
+      "tag": "VC & TECH",
+      "headline": "Indiens Deep-Tech-Sektor leidet unter sinkender Risikobereitschaft",
+      "summary": "Die Zahl der indischen Deep-Tech-Startups, die eine initiale Finanzierung sichern konnten, ist im vergangenen Jahr drastisch gefallen. Dies offenbart eine zunehmende Diskrepanz zwischen ambitionierten Zukunftstechnologien und der Vorsicht von Venture Capitalists."
     }
   ],
   "learning": {
-    "topic": "Das Short Squeeze",
-    "category": "Finanzprodukte verständlich erklärt",
-    "concept": "Ein Short Squeeze beschreibt eine plötzliche Marktdynamik, bei der stark leerverkaufte Aktien rasant im Kurs steigen und Short-Seller massenhaft zum Rückkauf zwingen.",
-    "details": "Wer Aktien leerverkauft (shorten), leiht sich die Papiere von einem Broker, verkauft sie sofort am Markt und hofft, sie später billiger zurückzukaufen. Steigt der Aktienkurs stattdessen unerwartet stark an – oft angetrieben durch positive Nachrichten oder kooperatives Retail-Trading –, entstehen den Leerverkäufern immense Verluste. Um ihre Positionen zu glattstellen, müssen sie die Aktien am Markt zurückkaufen. Dieser erzwungene Kaufdruck treibt den Kurs weiter in die Höhe, was wie eine Kettenreaktion wirkt und noch mehr Short-Seller zur Kapitulation zwingt.",
-    "takeaway": "Hohe Short-Quoten (Short Interest) bei Aktien sind riskant: Sie bieten das Potenzial für explosive Kursrallyes nach oben, sollten unerwartet positive Impulse den Markt treffen."
+    "topic": "Das Bretton-Woods-System",
+    "category": "Historische Finanzereignisse & Krisen",
+    "concept": "Ein nach dem Zweiten Weltkrieg geschaffenes Währungssystem, das feste Wechselkurse etablierte, indem Währungen an den US-Dollar gekoppelt und dieser wiederum an Gold gebunden wurde.",
+    "details": "Im Juli 1944 einigten sich Delegierte aus 44 Staaten im US-amerikanischen Bretton Woods darauf, den US-Dollar als globale Ankerwährung zu definieren, die zum festen Kurs von 35 US-Dollar pro Feinunze in Gold einlösbar war. Die übrigen Teilnehmerstaaten koppelten ihre Währungen an den Dollar und mussten intervenieren, um die Wechselkursbandbreiten zu verteilen. Das System brach in den 1970er Jahren endgültig zusammen, da die USA durch Inflation und steigende Staatsausgaben nicht mehr genügend Goldreserven hielten, um die Menge an ausgegebenen US-Dollar zu decken, was US-Präsident Nixon 1971 zur Aussetzung der Goldkonvertibilität zwang.",
+    "takeaway": "Bretton Woods legte das Fundament für moderne globale Institutionen wie IWF und Weltbank, zeigte jedoch die inhärente Instabilität starrer Wechselkurse gegenüber geldpolitischer Inflation."
   }
 }
