@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Milliarden-Rüstungsdeal zwischen Deutschland und Israel besiegelt",
-      "summary": "Die Bundeswehr beschafft in einem 4,3-Milliarden-Euro-Geschäft hochentwickelte Raketen aus Israel. Später ist auch eine Produktion direkt in Deutschland geplant."
+      "headline": "USA planen strikte Sperren für geschmuggelte Halbleiter nach China",
+      "summary": "Handelsminister Lutnick kündigt an, dass Chiphersteller Software integrieren müssen, um exportkontrollierte Prozessoren bei einem Schmuggel nach China unbrauchbar zu machen. Gleichzeitig will der US-Kongress den heimischen Markt durch ein langfristiges Verbot chinesischer Autos vor günstiger Konkurrenz schützen."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "US-Kongress überstimmt Trump beim Epstein-Gesetz",
-      "summary": "Sowohl Repräsentantenhaus als auch Senat haben das Veto von Präsident Trump erfolgreich überstimmt. Damit tritt das Gesetz zur umfassenden Aufarbeitung des Skandals offiziell in Kraft."
+      "headline": "Ukraine greift Krim-Brücke an und verschärft geopolitische Spannungen",
+      "summary": "Nach russischen Angaben hat die Ukraine erneut die strategisch wichtige Krim-Brücke attackiert, woraufhin der Verkehr eingestellt wurde. Die Route dient der russischen Armee primär für den Transport militärischer Ausrüstung in die Krisenregion."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "EZB erhöht Leitzinsen zum dritten Mal im laufenden Jahr",
-      "summary": "Angesichts der hartnäckig hohen Inflation zieht die Europäische Zentralbank die Zinszügel weiter an. Der DAX zeigte sich von dem Schritt unbeeindruckt und hielt seine Gewinne."
+      "headline": "EZB erhöht Leitzinsen zum dritten Mal in Folge",
+      "summary": "Angesichts der hartnäckigen Inflation reagiert die Europäische Zentralbank mit einem weiteren Zinsschritt nach oben. Der zukünftige Kurs bleibt jedoch unter dem Nachfolger der scheidenden Präsidentin Christine Lagarde ungewiss."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Bundestag beschließt milliardenschwere Investitionspflicht für Streamingdienste",
-      "summary": "Internationale Plattformen wie Netflix und Amazon Prime werden künftig zu festen Finanzbeiträgen für deutsche Produktionen verpflichtet. Ziel ist die Stärkung des heimischen Medienstandorts durch massive Reinvestitionen."
+      "headline": "Bank of Japan hebt Leitzins auf das Niveau von 1995 an",
+      "summary": "In ihrer dritten Zinsanhebung seit Juni treibt die japanische Notenbank den Leitzins auf 1,5 Prozent. Die anhaltende Schwäche des Yen schürt dabei Spekulationen über mögliche Interventionen am Devisenmarkt."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
       "headline": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen Tiktok",
-      "summary": "Die EU-Kommission wirft dem Videoportal vor, Kinder mit süchtig machenden Algorithmen zu gefährden. Neben der saftigen Geldbusse fordert Brüssel tiefgreifende Korrekturen am Geschäftsmodell."
+      "summary": "Wegen süchtig machender Algorithmen und des verbotenen Werbens um Kinder muss die Videoplattform eine massive Geldstrafe zahlen. Zudem fordert die EU tiefgreifende Anpassungen am Geschäftsmodell."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Nvidia-Affäre: US-Handelsminister kündigt baldige Anklage an",
-      "summary": "Der Fall um den CEO Jensen Huang und eine mutmassliche chinesische Spionin zieht Kreise. US-Handelsminister Lutnick kündigte rechtliche Schritte an, während der Druck auf das Unternehmen wächst."
+      "headline": "Kongress überstimmt Trumps Veto beim Epstein-Gesetz",
+      "summary": "Trotz der Blockadeversuche des US-Präsidenten setzt der Kongress die Aufklärung des Epstein-Skandals durch. Damit steht die Freigabe sensibler Regierungsakten bevor."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Finnisches Startup will italienischen Raketenbauer Avio übernehmen",
-      "summary": "Mit dem Deal will sich das nordische Unternehmen als europäischer Konkurrent zu SpaceX positionieren. In Rom stößt der geplante Ausverkauf von Schlüsseltechnologie allerdings auf harten politischen Widerstand."
+      "headline": "Indische Deep-Tech-Startups kämpfen mit sinkender Risikobereitschaft",
+      "summary": "Die Zahl der indischen Start-ups aus dem Deep-Tech-Sektor, die eine erste Finanzierung erhielten, ist im Jahresvergleich stark eingebrochen. Venture Capitalists zeigen sich bei kapitalintensiven Zukunftstechnologien deutlich zurückhaltender."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Mistral AI greift Chinas Open-Source-Modelle an",
-      "summary": "Das französische KI-Einhorn hat zwei kompakte, hocheffiziente Open-Weight-Modelle veröffentlicht. Damit will das Startup im globalen Wettlauf um die leistungsfähigste Open-Source-KI an die Spitze rücken."
+      "headline": "Mistral AI kontert chinesische Vorherrschaft mit neuen offenen Modellen",
+      "summary": "Das französische KI-Startup hat zwei kleinere, hocheffiziente Open-Weight-Modelle veröffentlicht, die es mit führenden asiatischen Konkurrenten aufnehmen können. Damit positioniert sich das Unternehmen an der europäischen KI-Front."
     }
   ],
   "learning": {
-    "topic": "Das Bretton-Woods-System",
-    "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Ein nach dem Zweiten Weltkrieg geschaffenes Währungssystem, das feste Wechselkurse an den US-Dollar koppelte, welcher seinerseits an Gold gebunden war.",
-    "details": "Im Jahr 1944 trafen sich Delegierte aus 44 Staaten im US-amerikanischen Bretton Woods, um ein stabiles Nachkriegsfinanzsystem zu etablieren und Währungskriege zu verhindern. Der US-Dollar wurde zur globalen Leitwährung ernannt und zum festen Kurs von 35 US-Unzen pro Feinunze Gold konvertiert, während alle anderen Währungen feste Wechselkurse zum Dollar hielten. Dieses System brach in den 1970er Jahren endgültig zusammen, da die USA aufgrund steigender Staatsausgaben nicht mehr genügend Goldreserven zur Einlösung aller im Ausland zirkulierenden Dollars besaßen, was zum Übergang zu flexiblen Wechselkursen führte.",
-    "takeaway": "Das Bretton-Woods-System legte den Grundstein für globale Institutionen wie den IWF und die Weltbank, zeigt aber historisch, dass starre Goldbindungen in wachsenden Volkswirtschaften enormen Druck erzeugen."
+    "topic": "Das Short Squeeze",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Ein Short Squeeze beschreibt eine plötzliche Marktdynamik, bei der stark leerverkaufte Aktien rasant im Kurs steigen und Short-Seller massenhaft zum Rückkauf zwingen.",
+    "details": "Wer Aktien leerverkauft (shorten), leiht sich die Papiere von einem Broker, verkauft sie sofort am Markt und hofft, sie später billiger zurückzukaufen. Steigt der Aktienkurs stattdessen unerwartet stark an – oft angetrieben durch positive Nachrichten oder kooperatives Retail-Trading –, entstehen den Leerverkäufern immense Verluste. Um ihre Positionen zu glattstellen, müssen sie die Aktien am Markt zurückkaufen. Dieser erzwungene Kaufdruck treibt den Kurs weiter in die Höhe, was wie eine Kettenreaktion wirkt und noch mehr Short-Seller zur Kapitulation zwingt.",
+    "takeaway": "Hohe Short-Quoten (Short Interest) bei Aktien sind riskant: Sie bieten das Potenzial für explosive Kursrallyes nach oben, sollten unerwartet positive Impulse den Markt treffen."
   }
 }
