@@ -2,56 +2,57 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-      "summary": "Deutschland und Frankreich halten künftig gleich viele Anteile am Rüstungskonzern KNDS, dem Hersteller des Leopard 2. Der milliardenschwere Einstieg unterstreicht die zunehmende Verflechtung von Staat und Rüstungsindustrie in Europa."
+      "headline": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "summary": "Im Schwarzen Meer wurden vor der rumänischen Küste drei Handelsschiffe mutmaßlich mit Drohnen attackiert. Rumänien macht Russland direkt für diese Angriffe verantwortlich."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Ex-Kanzler Schröder lässt Position bei russischer Supermarktkette ruhen",
-      "summary": "Infolge neuer EU-Sanierungen gegen Russland zieht sich Altkanzler Gerhard Schröder aus dem Aufsichtsrat der Supermarktkette Hyperglobus zurück. Der Schritt verdeutlicht den anhaltenden wirtschaftlichen Druck auf westliche Exponenten in Russland."
+      "headline": "Keine chinesischen Autos für 15 Jahre in den USA",
+      "summary": "Der US-Kongress plant ein 15-jähriges Verbot chinesischer Fahrzeuge zum Schutz heimischer Autobauer. Zudem soll verhindert werden, dass Autos und Software als Spionagewerkzeug genutzt werden."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
-      "summary": "Mit einer erneuten Anhebung auf 1,5 Prozent stemmt sich die japanische Notenbank gegen die anhaltende Yen-Schwäche. Damit folgt sie dem globalen Trend restriktiver Geldpolitik zur Inflationsbekämpfung."
+      "headline": "Bank of Japan hebt Leitzins auf 1,5 Prozent an",
+      "summary": "In ihrer dritten Zinsanhebung seit Juni treibt die japanische Notenbank den Leitzins auf den höchsten Stand seit 1995. Die anhaltende Yen-Schwäche schürt Spekulationen über Interventionen am Devisenmarkt."
     },
     {
       "tag": "MACRO ECONOMY",
       "headline": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
-      "summary": "Die Europäische Zentralbank reagiert mit dem Zinsschritt auf die hartnäckig hohe Inflation im Euroraum. Der zukünftige Kurs bleibt jedoch ungewiss und hängt stark von der Nachfolgeregelung an der EZB-Spitze ab."
+      "summary": "Mit dem Zinsschritt reagiert die Europäische Zentralbank auf die hartnäckig hohe Inflation. Der künftige geldpolitische Kurs bleibt unter einer Wolke der Unsicherheit."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen Tiktok",
-      "summary": "Wegen süchtig machender Algorithmen und des Schutzes von Minderjährigen geht die EU-Kommission hart gegen die Social-Media-Plattform vor. Neben der massiven Geldbusse fordert Brüssel fundamentale Änderungen am Geschäftsmodell."
+      "headline": "Kohle im Rekordjahr durch den Nahostkonflikt",
+      "summary": "Entgegen den Prognosen für 2026 erlebt der weltweite Kohleverbrauch ein Rekordhoch. Grund dafür sind der Iran-Krieg und stark verteuertes Flüssiggas."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Deutsche Handballerinnen erreichen EM-Finale",
-      "summary": "Durch einen 29:25-Halbfinalsieg gegen Ungarn stehen die DHB-Frauen erstmals seit 32 Jahren im Finale einer Europameisterschaft. Damit ist den Spielerinnen die Silbermedaille bereits sicher."
+      "headline": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen Tiktok",
+      "summary": "Die EU-Kommission ahndet süchtig machende Algorithmen, die Kinder über raffinierte Anreize verführen. Tiktok muss neben der Busse auch sein Geschäftsmodell tiefgreifend anpassen."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Thinking Machines launcht Echtzeit-KI-Modell",
-      "summary": "Das von Mira Murati gegründete Startup hat nach turbulenten Monaten eine erste Vorschau seines Echtzeit-KI-Modells veröffentlicht. Dies markiert einen wichtigen frühen Meilenstein im hart umkämpften KI-Markt."
+      "headline": "Sequoias Returns halten stand, während Peers straucheln",
+      "summary": "Ein Blick in das UC-Portfolio zeigt, dass die Performance von Sequoia im Gegensatz zu vielen Wettbewerbern stabil bleibt. In der Venture-Capital-Welt garantiert ein exzellenter Fonds jedoch selten den Erfolg des nächsten."
     },
     {
-      "tag": "VC & TECH",
-      "headline": "Indiens Deep-Tech-Sektor leidet unter sinkender Risikobereitschaft",
-      "summary": "Die Zahl der indischen Deep-Tech-Startups, die eine initiale Finanzierung sichern konnten, ist im vergangenen Jahr drastisch gefallen. Dies offenbart eine zunehmende Diskrepanz zwischen ambitionierten Zukunftstechnologien und der Vorsicht von Venture Capitalists."
+      "tag": "STARTUPS & VC",
+      "headline": "Indiens Deep-Tech-Ambitionen treffen auf Risikoaversion",
+      "summary": "Die Zahl der indischen Deep-Tech-Startups, die eine erste institutionelle Finanzierung sichern konnten, ist im Jahr 2026 drastisch eingebrochen. Dies verdeutlicht die aktuell stark gesunkene Risikobereitschaft von VCs in der Region."
     }
   ],
   "learning": {
-    "topic": "Das Bretton-Woods-System",
-    "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Ein nach dem Zweiten Weltkrieg geschaffenes Währungssystem, das feste Wechselkurse etablierte, indem Währungen an den US-Dollar gekoppelt und dieser wiederum an Gold gebunden wurde.",
-    "details": "Im Juli 1944 einigten sich Delegierte aus 44 Staaten im US-amerikanischen Bretton Woods darauf, den US-Dollar als globale Ankerwährung zu definieren, die zum festen Kurs von 35 US-Dollar pro Feinunze in Gold einlösbar war. Die übrigen Teilnehmerstaaten koppelten ihre Währungen an den Dollar und mussten intervenieren, um die Wechselkursbandbreiten zu verteilen. Das System brach in den 1970er Jahren endgültig zusammen, da die USA durch Inflation und steigende Staatsausgaben nicht mehr genügend Goldreserven hielten, um die Menge an ausgegebenen US-Dollar zu decken, was US-Präsident Nixon 1971 zur Aussetzung der Goldkonvertibilität zwang.",
-    "takeaway": "Bretton Woods legte das Fundament für moderne globale Institutionen wie IWF und Weltbank, zeigte jedoch die inhärente Instabilität starrer Wechselkurse gegenüber geldpolitischer Inflation."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Unterscheidung zwischen der Unternehmensbewertung vor und nach einer frischen Kapitalspritze entscheidet über die Verwässerung der Altgesellschafter.",
+    "details": "Die Pre-Money-Bewertung ist der agreed Value des Startups, bevor das neue Investment auf das Bankkonto fließt. Addiert man das frische Kapital (Investment Amount) hinzu, erhält man die Post-Money-Bewertung. Gründer tappen oft in die Falle, den prozentualen Anteil der Investoren anhand des falschen Werts zu berechnen: Der Anteil des Investors bemisst sich immer am Post-Money-Wert (Investment dividiert durch Post-Money-Bewertung). Bei einer Down Round sinkt die Pre-Money-Bewertung unter den Wert vorheriger Finanzierungsrunden, was durch vertragliche Schutzmechanismen (Anti-Dilution-Klauseln) zu massiven Verwässerungen für Gründer führen kann.",
+    "term": "Post-Money = Pre-Money + Investment",
+    "takeaway": "Merke für jede Verhandlung: Wer die Pre-Money-Bewertung verhandelt, bestimmt indirekt über die Höhe der Verwässerung der Altgesellschafter nach dem Deal."
   }
 }
