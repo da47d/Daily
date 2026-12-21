@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "summary": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel massiver Angriffe mit Hunderten Drohnen und Raketen geworden. Die anhaltende kriegerische Eskalation belastet weiterhin die globalen Lieferketten und Energiemärkte."
+      "headline": "US-Senat nimmt Chipkonzern Nvidia ins Visier",
+      "summary": "Das US-Parlament plant strikte Exportregulierungen für modernste Chips nach China aus Gründen der nationalen Sicherheit. Davon könnten auch europäische Technologieunternehmen massiv betroffen sein."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Kohle-Rekord durch Iran-Krieg",
-      "summary": "Entgegen allen Abwärtstrends beschert der Nahostkonflikt dem klimaschädlichen Energieträger ein unerwartetes Rekordjahr. Teures Flüssiggas und geopolitische Unsicherheiten treiben die globale Kohlenachfrage massiv nach oben."
+      "headline": "Indien sichert sich Handelsdeal mit Trump",
+      "summary": "Indien ist Donald Trump für ein neues Handelsabkommen weit entgegengekommen, um mehr Planungssicherheit für die Zukunft zu erhalten. Trotzdem sorgt der Pakt im Inland für anhaltende Kritik."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Private-Equity-Investor Gantner unter Druck",
-      "summary": "Nachdem der Investor der Schweiz in der Zollkrise half, droht ihm nun eine Vorladung des US-Kongresses und Angriffe von Leerverkäufern. Solche politischen und regulatorischen Risiken können die Bewertung und Stabilität von Private-Equity-Portfolios empfindlich treffen."
+      "headline": "Meyer Werft und MSC Cruises schließen Milliardendeal",
+      "summary": "Die Meyer Werft hat einen neuen Großauftrag über mehrere Milliarden Euro mit MSC Cruises besiegelt. Solche Mega-Deals stützen die europäische Industrie in einem anspruchsvollen makroökonomischen Umfeld."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Schweizer Autofahrer zahlten Millionen zu viel fürs Tanken",
-      "summary": "Treibstoff-Importeure haben laut einer Studie bis zu 3 Rappen pro Liter zu viel auf den Zapfsäulenpreis geschlagen. Solche intransparenten Margenaufbauten zeigen, wie oligopolistische Strukturen in bestimmten Sektoren zu Lasten der Verbraucher ausgenutzt werden."
+      "headline": "Schweizer Energieinvestor fordert Gaskraftwerke",
+      "summary": "Angesichts drohender Stromengpässe im Winter drängt der Investor Energy Infrastructure Partners auf die Finanzierung neuer Gaskraftwerke. Das Projekt soll primär Kapital von institutionellen Pensionskassen binden."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Wie Lego zum zweiten Disney werden will",
-      "summary": "Die dänische Eigentümerfamilie kauft ihre Freizeitparks zurück, um das Unterhaltungs-Imperium weiter auszubauen. Mit einem global diversifizierten Ansatz wandelt sich der Spielwarenkonzern erfolgreich zur erlebnisbasierten Lifestyle-Marke."
+      "headline": "DAX setzt Weihnachtsrallye fort",
+      "summary": "Pünktlich zur Weihnachtswoche hat der deutsche Leitindex seinen dritten Gewinntag in Folge verbucht. Neue KI-Fantasien bei deutschen Unternehmen sorgten für frischen Rückenwind an der Börse."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Wird Anthropic das neue Google?",
-      "summary": "Die expansionsfreudige KI-Firma treibt ihre internationale Präsenz und strategische Forschung vorangetrieben. Während Tech-Giganten und Start-ups um die Vorherrschaft ringen, bewertet die Wall Street das zukünftige Umsatzpotenzial astronomisch hoch."
+      "headline": "EZB warnt vor Cyberangriffen auf Banken",
+      "summary": "Wegen zunehmender Cyberattacken auf Finanzinstitute rät die EZB-Bankenaufseherin Verbrauchern zu einer Notfallreserve an Bargeld im Haushalt. Die Digitalisierung des Bankensektors erhöht die systemische Anfälligkeit für Ausfälle."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Sequoia Capitals Renditen im Branchenvergleich",
-      "summary": "Während die Performance vieler Venture-Capital-Peers einbricht, halten sich die Renditen von Sequoia solide. Dies unterstreicht, dass im VC-Geschäft Top-Fonds selten eine Garantie für den nächsten Zyklus sind und LP-Allokationen strategisch geprüft werden müssen."
+      "headline": "Earendil sammelt 25 Millionen Dollar ein",
+      "summary": "Die Entwickler der Coding-Harness Pi haben in einer Seed-Runde 25 Millionen US-Dollar Frische Kapital eingeworben. Zeitgleich wurde mit Pi Roam ein quelloffenes, agentenbasiertes Betriebssystem gelauncht."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Anthropic will KI-Entwicklung verlangsamen",
-      "summary": "Trotz des Drucks von der Wall Street plädiert die KI-Firma für freiwillige Tempolimits bei der Modellentwicklung zugunsten der Sicherheit. Solche strategischen Kehrtwenden entfachen Debatten darüber, ob Sicherheitsvorkehrungen ehrlichen Schutz bieten oder primär den Wettbewerb regulieren sollen."
+      "headline": "Wandel im Venture-Capital-Geschäft",
+      "summary": "Risikokapitalgeber agieren im aktuellen Markt deutlich schneller und investieren in kleinere Anteile als noch vor einem Jahrzehnt. Die Due Diligence fällt kürzer aus, während selbst kleinste Startup-Beteiligungen immense Werte erreichen können."
     }
   ],
   "learning": {
-    "topic": "Der Short Squeeze",
-    "category": "Finanzprodukte verständlich erklärt",
-    "concept": "Ein Short Squeeze beschreibt eine plötzliche Preisexplosion eines Wertpapiers, die durch massenhafte Eindeckungskäufe von Leerverkäufern erzwungen wird.",
-    "details": "Leerverkäufer (Shortseller) leihen sich Aktien, verkaufen sie sofort in der Hoffnung, sie später günstiger billiger zurückzukaufen und die Differenz einzustreichen. Steigt der Aktienkurs stattdessen unerwartet stark an – oft angetrieben durch positive News oder koordiniertes Retail-Kaufinteresse –, geraten diese Marktteilnehmer unter massiven Margin-Druck. Sie müssen ihre Verluste begrenzen, indem sie die Aktien am Markt zurückkaufen. Diese erzwungenen Käufe treiben den Preis weiter nach oben, was wie ein Katalysator wirkt und den Kurs in kürzere Zeit extrem explodieren lässt.",
-    "takeaway": "Für Investoren bedeutet dies: Hohe Short Quoten bei Aktien bergen explosive Aufwärtschancen, sind aber gleichzeitig mit extremen Volatilitäts- und Verlustrisiken verbunden."
+    "topic": "Das Bretton-Woods-System",
+    "category": "Historische Finanzereignisse & Krisen",
+    "concept": "Bretton Woods schuf 1944 ein neues internationales Währungssystem, das den US-Dollar an Gold koppelte und andere Währungen fest an den Dollar band.",
+    "details": "Nach dem Zweiten Weltkrieg trafen sich 44 Staaten im US-Bundesstaat Bretton Woods, um Währungskriege und protektionistische Fehltritte der Zwischenkriegszeit zu verhindern. Der US-Dollar wurde zur globalen Ankerwährung, da die USA bereit waren, Dollar zu einem festen Kurs von 35 Unzen je Feinunze Gold einzulösen. Dieses System sorgte für jahrzehntelange makroökonomische Stabilität im Welthandel, bis die US-Goldreserven in den 1970er Jahren stark schrumpften und US-Präsident Nixon die Goldbindung 1971 endgültig aufhob.",
+    "takeaway": "Das System legte das Fundament für moderne Institutionen wie den IWF und zeigte, wie wichtig eine stabile globale Ankerwährung für den internationalen Handel ist."
   }
 }
