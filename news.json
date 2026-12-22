@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "US-Senat nimmt Chipkonzern Nvidia ins Visier",
-      "summary": "Das US-Parlament plant strikte Exportregulierungen für modernste Chips nach China aus Gründen der nationalen Sicherheit. Davon könnten auch europäische Technologieunternehmen massiv betroffen sein."
+      "headline": "US-Exportkontrollen für Halbleiter belasten europäische Zulieferer",
+      "summary": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML und deutsche Zulieferer könnten massiv Geschäft einbüßen."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Indien sichert sich Handelsdeal mit Trump",
-      "summary": "Indien ist Donald Trump für ein neues Handelsabkommen weit entgegengekommen, um mehr Planungssicherheit für die Zukunft zu erhalten. Trotzdem sorgt der Pakt im Inland für anhaltende Kritik."
+      "headline": "Handelsstreit: Trump kündigt drastische Zölle an",
+      "summary": "Der amerikanische Präsident sorgt mit angekündigten Zöllen von bis zu 100 Prozent auf Anthrazitkohle erneut für weltweite Turbulenzen an den Märkten. Die EU kündigt unterdessen an, vor Gegenmaßnahmen zunächst verhandeln zu wollen."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Meyer Werft und MSC Cruises schließen Milliardendeal",
-      "summary": "Die Meyer Werft hat einen neuen Großauftrag über mehrere Milliarden Euro mit MSC Cruises besiegelt. Solche Mega-Deals stützen die europäische Industrie in einem anspruchsvollen makroökonomischen Umfeld."
+      "headline": "Commerzbank-Vorstand kündigt Abschied an",
+      "summary": "Die Chefetage der Commerzbank macht den Weg frei für den Durchmarsch von Unicredit-CEO Andrea Orcel und dessen radikale Fusionspläne. Damit steht das deutsche Bankenwesen vor einer historischen Umstrukturierung."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Schweizer Energieinvestor fordert Gaskraftwerke",
-      "summary": "Angesichts drohender Stromengpässe im Winter drängt der Investor Energy Infrastructure Partners auf die Finanzierung neuer Gaskraftwerke. Das Projekt soll primär Kapital von institutionellen Pensionskassen binden."
+      "headline": "Zürcher Kantonalbank: Private-Banking-Leiterin tritt zurück",
+      "summary": "Trotz massiv gesteigerter verwalteter Vermögen kam es bei der ZKB zum Streit über die künftige Strategie der Sparte. Dieser Konflikt gipfelt nun in einem abrupten personellen Umbruch an der Spitze."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "DAX setzt Weihnachtsrallye fort",
-      "summary": "Pünktlich zur Weihnachtswoche hat der deutsche Leitindex seinen dritten Gewinntag in Folge verbucht. Neue KI-Fantasien bei deutschen Unternehmen sorgten für frischen Rückenwind an der Börse."
+      "headline": "SpaceX gelingt historische Doppel-Landung",
+      "summary": "Beim 16. Testflug des Starship-Raketensystems hat SpaceX erstmals sowohl den schweren Booster als auch das Raumschiff selbst intakt zurückgewonnen. Dieser Meilenstein beschleunigt die Zukunft der wiederverwendbaren Raumfahrt."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "EZB warnt vor Cyberangriffen auf Banken",
-      "summary": "Wegen zunehmender Cyberattacken auf Finanzinstitute rät die EZB-Bankenaufseherin Verbrauchern zu einer Notfallreserve an Bargeld im Haushalt. Die Digitalisierung des Bankensektors erhöht die systemische Anfälligkeit für Ausfälle."
+      "headline": "FTC verklagt Spieleplattform Roblox wegen Kindersicherheit",
+      "summary": "Die US-Wettbewerbsbehörde wirft dem Unternehmen vor, Eltern hinsichtlich des Schutzes minderjähriger Nutzer vor Kontakten mit Erwachsenen getäuscht zu haben. Der Fall setzt die Plattform massiv unter regulatorischen Druck."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Earendil sammelt 25 Millionen Dollar ein",
-      "summary": "Die Entwickler der Coding-Harness Pi haben in einer Seed-Runde 25 Millionen US-Dollar Frische Kapital eingeworben. Zeitgleich wurde mit Pi Roam ein quelloffenes, agentenbasiertes Betriebssystem gelauncht."
+      "headline": "Wandel im Venture Capital: Kleinere Stakes und weniger Due Diligence",
+      "summary": "Risikokapitalgeber agieren im aktuellen Markt deutlich schneller und investieren mit weniger Vorbereitungszeit in Startups. Sie geben sich dabei oft mit weitaus kleineren Unternehmensanteilen zufrieden."
     },
     {
-      "tag": "STARTUPS & VC",
-      "headline": "Wandel im Venture-Capital-Geschäft",
-      "summary": "Risikokapitalgeber agieren im aktuellen Markt deutlich schneller und investieren in kleinere Anteile als noch vor einem Jahrzehnt. Die Due Diligence fällt kürzer aus, während selbst kleinste Startup-Beteiligungen immense Werte erreichen können."
+      "tag": "VC & TECH",
+      "headline": "KI-Begleiter setzen auf teure Premium-Abos",
+      "summary": "Startups für künstliche Intelligenz monetarisieren ihre Agenten zunehmend über hochpreisige Monatsabonnements von bis zu 999 US-Dollar. Dafür erhalten Nutzer erweiterte Web-Browsing- und Shopping-Funktionen."
     }
   ],
   "learning": {
-    "topic": "Das Bretton-Woods-System",
-    "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Bretton Woods schuf 1944 ein neues internationales Währungssystem, das den US-Dollar an Gold koppelte und andere Währungen fest an den Dollar band.",
-    "details": "Nach dem Zweiten Weltkrieg trafen sich 44 Staaten im US-Bundesstaat Bretton Woods, um Währungskriege und protektionistische Fehltritte der Zwischenkriegszeit zu verhindern. Der US-Dollar wurde zur globalen Ankerwährung, da die USA bereit waren, Dollar zu einem festen Kurs von 35 Unzen je Feinunze Gold einzulösen. Dieses System sorgte für jahrzehntelange makroökonomische Stabilität im Welthandel, bis die US-Goldreserven in den 1970er Jahren stark schrumpften und US-Präsident Nixon die Goldbindung 1971 endgültig aufhob.",
-    "takeaway": "Das System legte das Fundament für moderne Institutionen wie den IWF und zeigte, wie wichtig eine stabile globale Ankerwährung für den internationalen Handel ist."
+    "topic": "Pre-Money vs. Post-Money Bewertung im Venture Capital",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Pre-Money-Bewertung ist der Wert eines Startups vor dem frischen Investment, während die Post-Money-Bewertung den Firmenwert direkt nach Kapitalzufluss beziffert.",
+    "details": "Mathematisch ergibt sich die Post-Money-Bewertung simpel aus der Summe von Pre-Money-Bewertung und dem investierten Kapital (Post-Money = Pre-Money + Investment). Dieser Unterschied ist entscheidend für die Berechnung der verwässerungsbereinigten Anteile: Das Startup-Investment teilt sich nicht durch den alten Wert, sondern durch den neuen Gesamtwert, um den prozentualen Anteil der Investoren am Cap Table zu bestimmen.",
+    "takeaway": "Achte bei Term Sheets immer darauf, ob von Pre- oder Post-Money gesprochen wird – ein Missverständnis führt direkt zu einer unerwartet hohen oder niedrigen Verwässerung der Gründeranteile."
   }
 }
