@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "US-Exportkontrollen für Halbleiter belasten europäische Zulieferer",
-      "summary": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML und deutsche Zulieferer könnten massiv Geschäft einbüßen."
+      "headline": "EU warnt vor US-Chipkontrollen",
+      "summary": "Die Europäer empören sich über neue amerikanische Einflussnahmen auf den Handel mit Drittstaaten. Brüssel droht mit Gegenmaßnahmen, will vorerst aber auf Verhandlungen setzen."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Handelsstreit: Trump kündigt drastische Zölle an",
-      "summary": "Der amerikanische Präsident sorgt mit angekündigten Zöllen von bis zu 100 Prozent auf Anthrazitkohle erneut für weltweite Turbulenzen an den Märkten. Die EU kündigt unterdessen an, vor Gegenmaßnahmen zunächst verhandeln zu wollen."
+      "headline": "US-Kongress reguliert Wettbörsen",
+      "summary": "Nach umstrittenen Wetten auf politische Ereignisse verbietet der amerikanische Kongress künftig Wetten auf Krieg und Tod. Online-Plattformen stehen nun vor strengeren Regulierungen."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
       "headline": "Commerzbank-Vorstand kündigt Abschied an",
-      "summary": "Die Chefetage der Commerzbank macht den Weg frei für den Durchmarsch von Unicredit-CEO Andrea Orcel und dessen radikale Fusionspläne. Damit steht das deutsche Bankenwesen vor einer historischen Umstrukturierung."
+      "summary": "Die Chefin Bettina Orlopp und drei Topmanager machen den Weg frei für den Durchmarsch des Unicredit-CEO Andrea Orcel. Dieser radikale Umbruch markiert das vorläufige Ende der Eigenständigkeit."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Zürcher Kantonalbank: Private-Banking-Leiterin tritt zurück",
-      "summary": "Trotz massiv gesteigerter verwalteter Vermögen kam es bei der ZKB zum Streit über die künftige Strategie der Sparte. Dieser Konflikt gipfelt nun in einem abrupten personellen Umbruch an der Spitze."
+      "headline": "Schweizer Pharmabranche unter Druck",
+      "summary": "Das Rückgrat der Schweizer Forschung schrumpft durch sinkende Ausgaben und verschärfte US-Zollpolitik. Gleichzeitig erleben Software- und KI-Forschung einen massiven Boom."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "SpaceX gelingt historische Doppel-Landung",
-      "summary": "Beim 16. Testflug des Starship-Raketensystems hat SpaceX erstmals sowohl den schweren Booster als auch das Raumschiff selbst intakt zurückgewonnen. Dieser Meilenstein beschleunigt die Zukunft der wiederverwendbaren Raumfahrt."
+      "headline": "SpaceX gelingt historische Booster-Rückholung",
+      "summary": "Beim 16. Testflug des Starship-Raketensystems hat SpaceX erstmals sowohl die schwere Antriebsstufe als auch das Raumschiff erfolgreich zusammen geborgen. Ein meilensteinhafter Erfolg für die Raumfahrt."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "FTC verklagt Spieleplattform Roblox wegen Kindersicherheit",
-      "summary": "Die US-Wettbewerbsbehörde wirft dem Unternehmen vor, Eltern hinsichtlich des Schutzes minderjähriger Nutzer vor Kontakten mit Erwachsenen getäuscht zu haben. Der Fall setzt die Plattform massiv unter regulatorischen Druck."
+      "headline": "FTC verklagt Plattform Roblox",
+      "summary": "Die US-Wettbewerbsbehörde wirft dem Spielekonzern vor, Eltern über Kindersicherheitsmaßnahmen getäuscht zu haben. Der Vorwurf lautet, den Schutz vor Kontakten mit erwachsenen Raubtieren unzureichend gewährleistet zu haben."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Wandel im Venture Capital: Kleinere Stakes und weniger Due Diligence",
-      "summary": "Risikokapitalgeber agieren im aktuellen Markt deutlich schneller und investieren mit weniger Vorbereitungszeit in Startups. Sie geben sich dabei oft mit weitaus kleineren Unternehmensanteilen zufrieden."
+      "headline": "Wandel im Venture Capital: Weniger Diligence",
+      "summary": "Risikokapitalgeber agieren im letzten Jahrzehnt deutlich schneller und investieren mit weniger Vorarbeit in Startups. Sie geben sich dabei mit kleineren Anteilen zufrieden, die dank enormer Bewertungen trotzdem ein Vermögen wert sein können."
     },
     {
-      "tag": "VC & TECH",
-      "headline": "KI-Begleiter setzen auf teure Premium-Abos",
-      "summary": "Startups für künstliche Intelligenz monetarisieren ihre Agenten zunehmend über hochpreisige Monatsabonnements von bis zu 999 US-Dollar. Dafür erhalten Nutzer erweiterte Web-Browsing- und Shopping-Funktionen."
+      "tag": "STARTUPS & VC",
+      "headline": "AI-Agenten und Premium-Abo-Modelle",
+      "summary": "Startups wie Friend rüsten ihre KI-Begleiter mit Web-Browsing und Shopping-Funktionen aus und verlangen dafür saftige Monatsgebühren. Das zeigt den Trend zu monetarisierbaren Alltagshelfern im Consumer-Bereich."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung im Venture Capital",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Pre-Money-Bewertung ist der Wert eines Startups vor dem frischen Investment, während die Post-Money-Bewertung den Firmenwert direkt nach Kapitalzufluss beziffert.",
-    "details": "Mathematisch ergibt sich die Post-Money-Bewertung simpel aus der Summe von Pre-Money-Bewertung und dem investierten Kapital (Post-Money = Pre-Money + Investment). Dieser Unterschied ist entscheidend für die Berechnung der verwässerungsbereinigten Anteile: Das Startup-Investment teilt sich nicht durch den alten Wert, sondern durch den neuen Gesamtwert, um den prozentualen Anteil der Investoren am Cap Table zu bestimmen.",
-    "takeaway": "Achte bei Term Sheets immer darauf, ob von Pre- oder Post-Money gesprochen wird – ein Missverständnis führt direkt zu einer unerwartet hohen oder niedrigen Verwässerung der Gründeranteile."
+    "topic": "Der Short Squeeze",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Ein Short Squeeze beschreibt eine explosive Kursrally, die durch das panikartige Schließen von Leerverkäufen ausgelöst wird.",
+    "details": "Spekulanten (Shortseller) leihen sich Aktien, verkaufen sie sofort in der Hoffnung auf sinkende Kurse, um sie später billiger zurückzukaufen. Steigt der Aktienkurs stattdessen unerwartet stark – oft angetrieben durch positive Nachrichten oder kooperierte Käufe –, geraten die Shortseller unter enormen Druck. Sie müssen die Aktien zum aktuellen, höheren Preis zurückkaufen (Covern), um ihre Verluste zu begrenzen. Dieser plötzliche und massive Zusatzkauf treibt den Kurs weiter in die Höhe und verstärkt die Dynamik lawinenartig.",
+    "takeaway": "Bei stark geshorteten Aktien birgt ein positiver Impuls das Risiko einer unkontrollierten Aufwärtsspirale, da Verkäufer zu Käufern werden müssen."
   }
 }
