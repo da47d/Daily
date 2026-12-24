@@ -3,55 +3,55 @@
     {
       "tag": "POLITIK & GLOBAL",
       "headline": "Handelsstreit: USA und China verlängern Stillhalteabkommen",
-      "summary": "Angesichts globaler Turbulenzen durch Zölle haben die USA und China ihr Stillhalteabkommen um weitere sechs Monate verlängert. Gleichzeitig droht neuer Zündstoff durch US-Exportkontrollen für KI-Chips."
+      "summary": "Die USA und China haben ihr Stillhalteabkommen um weitere sechs Monate verlängert. Damit soll den weltweiten Turbulenzen durch umstrittene Zölle vorerst entgegengewirkt werden."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Ungarn erhält neun Milliarden Euro an EU-Geldern",
-      "summary": "Nach einem Regierungswechsel in Ungarn fließen eingefrorene EU-Milliarden wieder aus Brüssel nach Budapest. Ein Teil der Gelder wird von der Kommission jedoch weiterhin zurückgehalten."
+      "headline": "EU fordert Verlängerung der Waffenruhe in der Ukraine",
+      "summary": "Mehrere EU-Staatschefs, darunter Kanzler Merz, fordern eine Aussetzung der Kämpfe in der Ukraine für mindestens zwei Wochen. Die bisherige zweitägige Feuerpause sei ihnen zu kurz."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Commerzbank-Vorstand kündigt Abschied an",
-      "summary": "Die Chefetage der Commerzbank macht den Weg für radikale Pläne frei. Dies markiert den entscheidenden Schritt für den Durchmarsch von Unicredit-CEO Andrea Orcel."
+      "headline": "Maurice Lacroix für 17 Millionen in die Türkei verkauft",
+      "summary": "Nach elfjähriger Suche hat der Zürcher Handelskonzern DKSH die Uhrenmarke Maurice Lacroix veräußert. Der neue Eigentümer betont, dass das 'Swiss-Made'-Image oberste Priorität habe."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-      "summary": "Deutsche Börsenkonzerne dürften im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten. Spitzenreiter bei den Dividendenzahlungen bleibt der Versicherungsriese Allianz."
+      "headline": "Peter Spuhler steigt bei kriselndem Maschinenbauer Klingelnberg ein",
+      "summary": "Der Grossindustrielle will gemeinsam mit Investoren die Firma Klingelnberg übernehmen. Das Traditionsunternehmen leidet stark unter der Krise der europäischen Automobilindustrie."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "SpaceX gelingt beispielloser Doppel-Rücksturz",
-      "summary": "Bei seinem 16. Testflug hat SpaceX erstmals sowohl den schweren Booster als auch die Starship-Raumkapsel gemeinsam sicher geborgen. Ein Meilenstein für die Wiederverwendbarkeit von Trägerraketen."
+      "headline": "Sam Altman fordert neue US-Behörde zur Regulierung von KI",
+      "summary": "Angesichts rasant fortschreitender Technologie fordert OpenAI-Chef Sam Altman eine neue Bundesbehörde zur Kontrolle künstlicher Intelligenz. KI-Sicherheit erfordere die direkte Aufmerksamkeit der Regierung."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Cloudflare meldet massiven Anstieg bei KI-Cyberangriffen",
-      "summary": "Der Einsatz automatisierter KI-Hacking-Tools führt zu einer explosionsartigen Zunahme von Cyberangriffen im Dezember. Unternehmen weltweit müssen ihre Sicherheitsarchitekturen drastisch nachrüsten."
+      "headline": "SpaceX gelingt erstmalige Doppel-Rückholung",
+      "summary": "Bei seinem 16. Testflug hat SpaceX sowohl die schwere Trägerstufe als auch das Raumschiff Starship erstmals gemeinsam intakt geborgen. Ein Meilenstein für die wiederverwendbare Raumfahrt."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Palo Alto Networks übernimmt Terra Security",
-      "summary": "Mit dem Zukauf will der Cybersicherheitsgigant Unternehmen dabei unterstützen, Schwachstellen zu patchen, bevor KI-Angreifer diese ausnutzen können. Ein wichtiger Konsolidierungsschritt im Bereich der automatisierten Abwehr."
+      "headline": "Palo Alto Networks übernimmt Terra Security für KI-Schutz",
+      "summary": "Die Übernahme soll Unternehmen dabei unterstützen, Sicherheitslücken zu patchen, bevor KI-gestützte Angreifer diese ausnutzen können. Cyberkriminalität verzeichnet durch automatisierte Tools einen massiven Anstieg."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Cognition bringt KI-Programmieragenten auf mobile Geräte",
-      "summary": "Entwickler können nun über iPhones und iPads komplexe Kodierungsaufgaben an den Agenten Devin delegieren. Dies beschleunigt die Softwareentwicklung und zeigt die praktische Verschiebung hin zu autonomen Arbeitsprozessen."
+      "headline": "Cognition bringt KI-Programmieragenten Devin auf mobile Geräte",
+      "summary": "Entwickler können nun über iPhones und iPads Programmieraufgaben delegieren und Code-Reviews durchführen, ohne direkt am Computer sitzen zu müssen. Dies beschleunigt agile Entwicklungszyklen im Startup-Umfeld."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Bewertung eines Start-ups unterscheidet sich vor und nach dem Zufluss frischen Kapitals grundlegend.",
-    "details": "Die Pre-Money-Bewertung ist der vereinbarte Unternehmenswert vor der Investition. Addiert man das frische Investment (die Investitionssumme) hinzu, erhält man die Post-Money-Bewertung. Investoren berechnen ihren prozentualen Anteilsbesitz, indem sie ihr Investment durch die Post-Money-Bewertung teilen. Bei Verhandlungen ist diese Unterscheidung essenziell, da eine nachträgliche Verwässerung oder die Einbindung von Optionspools (ESOP) direkt an die Post-Money-Logik gekoppelt sind.",
-    "takeaway": "Achte bei Term Sheets immer darauf, ob eine genannte Bewertung Pre- oder Post-Money ist, um deinen tatsächlichen prozentualen Eigentumsanteil korrekt zu berechnen."
+    "topic": "Das Black-Swan-Konzept",
+    "category": "Historische Finanzereignisse & Krisen",
+    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, globalen Auswirkungen.",
+    "details": "Der Begriff wurde durch Nassim Nicholas Taleb geprägt und beschreibt Ereignisse, die außerhalb der normalen statistischen Erwartungen liegen, im Nachhinein aber oft rationalisiert werden (wie die Finanzkrise 2008). Für Investoren bedeutet dies, dass Risikomanagement nicht nur auf wahrscheinlichen historischen Daten basieren darf, sondern auch extreme, unerwartete Schocks ('Tail Risks') einkalkulieren muss, da Standardmodelle bei Schwarzen Schwänen komplett versagen.",
+    "takeaway": "Baue dein Portfolio so auf, dass es auch extremen, unvorhersehbaren Marktschocks standhalten kann, anstatt dich blind auf historische Wahrscheinlichkeiten zu verlassen."
   }
 }
