@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Handelsstreit: USA und China verlängern Stillhalteabkommen",
-      "summary": "Um globale Turbulenzen durch umstrittene Zölle zu vermeiden, haben die USA und China ihr Stillhalteabkommen um weitere sechs Monate verlängert. US-Präsident Trump will zudem einem geplanten Gesetz zu KI-Chipexporten trotz drohender Gegenmaßnahmen zustimmen."
+      "headline": "Ukraine-Krieg: Weihnachts-Waffenruhe offizielle beendet",
+      "summary": "Die befristete Feuerpause zwischen Russland und der Ukraine ist ausgelaufen, nachdem trotz der Vereinbarung zahlreiche Verstösse und Angriffe gemeldet wurden. Der finnische Grenzschutz bestätigte zudem den Abschuss eines russischen Marschflugkörpers, was in Europa für grosse Besorgnis sorgt."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Eskalation in Nordeuropa: Finnland meldet abgeschossene Rakete",
-      "summary": "Ein über Finnland abgeschossenes Flugobjekt stammt nach Angaben von Präsident Stubb \"höchstwahrscheinlich\" aus Russland und war mit Sprengstoff bestückt. Der Zwischenfall sorgt im Bündnis für höchste Alarmbereitschaft."
+      "headline": "Handelsstreit: USA und China verlängern Stillhalteabkommen",
+      "summary": "Um weitere weltweite Marktturbulenzen durch US-Zölle zu verhindern, haben Washington und Peking ihr Stillhalteabkommen um sechs Monate verlängert. Gleichzeitig wächst in Brüssel die Sorge vor dem Erstarken EU-kritischer Stimmen bei den kommenden Wahlen 2027 in Frankreich, Italien und Polen."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Industriekonsolidierung: Peter Spuhler übernimmt Klingelnberg",
-      "summary": "Der Schweizer Großindustrielle Peter Spuhler steigt gemeinsam mit Investoren bei dem kriselnden Maschinenbauer Klingelnberg ein. Das Traditionsunternehmen leidet massiv unter der Krise der europäischen Automobilindustrie."
+      "headline": "Uhrenindustrie unter Druck: Maurice Lacroix für 17 Millionen verkauft",
+      "summary": "Nach elfjähriger Suche hat der Zürcher Handelskonzern DKSH die Uhrenmarke Maurice Lacroix an einen türkischen Investor veräussert. Der Deal gilt als schwieriges Signal für die Schweizer Uhrenindustrie in einem angespannten konjunkturellen Umfeld."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Regulierung von Prognosemärkten: US-Kongress verbietet Kriegswetten",
-      "summary": "Nach umstrittenen Millionengewinnen auf Onlinewettbörsen, wie etwa Wetten auf Geopolitik und Tod, greift die Politik durch. Der amerikanische Kongress plant eine strengere Regulierung und verbietet derartige Spekulationen."
+      "headline": "Industrielle Restrukturierung: Peter Spuhler übernimmt Klingelnberg",
+      "summary": "Der Schweizer Großindustrielle Peter Spuhler steigt gemeinsam mit weiteren Investoren bei der kriselnden Firma Klingelnberg ein. Das Traditionsunternehmen leidet massiv unter der anhaltenden Krise der europäischen Automobilindustrie."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Sicherheitskrise: Cloudflare meldet sprunghaften Anstieg von KI-Angriffen",
-      "summary": "Cloudflare verzeichnet im Dezember einen Anstieg von 3.000 Prozent bei Cyberattacken-Raten, da automatisierte, KI-gesteuerte Hacking-Tools von Angreifern massiv skaliert werden. Gleichzeitig fordern Tech-Grössen wie Sam Altman eine schärfere bundesstaatliche Kontrolle zur KI-Sicherheit."
+      "headline": "US-Kongress verbietet Wetten auf Krieg und Tod",
+      "summary": "Nachdem Spekulanten mit Wetten auf geopolitische Ereignisse wie die Festnahme von Maduro 400.000 Dollar Gewinn erzielt hatten, greift der US-Kongress hart durch. Onlinewettbörsen für weltkrisenbezogene Ereignisse werden künftig strikt reguliert."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Autonomes Fahren: Tesla liefert erstes Cybercab an Privatkunden aus",
-      "summary": "Tesla hat das erste steuer- und pedalefreie Robotaxi an einen privaten Kunden ausgeliefert, obwohl eine behördliche Untersuchung bezüglich der Sicherheitsstandards noch läuft. Parallel dazu treiben Konkurrenten wie Lucid die Kommerzialisierung ihrer autonomen Flotten voran."
+      "headline": "Roblox zahlt 75 Millionen Dollar nach Kinderschutz-Klage",
+      "summary": "Die Online-Plattform Roblox hat sich in Texas auf einen Millionenvergleich geeinigt, um Vorwürfe bezüglich mangelnder Kindersicherheit beizulegen. Das Unternehmen muss nun seine Sicherheitsvorkehrungen gegen Online-Gefahren grundlegend verschärfen."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Cybersecurity-M&A: Palo Alto Networks kauft Terra Security",
-      "summary": "Palo Alto Networks übernimmt Terra Security, um Unternehmen beim Patchen von Sicherheitslücken zu unterstützen. Der Zukauf soll gezielt der Bedrohung durch automatisierte KI-Angreifer entgegenwirken."
+      "headline": "KI-Infrastruktur: Palo Alto Networks kauft Terra Security",
+      "summary": "Um Unternehmen im Zeitalter automatisierter Cyberangriffe zu schützen, übernimmt Palo Alto Networks den Sicherheitspezialisten Terra Security. Hintergrund ist ein massiver Anstieg KI-gesteuerter Hackerangriffe, die Schwachstellen in Rekordzeit ausnutzen."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Robotics & IoT: Maven Pet verknüpft Haustier-Gesundheit mit KI",
-      "summary": "Das Startup Maven Pet verwandelt das Halsband von Hunden in einen intelligenten Fitnesstracker inklusive integriertem Chatbot. Damit erhalten Halter Vitaldaten-Analysen direkt per KI-Schnittstelle ausgewertet."
+      "headline": "IoT für Haustiere: Maven Pet kombiniert Vital-Tracker mit Chatbot",
+      "summary": "Das Startup Maven Pet transformiert herkömmliche Haustierhalsbänder in smarte Fitness-Tracker mit integrierter KI-Analyse. Damit erhalten Tierhalter detaillierte Einblicke in die Gesundheitsdaten ihrer Vierbeiner."
     }
   ],
   "learning": {
-    "topic": "Das Black-Swan-Konzept (Schwarzer Schwan)",
+    "topic": "Das Bretton-Woods-System",
     "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, globalen Auswirkungen, das im Nachhinein oft rationalisiert wird.",
-    "details": "Der Begriff wurde durch den Autor Nassim Nicholas Taleb populär gemacht und beschreibt Phänomene, die völlig außerhalb der normalen statistischen Normalverteilung (Gaußsche Glockenkurve) liegen. An den Finanzmärkten führen solche Schockereignisse – wie der Ausbruch der Finanzkrise 2008 oder unvorhergesehene geopolitische Extremszenarien – zu plötzlichen Liquiditätsengpässen und dem Zusammenbruch von etablierten Risikomodellen, da historische Daten keinen Aufschluss über diese 'unbekannten Unbekannten' geben.",
-    "takeaway": "Gute Risikomanager und Investoren schützen Portfolios nicht nur vor bekannten Risiken, sondern bauen stets Puffer für unvorhersehbare Extremszenarien ein, da mathematische Modelle niemals absolute Sicherheit garantieren."
+    "concept": "Das 1944 geschaffene Bretton-Woods-Abkommen band westliche Währungen an den US-Dollar, der seinerseits zu einem festen Kurs an Gold gekoppelt war.",
+    "details": "Um nach dem Zweiten Weltkrieg das globale Finanzsystem zu stabilisieren und protektionistische Währungskriege zu verhindern, schufen 44 Staaten ein System fester Wechselkurse. Der US-Dollar fungierte als globale Ankerwährung und konnte von Zentralbanken jederzeit gegen Gold eingetauscht werden. Als die USA in den 1960er Jahren durch das Vietnamkriegs-Defizit und steigende Inflation immer mehr Dollars in den Umlauf brachten, geriet die Golddeckung massiv unter Druck. Dies gipfelte 1971 im 'Nixon-Shock', bei dem die Einlöslichkeit des Dollars in Gold endgültig ausgesetzt wurde und das heutige System frei schwankender Wechselkurse entstand.",
+    "takeaway": "Bretton Woods legte den Grundstein für moderne internationale Institutionen wie den IWF und die Weltbank, zeigt aber auch, dass starre Währungskopplungen ohne disziplinierte Fiskalpolitik unhaltbar sind."
   }
 }
