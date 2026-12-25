@@ -3,55 +3,55 @@
     {
       "tag": "POLITIK & GLOBAL",
       "headline": "Handelsstreit: USA und China verlängern Stillhalteabkommen",
-      "summary": "Die USA und China haben ihr Stillhalteabkommen im Handelsstreit um weitere sechs Monate verlängert. Damit werden drohende Zölle vorerst aufgeschoben, was für Beruhigung an den globalen Märkten sorgt."
+      "summary": "Um globale Turbulenzen durch umstrittene Zölle zu vermeiden, haben die USA und China ihr Stillhalteabkommen um weitere sechs Monate verlängert. US-Präsident Trump will zudem einem geplanten Gesetz zu KI-Chipexporten trotz drohender Gegenmaßnahmen zustimmen."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Waffenruhe in der Ukraine hält weitgehend an",
-      "summary": "Die vereinbarte Waffenruhe zwischen Russland und der Ukraine wird trotz vereinzelter Verstöße eingehalten. Mehrere EU-Regierungschefs fordern nun eine deutliche Verlängerung der Feuerpause."
+      "headline": "Eskalation in Nordeuropa: Finnland meldet abgeschossene Rakete",
+      "summary": "Ein über Finnland abgeschossenes Flugobjekt stammt nach Angaben von Präsident Stubb \"höchstwahrscheinlich\" aus Russland und war mit Sprengstoff bestückt. Der Zwischenfall sorgt im Bündnis für höchste Alarmbereitschaft."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "DKSH verkauft Uhrenmarke Maurice Lacroix",
-      "summary": "Nach elf Jahren Suche hat der Zürcher Handelskonzern DKSH die Uhrenmarke Maurice Lacroix für 17 Millionen Franken in die Türkei verkauft. Der neue Eigentümer betont, das 'Swiss-made'-Image habe oberste Priorität."
+      "headline": "Industriekonsolidierung: Peter Spuhler übernimmt Klingelnberg",
+      "summary": "Der Schweizer Großindustrielle Peter Spuhler steigt gemeinsam mit Investoren bei dem kriselnden Maschinenbauer Klingelnberg ein. Das Traditionsunternehmen leidet massiv unter der Krise der europäischen Automobilindustrie."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Industrielle Investoren übernehmen Maschinenbauer Klingelnberg",
-      "summary": "Der Schweizer Großindustrielle Peter Spuhler und Bankier Thomas Matter steigen gemeinsam mit Investoren beim kriselnden Traditionsunternehmen Klingelnberg ein. Das Unternehmen leidet stark unter der Krise der europäischen Automobilindustrie."
+      "headline": "Regulierung von Prognosemärkten: US-Kongress verbietet Kriegswetten",
+      "summary": "Nach umstrittenen Millionengewinnen auf Onlinewettbörsen, wie etwa Wetten auf Geopolitik und Tod, greift die Politik durch. Der amerikanische Kongress plant eine strengere Regulierung und verbietet derartige Spekulationen."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Niederländisches Gericht verbietet Meta-Smart-Glasses",
-      "summary": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf von Smart Glasses untersagt. Grund für das Verbot sind erhebliche Bedenken bezüglich des Datenschutzes und der Privatsphäre durch integrierte Kameras und Mikrofone."
+      "headline": "Sicherheitskrise: Cloudflare meldet sprunghaften Anstieg von KI-Angriffen",
+      "summary": "Cloudflare verzeichnet im Dezember einen Anstieg von 3.000 Prozent bei Cyberattacken-Raten, da automatisierte, KI-gesteuerte Hacking-Tools von Angreifern massiv skaliert werden. Gleichzeitig fordern Tech-Grössen wie Sam Altman eine schärfere bundesstaatliche Kontrolle zur KI-Sicherheit."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Roblox zahlt 75 Millionen Dollar in Kinderschutz-Vergleich",
-      "summary": "Die Online-Plattform Roblox hat sich in einem Rechtsstreit in Texas mit einer Zahlung von 75 Millionen Dollar geeinigt. Das Unternehmen muss nun strengere Sicherheitsvorkehrungen zum Schutz von Minderjährigen implementieren."
+      "headline": "Autonomes Fahren: Tesla liefert erstes Cybercab an Privatkunden aus",
+      "summary": "Tesla hat das erste steuer- und pedalefreie Robotaxi an einen privaten Kunden ausgeliefert, obwohl eine behördliche Untersuchung bezüglich der Sicherheitsstandards noch läuft. Parallel dazu treiben Konkurrenten wie Lucid die Kommerzialisierung ihrer autonomen Flotten voran."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Palo Alto Networks kauft Terra Security",
-      "summary": "Palo Alto Networks übernimmt das Startup Terra Security, um sich im Bereich der künstlichen Intelligenz zu stärken. Die Akquisition soll Unternehmen helfen, Sicherheitslücken automatisiert zu schließen, bevor KI-Angreifer diese ausnutzen."
+      "headline": "Cybersecurity-M&A: Palo Alto Networks kauft Terra Security",
+      "summary": "Palo Alto Networks übernimmt Terra Security, um Unternehmen beim Patchen von Sicherheitslücken zu unterstützen. Der Zukauf soll gezielt der Bedrohung durch automatisierte KI-Angreifer entgegenwirken."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Maven Pet bringt intelligenten Haustier-Tracker",
-      "summary": "Das Startup Maven Pet verwandelt herkömmliche Haustierhalsbänder durch integrierte Sensoren und Chatbots in einen Fitnesstracker für Hunde. Damit lassen sich Vitaldaten direkt erfassen und analysieren."
+      "headline": "Robotics & IoT: Maven Pet verknüpft Haustier-Gesundheit mit KI",
+      "summary": "Das Startup Maven Pet verwandelt das Halsband von Hunden in einen intelligenten Fitnesstracker inklusive integriertem Chatbot. Damit erhalten Halter Vitaldaten-Analysen direkt per KI-Schnittstelle ausgewertet."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Unterscheidung zwischen Unternehmensbewertung vor und nach einer frischen Kapitalinjektion bestimmt den prozentualen Anteil, den Investoren für ihr Geld erhalten.",
-    "details": "Die Pre-Money-Bewertung ist der vereinbarte Wert des Startups, bevor das neue Kapital des Investors auf das Bankkonto fließt. Addiert man das Investment zu dieser Summe hinzu, erhält man die Post-Money-Bewertung. Die prozentuale Beteiligung des Investors berechnet sich mathematisch exakt als das frische Investment geteilt durch die Post-Money-Bewertung. Für Gründer ist dieser Unterschied essenziell, da er bei jeder Finanzierungsrunde („Dilution“) direkt ihre eigene Verwässerung bestimmt.",
-    "takeaway": "Merke für jede Verhandlung: Werden 2 Millionen Investment bei einer 'Pre-Money' von 8 Millionen vereinbart, liegt die Post-Money-Bewertung bei 10 Millionen und der Investor erhält exakt 20 Prozent Anteile."
+    "topic": "Das Black-Swan-Konzept (Schwarzer Schwan)",
+    "category": "Historische Finanzereignisse & Krisen",
+    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, globalen Auswirkungen, das im Nachhinein oft rationalisiert wird.",
+    "details": "Der Begriff wurde durch den Autor Nassim Nicholas Taleb populär gemacht und beschreibt Phänomene, die völlig außerhalb der normalen statistischen Normalverteilung (Gaußsche Glockenkurve) liegen. An den Finanzmärkten führen solche Schockereignisse – wie der Ausbruch der Finanzkrise 2008 oder unvorhergesehene geopolitische Extremszenarien – zu plötzlichen Liquiditätsengpässen und dem Zusammenbruch von etablierten Risikomodellen, da historische Daten keinen Aufschluss über diese 'unbekannten Unbekannten' geben.",
+    "takeaway": "Gute Risikomanager und Investoren schützen Portfolios nicht nur vor bekannten Risiken, sondern bauen stets Puffer für unvorhersehbare Extremszenarien ein, da mathematische Modelle niemals absolute Sicherheit garantieren."
   }
 }
