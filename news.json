@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Ukraine-Krieg: Weihnachts-Waffenruhe offizielle beendet",
-      "summary": "Die befristete Feuerpause zwischen Russland und der Ukraine ist ausgelaufen, nachdem trotz der Vereinbarung zahlreiche Verstösse und Angriffe gemeldet wurden. Der finnische Grenzschutz bestätigte zudem den Abschuss eines russischen Marschflugkörpers, was in Europa für grosse Besorgnis sorgt."
+      "headline": "Handelsstreit: USA und China verlängern Stillhalteabkommen",
+      "summary": "Die USA und China haben ihr umstrittenes Stillhalteabkommen im Handelsstreit um weitere sechs Monate verlängert. Damit bleiben akute Zollausweitungen vorerst aus, während die globalen Lieferketten etwas aufatmen können."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Handelsstreit: USA und China verlängern Stillhalteabkommen",
-      "summary": "Um weitere weltweite Marktturbulenzen durch US-Zölle zu verhindern, haben Washington und Peking ihr Stillhalteabkommen um sechs Monate verlängert. Gleichzeitig wächst in Brüssel die Sorge vor dem Erstarken EU-kritischer Stimmen bei den kommenden Wahlen 2027 in Frankreich, Italien und Polen."
+      "headline": "Russland greift nach Waffenruhe Kiew an",
+      "summary": "Nach dem Auslaufen der befristeten Weihnachts-Waffenruhe hat Russland Kiew erneut mit Raketen angegriffen. Die geopolitischen Spannungen belasten weiterhin die Region und die internationale Sicherheitslage."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Uhrenindustrie unter Druck: Maurice Lacroix für 17 Millionen verkauft",
-      "summary": "Nach elfjähriger Suche hat der Zürcher Handelskonzern DKSH die Uhrenmarke Maurice Lacroix an einen türkischen Investor veräussert. Der Deal gilt als schwieriges Signal für die Schweizer Uhrenindustrie in einem angespannten konjunkturellen Umfeld."
+      "headline": "Palo Alto Networks übernimmt Terra Security",
+      "summary": "Palo Alto Networks kauft Terra Security, um Unternehmen im Bereich der KI-Sicherheit zu stärken. Große strategische Übernahmen in diesem Sektor spiegeln den wachsenden Konsolidierungsdruck wider."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Industrielle Restrukturierung: Peter Spuhler übernimmt Klingelnberg",
-      "summary": "Der Schweizer Großindustrielle Peter Spuhler steigt gemeinsam mit weiteren Investoren bei der kriselnden Firma Klingelnberg ein. Das Traditionsunternehmen leidet massiv unter der anhaltenden Krise der europäischen Automobilindustrie."
+      "headline": "Schweizer Uhrenindustrie: Maurice Lacroix verkauft",
+      "summary": "Nach elf Jahren Suche wurde die Uhrenmarke Maurice Lacroix für 17 Millionen an die Türkei verkauft. Dies gilt als weiteres warnendes Signal für die Schweizer Uhrenindustrie unter veränderten Marktbedingungen."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "US-Kongress verbietet Wetten auf Krieg und Tod",
-      "summary": "Nachdem Spekulanten mit Wetten auf geopolitische Ereignisse wie die Festnahme von Maduro 400.000 Dollar Gewinn erzielt hatten, greift der US-Kongress hart durch. Onlinewettbörsen für weltkrisenbezogene Ereignisse werden künftig strikt reguliert."
+      "headline": "Tesla liefert erste Cybercabs aus",
+      "summary": "Tesla hat das erste steuer- und pedal_lose Robotaxi an einen Privatkunden ausgeliefert. Dies geschieht trotz laufender behördlicher Untersuchungen zur Einhaltung aktueller Sicherheitsstandards."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Roblox zahlt 75 Millionen Dollar nach Kinderschutz-Klage",
-      "summary": "Die Online-Plattform Roblox hat sich in Texas auf einen Millionenvergleich geeinigt, um Vorwürfe bezüglich mangelnder Kindersicherheit beizulegen. Das Unternehmen muss nun seine Sicherheitsvorkehrungen gegen Online-Gefahren grundlegend verschärfen."
+      "headline": "Niederländisches Gericht verbietet Meta-Brillen",
+      "summary": "Ein Gericht in den Niederlanden hat den Verkauf von internetverbundenen Meta-Brillen wegen Datenschutzverletzungen untersagt. Nutzer können sich dort vor dauerhaften Videoaufzeichnungen im öffentlichen Raum nicht opt-out entziehen."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "KI-Infrastruktur: Palo Alto Networks kauft Terra Security",
-      "summary": "Um Unternehmen im Zeitalter automatisierter Cyberangriffe zu schützen, übernimmt Palo Alto Networks den Sicherheitspezialisten Terra Security. Hintergrund ist ein massiver Anstieg KI-gesteuerter Hackerangriffe, die Schwachstellen in Rekordzeit ausnutzen."
+      "headline": "Europäische Unicorns verzeichnen Rekordjahr 2026",
+      "summary": "Im Jahr 2026 entstanden in Europa 57 neue Unicorns, was statistisch mehr als einem neuen Milliarden-Startup pro Woche entspricht. Der europäische Venture-Capital-Markt zeigt sich trotz globaler Krisen resilient im Tech-Sektor."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "IoT für Haustiere: Maven Pet kombiniert Vital-Tracker mit Chatbot",
-      "summary": "Das Startup Maven Pet transformiert herkömmliche Haustierhalsbänder in smarte Fitness-Tracker mit integrierter KI-Analyse. Damit erhalten Tierhalter detaillierte Einblicke in die Gesundheitsdaten ihrer Vierbeiner."
+      "headline": "Celonis demonstriert Stärke deutscher Tech-Startups",
+      "summary": "Das Münchner Unicorn Celonis revolutioniert mit KI die Arbeitswelt und expandiert stark in neue Anwendungsbereiche wie die Polizeiarbeit. Es gilt als Vorzeigeprojekt für die Skalierungsfähigkeit europäischer Software-Gründungen."
     }
   ],
   "learning": {
-    "topic": "Das Bretton-Woods-System",
-    "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Das 1944 geschaffene Bretton-Woods-Abkommen band westliche Währungen an den US-Dollar, der seinerseits zu einem festen Kurs an Gold gekoppelt war.",
-    "details": "Um nach dem Zweiten Weltkrieg das globale Finanzsystem zu stabilisieren und protektionistische Währungskriege zu verhindern, schufen 44 Staaten ein System fester Wechselkurse. Der US-Dollar fungierte als globale Ankerwährung und konnte von Zentralbanken jederzeit gegen Gold eingetauscht werden. Als die USA in den 1960er Jahren durch das Vietnamkriegs-Defizit und steigende Inflation immer mehr Dollars in den Umlauf brachten, geriet die Golddeckung massiv unter Druck. Dies gipfelte 1971 im 'Nixon-Shock', bei dem die Einlöslichkeit des Dollars in Gold endgültig ausgesetzt wurde und das heutige System frei schwankender Wechselkurse entstand.",
-    "takeaway": "Bretton Woods legte den Grundstein für moderne internationale Institutionen wie den IWF und die Weltbank, zeigt aber auch, dass starre Währungskopplungen ohne disziplinierte Fiskalpolitik unhaltbar sind."
+    "topic": "Das Short Squeeze",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Ein Short Squeeze beschreibt eine plötzliche Kursrallye bei stark leerverkauften Aktien, die Short-Seller zum überstürzten Rückkauf zwingt.",
+    "details": "Spekulanten (Short-Seller) leihen sich Aktien, verkaufen sie sofort in der Hoffnung auf sinkende Kurse, um sie später billiger zurückzugeben. Steigt der Kurs stattdessen unerwartet stark an – oft angetrieben durch positive Nachrichten oder kooperierende Käufer (Retail-Hype) –, drohen den Verkäufern unbegrenzte Verluste. Um ihre Positionen zu schließen, müssen sie die Aktien massiv am Markt zurückkaufen, was den Preis durch diesen zusätzlichen Nachfrageschub weiter explosionsartig nach oben treibt.",
+    "takeaway": "Halte bei stark geshorteten Titeln immer ein Auge auf das 'Short Interest'; unerwartete Katalysatoren können eine steile Aufwärtsspirale auslösen."
   }
 }
