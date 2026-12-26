@@ -3,55 +3,55 @@
     {
       "tag": "POLITIK & GLOBAL",
       "headline": "Handelsstreit: USA und China verlängern Stillhalteabkommen",
-      "summary": "Die USA und China haben ihr umstrittenes Stillhalteabkommen im Handelsstreit um weitere sechs Monate verlängert. Damit bleiben akute Zollausweitungen vorerst aus, während die globalen Lieferketten etwas aufatmen können."
+      "summary": "Die USA und China haben ihr bisheriges Stillhalteabkommen im Handelsstreit um weitere sechs Monate verlängert. Damit werden drohende neue Zölle vorerst abgewendet, was für kurzfristige Beruhigung an den globalen Märkten sorgt."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Russland greift nach Waffenruhe Kiew an",
-      "summary": "Nach dem Auslaufen der befristeten Weihnachts-Waffenruhe hat Russland Kiew erneut mit Raketen angegriffen. Die geopolitischen Spannungen belasten weiterhin die Region und die internationale Sicherheitslage."
+      "headline": "Machtprobe im Irak: Kataib Hisbollah droht US-Botschaft",
+      "summary": "Die irakische Regierung versucht, bewaffnete Milizen im Land zu entwaffnen, was zu massiven Spannungen führt. Die mächtige Kataib Hisbollah droht als Reaktion mit Angriffen auf die US-Botschaft."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Palo Alto Networks übernimmt Terra Security",
-      "summary": "Palo Alto Networks kauft Terra Security, um Unternehmen im Bereich der KI-Sicherheit zu stärken. Große strategische Übernahmen in diesem Sektor spiegeln den wachsenden Konsolidierungsdruck wider."
+      "headline": "Industrie-Rochade: Peter Spuhler übernimmt Klingelnberg",
+      "summary": "Der Schweizer Großindustrielle Peter Spuhler steigt gemeinsam mit Investoren beim kriselnden Maschinenbauer Klingelnberg ein. Das Traditionsunternehmen leidet stark unter der anhaltenden Krise der europäischen Automobilindustrie."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Schweizer Uhrenindustrie: Maurice Lacroix verkauft",
-      "summary": "Nach elf Jahren Suche wurde die Uhrenmarke Maurice Lacroix für 17 Millionen an die Türkei verkauft. Dies gilt als weiteres warnendes Signal für die Schweizer Uhrenindustrie unter veränderten Marktbedingungen."
+      "headline": "Uhrenindustrie im Umbruch: Maurice Lacroix verkauft",
+      "summary": "Nach elfjähriger Suche hat der Zürcher Handelskonzern DKSH die Uhrenmarke Maurice Lacroix für 17 Millionen an die Türkei verkauft. Das neue Eigentum will das wichtige 'Swiss-made'-Image des Traditionsbetriebs erhalten."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Tesla liefert erste Cybercabs aus",
-      "summary": "Tesla hat das erste steuer- und pedal_lose Robotaxi an einen Privatkunden ausgeliefert. Dies geschieht trotz laufender behördlicher Untersuchungen zur Einhaltung aktueller Sicherheitsstandards."
+      "headline": "Meta-Datenbrillen in den Niederlanden verboten",
+      "summary": "Ein Gericht in den Niederlanden hat den Verkauf von Meta-Datenbrillen wegen schwerwiegender Bedenken bezüglich der Privatsphäre untersagt. Nutzer können dort nicht opt-out von permanenten Aufnahmen im öffentlichen Raum widersprechen."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Niederländisches Gericht verbietet Meta-Brillen",
-      "summary": "Ein Gericht in den Niederlanden hat den Verkauf von internetverbundenen Meta-Brillen wegen Datenschutzverletzungen untersagt. Nutzer können sich dort vor dauerhaften Videoaufzeichnungen im öffentlichen Raum nicht opt-out entziehen."
+      "headline": "Roblox zahlt 75 Millionen Dollar in Kinderschutz-Vergleich",
+      "summary": "Die Online-Plattform Roblox hat sich in einem Rechtsstreit in Texas mit einer Zahlung von 75 Millionen Dollar geeinigt. Das Unternehmen muss nun strengere Sicherheitsvorkehrungen gegen Online-Gefahren für Minderjährige umsetzen."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Europäische Unicorns verzeichnen Rekordjahr 2026",
-      "summary": "Im Jahr 2026 entstanden in Europa 57 neue Unicorns, was statistisch mehr als einem neuen Milliarden-Startup pro Woche entspricht. Der europäische Venture-Capital-Markt zeigt sich trotz globaler Krisen resilient im Tech-Sektor."
+      "headline": "Europäischer Unicorn-Boom: 57 neue Einhörner im Jahr 2026",
+      "summary": "Europa hat im abgelaufenen Jahr 2026 beachtliche 57 neue Tech-Startups mit einer Bewertung von über einer Milliarde Dollar hervorgebracht. Das entspricht einer Rate von mehr als einem neuen Unicorn pro Woche."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Celonis demonstriert Stärke deutscher Tech-Startups",
-      "summary": "Das Münchner Unicorn Celonis revolutioniert mit KI die Arbeitswelt und expandiert stark in neue Anwendungsbereiche wie die Polizeiarbeit. Es gilt als Vorzeigeprojekt für die Skalierungsfähigkeit europäischer Software-Gründungen."
+      "headline": "Münchner KI-Schwergewicht Celonis expandiert",
+      "summary": "Das deutsche Startup Celonis will mit seiner Prozess-Mining-KI beweisen, dass europäische Tech-Firmen international mithalten können. Das Unternehmen weitet seine Anwendungen von der Industrie nun auch auf staatliche Sicherheitsbehörden aus."
     }
   ],
   "learning": {
-    "topic": "Das Short Squeeze",
-    "category": "Finanzprodukte verständlich erklärt",
-    "concept": "Ein Short Squeeze beschreibt eine plötzliche Kursrallye bei stark leerverkauften Aktien, die Short-Seller zum überstürzten Rückkauf zwingt.",
-    "details": "Spekulanten (Short-Seller) leihen sich Aktien, verkaufen sie sofort in der Hoffnung auf sinkende Kurse, um sie später billiger zurückzugeben. Steigt der Kurs stattdessen unerwartet stark an – oft angetrieben durch positive Nachrichten oder kooperierende Käufer (Retail-Hype) –, drohen den Verkäufern unbegrenzte Verluste. Um ihre Positionen zu schließen, müssen sie die Aktien massiv am Markt zurückkaufen, was den Preis durch diesen zusätzlichen Nachfrageschub weiter explosionsartig nach oben treibt.",
-    "takeaway": "Halte bei stark geshorteten Titeln immer ein Auge auf das 'Short Interest'; unerwartete Katalysatoren können eine steile Aufwärtsspirale auslösen."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Unterscheidung zwischen dem Wert eines Startups vor und nach einer frischen Kapitalspritze bestimmt direkt die prozentuale Verwässerung der Altgesellschafter.",
+    "details": "Bei einer Finanzierungsrunde beschreibt die 'Pre-Money-Bewertung' den Unternehmenswert, bevor das frische Geld auf das Firmenkonto fließt. Addiert man das Investment (die Investitionssumme) hinzu, erhält man die 'Post-Money-Bewertung'. Für Gründer und Investoren ist dies essenziell, da der prozentuale Anteil, den das Startup für das frische Kapital abgeben muss, exakt durch das Verhältnis von Investment zu Post-Money-Bewertung definiert ist.",
+    "takeaway": "Achte bei VC-Deals immer darauf, ob eine genannte Bewertung Pre- oder Post-Money ist – ein Fehler hierbei verzerrt die tatsächlichen Eigentumsverhältnisse im Cap Table massiv."
   }
 }
