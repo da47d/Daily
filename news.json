@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Handelsstreit: USA und China verlängern Stillhalteabkommen",
-      "summary": "Die USA und China haben ihr bisheriges Stillhalteabkommen im Handelsstreit um weitere sechs Monate verlängert. Damit werden drohende neue Zölle vorerst abgewendet, was für kurzfristige Beruhigung an den globalen Märkten sorgt."
+      "headline": "Machtprobe im Irak und Drohung gegen US-Botschaft",
+      "summary": "Die irakische Regierung will bewaffnete Milizen im Land entwaffnen, was die Konflikte massiv verschärft. Die mächtige Kataib Hisbollah droht infolgedessen mit gezielten Angriffen auf die US-Botschaft."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Machtprobe im Irak: Kataib Hisbollah droht US-Botschaft",
-      "summary": "Die irakische Regierung versucht, bewaffnete Milizen im Land zu entwaffnen, was zu massiven Spannungen führt. Die mächtige Kataib Hisbollah droht als Reaktion mit Angriffen auf die US-Botschaft."
+      "headline": "US-Regierung erhöht Druck auf Kuba durch Truppenverlegung",
+      "summary": "Mit der Verlegung von Tankflugzeugen und Kriegsschiffen nahe Kuba verschärft Washington die geopolitische Lage in der Region. Während die Regierung Entschlossenheit zeigt, warnen amerikanische Demokraten vor einem militärischen Einsatz."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Industrie-Rochade: Peter Spuhler übernimmt Klingelnberg",
-      "summary": "Der Schweizer Großindustrielle Peter Spuhler steigt gemeinsam mit Investoren beim kriselnden Maschinenbauer Klingelnberg ein. Das Traditionsunternehmen leidet stark unter der anhaltenden Krise der europäischen Automobilindustrie."
+      "headline": "Aktienrally soll laut führenden Banken auch 2027 anhalten",
+      "summary": "Aktionäre können sich nach Einschätzung großer Finanzinstitute auf ein weiteres starkes Marktjahr einstellen. Als globaler sicherer Hafen für unruhige Marktphasen wird dabei vor allem die Schweiz gehandelt."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Uhrenindustrie im Umbruch: Maurice Lacroix verkauft",
-      "summary": "Nach elfjähriger Suche hat der Zürcher Handelskonzern DKSH die Uhrenmarke Maurice Lacroix für 17 Millionen an die Türkei verkauft. Das neue Eigentum will das wichtige 'Swiss-made'-Image des Traditionsbetriebs erhalten."
+      "headline": "VW gerät zwischen die Fronten von US-Sanktionen und China-Konkurrenz",
+      "summary": "Die weltweite Autowelt spaltet sich zunehmend in eine westliche und eine chinesische Hemisphäre auf. Volkswagen reagiert auf diesen Druck, während Experten bereits über eine mögliche Aufspaltung des Konzerns spekulieren."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Meta-Datenbrillen in den Niederlanden verboten",
-      "summary": "Ein Gericht in den Niederlanden hat den Verkauf von Meta-Datenbrillen wegen schwerwiegender Bedenken bezüglich der Privatsphäre untersagt. Nutzer können dort nicht opt-out von permanenten Aufnahmen im öffentlichen Raum widersprechen."
+      "headline": "Meta-Gründer Mark Zuckerberg schlägt Konkurrenz im KI-Wettrennen",
+      "summary": "Trotz hochkarätiger Konkurrenz wie Elon Musk und Sam Altman positioniert sich Meta im globalen KI-Markt an der Spitze. Mit dem Modell Jolly beweist das Unternehmen, dass nicht immer die komplexeste Technologie für den Sieg nötig ist."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Roblox zahlt 75 Millionen Dollar in Kinderschutz-Vergleich",
-      "summary": "Die Online-Plattform Roblox hat sich in einem Rechtsstreit in Texas mit einer Zahlung von 75 Millionen Dollar geeinigt. Das Unternehmen muss nun strengere Sicherheitsvorkehrungen gegen Online-Gefahren für Minderjährige umsetzen."
+      "headline": "Roblox zahlt 75 Millionen US-Dollar in Kinderschutzklage",
+      "summary": "Die Online-Plattform lenkt im Rechtsstreit in Texas ein und muss drastische Änderungen zur Sicherheit Minderjähriger umsetzen. Das Unternehmen reagiert damit auf schwere Vorwürfe bezüglich mangelnder Kontrollen vor Online-Gefahren."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Europäischer Unicorn-Boom: 57 neue Einhörner im Jahr 2026",
-      "summary": "Europa hat im abgelaufenen Jahr 2026 beachtliche 57 neue Tech-Startups mit einer Bewertung von über einer Milliarde Dollar hervorgebracht. Das entspricht einer Rate von mehr als einem neuen Unicorn pro Woche."
+      "headline": "Starke europäische Unicorn-Bilanz im Jahr 2026",
+      "summary": "Im Laufe des Jahres 2026 wurden in Europa 57 neue Startups mit einer Bewertung von über einer Milliarde Dollar geboren. Das entspricht einem Schnitt von mehr als einem neuen Einhorn pro Woche."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Münchner KI-Schwergewicht Celonis expandiert",
-      "summary": "Das deutsche Startup Celonis will mit seiner Prozess-Mining-KI beweisen, dass europäische Tech-Firmen international mithalten können. Das Unternehmen weitet seine Anwendungen von der Industrie nun auch auf staatliche Sicherheitsbehörden aus."
+      "headline": "TechCrunch Disrupt Startup Battlefield kürt Top-Startups",
+      "summary": "Der renommierte Pitch-Contest hat seine herausragendsten Neugründungen aus den Bereichen Agtech, Clean Tech sowie Automobil- und Raumfahrttechnologie bekannt gegeben. Die ausgewählten Unternehmen repräsentieren die Innovationskraft der nächsten Startup-Generation."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Unterscheidung zwischen dem Wert eines Startups vor und nach einer frischen Kapitalspritze bestimmt direkt die prozentuale Verwässerung der Altgesellschafter.",
-    "details": "Bei einer Finanzierungsrunde beschreibt die 'Pre-Money-Bewertung' den Unternehmenswert, bevor das frische Geld auf das Firmenkonto fließt. Addiert man das Investment (die Investitionssumme) hinzu, erhält man die 'Post-Money-Bewertung'. Für Gründer und Investoren ist dies essenziell, da der prozentuale Anteil, den das Startup für das frische Kapital abgeben muss, exakt durch das Verhältnis von Investment zu Post-Money-Bewertung definiert ist.",
-    "takeaway": "Achte bei VC-Deals immer darauf, ob eine genannte Bewertung Pre- oder Post-Money ist – ein Fehler hierbei verzerrt die tatsächlichen Eigentumsverhältnisse im Cap Table massiv."
+    "topic": "Das Black-Swan-Konzept",
+    "category": "Historische Finanzereignisse & Krisen",
+    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, oft weltverändernden Konsequenzen.",
+    "details": "Der Begriff wurde durch den Autor Nassim Nicholas Taleb geprägt und beschreibt Phänomene, die im Nachhinein oft als logisch erklärt werden, vor ihrem Eintreten jedoch völlig außerhalb der statistischen Norm lagen. An den Finanzmärkten führen solche Schockereignisse – wie die Finanzkrise 2008 oder unvorhergesehene geopolitische Eskalationen – regelmäßig zu abrupten Liquiditätsengpässen und dem Zusammenbruch gängiger Risikomodelle, da Standard-Wahrscheinlichkeitsrechnungen versagen.",
+    "takeaway": "Verlasse dich bei der Portfolio-Konstruktion niemals blind auf historische Daten, sondern baue stets Puffer für das Unvorhersehbare ein."
   }
 }
