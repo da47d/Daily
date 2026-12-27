@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Machtprobe im Irak und Drohung gegen US-Botschaft",
-      "summary": "Die irakische Regierung will bewaffnete Milizen im Land entwaffnen, was die Konflikte massiv verschärft. Die mächtige Kataib Hisbollah droht infolgedessen mit gezielten Angriffen auf die US-Botschaft."
+      "headline": "Serbische Präsidentenwahl: Reform-Kandidat Saicic vorn",
+      "summary": "Nach dem Parlaments triumph der Studentenliste hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen. Damit steht Serbien vor einem politischen Machtwechsel nach Jahren unter Langzeitmachthaber Vucic."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "US-Regierung erhöht Druck auf Kuba durch Truppenverlegung",
-      "summary": "Mit der Verlegung von Tankflugzeugen und Kriegsschiffen nahe Kuba verschärft Washington die geopolitische Lage in der Region. Während die Regierung Entschlossenheit zeigt, warnen amerikanische Demokraten vor einem militärischen Einsatz."
+      "headline": "VW im geopolitischen Spannungsfeld zwischen USA und China",
+      "summary": "Drohende US-Sanktionen und die starke Konkurrenz in China zwingen Europas größten Autobauer zum Handeln. Die Spaltung der globalen Märkte in zwei Hemisphären setzt den Konzern massiv unter Druck."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Aktienrally soll laut führenden Banken auch 2027 anhalten",
-      "summary": "Aktionäre können sich nach Einschätzung großer Finanzinstitute auf ein weiteres starkes Marktjahr einstellen. Als globaler sicherer Hafen für unruhige Marktphasen wird dabei vor allem die Schweiz gehandelt."
+      "headline": "Industrie unter Druck: Jeder vierte Betrieb streicht Stellen",
+      "summary": "Hohe Energiekosten und ausufernde Bürokratie belasten die deutsche Industrie massiv, weshalb Investitionen ins Ausland abwandern. Lediglich neue Impulse durch Künstliche Intelligenz und Start-ups sorgen vereinzelt für Hoffnung."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "VW gerät zwischen die Fronten von US-Sanktionen und China-Konkurrenz",
-      "summary": "Die weltweite Autowelt spaltet sich zunehmend in eine westliche und eine chinesische Hemisphäre auf. Volkswagen reagiert auf diesen Druck, während Experten bereits über eine mögliche Aufspaltung des Konzerns spekulieren."
+      "headline": "Aktienrally soll laut Analysten auch 2027 anhalten",
+      "summary": "Führende Banken prognostizieren für das Jahr 2027 weiter steigende Kurse für Aktionäre. Als sicherer Hafen für volatile Phasen gilt dabei traditionell der Schweizer Markt."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Meta-Gründer Mark Zuckerberg schlägt Konkurrenz im KI-Wettrennen",
-      "summary": "Trotz hochkarätiger Konkurrenz wie Elon Musk und Sam Altman positioniert sich Meta im globalen KI-Markt an der Spitze. Mit dem Modell Jolly beweist das Unternehmen, dass nicht immer die komplexeste Technologie für den Sieg nötig ist."
+      "headline": "Meta im globalen KI-Wettrennen auf dem Vormarsch",
+      "summary": "Meta-Gründer Mark Zuckerberg setzt sich im harten KI-Wettlauf gegen Konkurrenten wie Elon Musk und Sam Altman durch. Dabei zeigt sich, dass nicht zwingend das technisch fortschrittlichste Modell zum Marktsieg führt."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Roblox zahlt 75 Millionen US-Dollar in Kinderschutzklage",
-      "summary": "Die Online-Plattform lenkt im Rechtsstreit in Texas ein und muss drastische Änderungen zur Sicherheit Minderjähriger umsetzen. Das Unternehmen reagiert damit auf schwere Vorwürfe bezüglich mangelnder Kontrollen vor Online-Gefahren."
+      "headline": "Cyberangriffe zwingen Banken und Finanzmärkte zu Höchstalarm",
+      "summary": "KI-gestützte Hacks und Sicherheitsvorfälle weltweit erhöhen zum Jahresende das Risiko für Finanzinstitute. Experten raten angesichts drohender digitaler Ausfälle zu erhöhter Wachsamkeit und Liquiditätsreserven."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Starke europäische Unicorn-Bilanz im Jahr 2026",
-      "summary": "Im Laufe des Jahres 2026 wurden in Europa 57 neue Startups mit einer Bewertung von über einer Milliarde Dollar geboren. Das entspricht einem Schnitt von mehr als einem neuen Einhorn pro Woche."
+      "headline": "TechCrunch Disrupt Startup Battlefield zeigt Top-Talente",
+      "summary": "Das renommierte Format hat seine besten Auswahlen im Bereich Consumer, Health und Clean Tech bekannt gegeben. Diese jungen Unternehmen prägen kommende Innovations- und Finanzierungsrunden."
     },
     {
-      "tag": "STARTUPS & VC",
-      "headline": "TechCrunch Disrupt Startup Battlefield kürt Top-Startups",
-      "summary": "Der renommierte Pitch-Contest hat seine herausragendsten Neugründungen aus den Bereichen Agtech, Clean Tech sowie Automobil- und Raumfahrttechnologie bekannt gegeben. Die ausgewählten Unternehmen repräsentieren die Innovationskraft der nächsten Startup-Generation."
+      "tag": "VC & TECH",
+      "headline": "Europäischer VC-Markt blickt auf starkes Einhorn-Jahr",
+      "summary": "Im Jahr 2026 wurden in Europa 57 neue Einhörner geboren, was einem Schnitt von mehr als einem neuen Milliarden-Startup pro Woche entspricht. Dies zeigt die anhaltende Reife des europäischen Tech-Ökosystems trotz schwieriger makroökonomischer Bedingungen."
     }
   ],
   "learning": {
-    "topic": "Das Black-Swan-Konzept",
-    "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Ein Schwarzer Schwan bezeichnet ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, oft weltverändernden Konsequenzen.",
-    "details": "Der Begriff wurde durch den Autor Nassim Nicholas Taleb geprägt und beschreibt Phänomene, die im Nachhinein oft als logisch erklärt werden, vor ihrem Eintreten jedoch völlig außerhalb der statistischen Norm lagen. An den Finanzmärkten führen solche Schockereignisse – wie die Finanzkrise 2008 oder unvorhergesehene geopolitische Eskalationen – regelmäßig zu abrupten Liquiditätsengpässen und dem Zusammenbruch gängiger Risikomodelle, da Standard-Wahrscheinlichkeitsrechnungen versagen.",
-    "takeaway": "Verlasse dich bei der Portfolio-Konstruktion niemals blind auf historische Daten, sondern baue stets Puffer für das Unvorhersehbare ein."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Unterscheidung zwischen der Unternehmensbewertung vor und nach einer neuen Finanzierungsrunde bestimmt direkt den Verwässerungseffekte für Altgesellschafter.",
+    "details": "Die Pre-Money-Bewertung ist der vereinbarte Wert des Startups vor dem frischen Investment. Addiert man das investierte Kapital (Investment Size) hinzu, erhält man die Post-Money-Bewertung. Für Gründer ist dieser Unterschied essenziell, da der prozentuale Anteil, den neue Investoren für ihr Geld erhalten, exakt auf Basis der Post-Money-Bewertung berechnet wird. Ein Fehler bei dieser Unterscheidung führt bei Cap-Table-Berechnungen sofort zu falschen Beteiligungsverhältnissen.",
+    "takeaway": "Merke: Post-Money equals Pre-Money plus Investment. Wer die Verwässerung in einer Runde berechnen will, teilt das Investment immer durch die Post-Money-Bewertung."
   }
 }
