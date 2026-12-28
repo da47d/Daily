@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Serbische Präsidentenwahl: Reform-Kandidat Saicic vorn",
-      "summary": "Nach dem Parlaments triumph der Studentenliste hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen. Damit steht Serbien vor einem politischen Machtwechsel nach Jahren unter Langzeitmachthaber Vucic."
+      "headline": "US-Angriff auf Kuba verschärft geopolitische Spannungen",
+      "summary": "Nach einem US-Militärschlag hat Kuba die diplomatischen Beziehungen abgebrochen, während die Bundesregierung einen möglichen Völkerrechtsverstoß bezweifelt. An den Finanzmärkten geraten durch die Eskalation vor allem Kryptowährungen unter Druck."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "VW im geopolitischen Spannungsfeld zwischen USA und China",
-      "summary": "Drohende US-Sanktionen und die starke Konkurrenz in China zwingen Europas größten Autobauer zum Handeln. Die Spaltung der globalen Märkte in zwei Hemisphären setzt den Konzern massiv unter Druck."
+      "headline": "Warnung vor Chip-Exportkontrollen für Taiwan",
+      "summary": "Ein Bericht legt nahe, dass US-Präsident Trump die Republikaner vor neuen Exportbeschränkungen für Halbleiter gewarnt hat. Solche Maßnahmen könnten einen Konflikt um Taiwan und globale wirtschaftliche Verwerfungen drastisch wahrscheinlicher machen."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Industrie unter Druck: Jeder vierte Betrieb streicht Stellen",
-      "summary": "Hohe Energiekosten und ausufernde Bürokratie belasten die deutsche Industrie massiv, weshalb Investitionen ins Ausland abwandern. Lediglich neue Impulse durch Künstliche Intelligenz und Start-ups sorgen vereinzelt für Hoffnung."
+      "headline": "Notenbanken unter Zugzwang durch Preisdynamik",
+      "summary": "Trotz stabiler Leitzinsen zeigt eine neue Forschungsarbeit, dass Zentralbanken angesichts schnellerer Preisänderungen rascher auf Inflation reagieren müssen. Die Schweizerische Nationalbank beließ ihren Satz zuletzt zwar bei null, die Debatte über geldpolitische Agilität wächst jedoch."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Aktienrally soll laut Analysten auch 2027 anhalten",
-      "summary": "Führende Banken prognostizieren für das Jahr 2027 weiter steigende Kurse für Aktionäre. Als sicherer Hafen für volatile Phasen gilt dabei traditionell der Schweizer Markt."
+      "headline": "Volkswagen im Spannungsfeld der Supermächte",
+      "summary": "Drohende US-Sanktionen und starke chinesische Konkurrenz spalten die Automobilwelt in zwei Hemisphären. Europas größter Autobauer muss sich auf diese geopolitische und wirtschaftliche Spaltung strategisch einstellen."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Meta im globalen KI-Wettrennen auf dem Vormarsch",
-      "summary": "Meta-Gründer Mark Zuckerberg setzt sich im harten KI-Wettlauf gegen Konkurrenten wie Elon Musk und Sam Altman durch. Dabei zeigt sich, dass nicht zwingend das technisch fortschrittlichste Modell zum Marktsieg führt."
+      "headline": "Meta triumphiert im globalen KI-Wettrennen",
+      "summary": "Mark Zuckerberg schlägt Branchengrößen wie Elon Musk und Sam Altman, indem er auf pragmatische Modelle setzt, statt das technisch absolut beste System zu entwickeln. Damit dominiert Meta weiterhin die Schlagzeilen der Tech-Welt."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Cyberangriffe zwingen Banken und Finanzmärkte zu Höchstalarm",
-      "summary": "KI-gestützte Hacks und Sicherheitsvorfälle weltweit erhöhen zum Jahresende das Risiko für Finanzinstitute. Experten raten angesichts drohender digitaler Ausfälle zu erhöhter Wachsamkeit und Liquiditätsreserven."
+      "headline": "Cyberangriffe und KI-gestützte Hacks bedrohen Banken",
+      "summary": "Zunehmende Cyberkrisen und KI-unterstützte Angriffe auf Finanzdienstleister und den Zahlungsverkehr in Asien alarmieren die globale IT-Sicherheit. Experten raten Verbrauchern und Unternehmen zu erhöhter Wachsamkeit bei digitalen Transaktionen."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "TechCrunch Disrupt Startup Battlefield zeigt Top-Talente",
-      "summary": "Das renommierte Format hat seine besten Auswahlen im Bereich Consumer, Health und Clean Tech bekannt gegeben. Diese jungen Unternehmen prägen kommende Innovations- und Finanzierungsrunden."
+      "headline": "TechCrunch stellt Top-Startups aus Disrupt Battlefield vor",
+      "summary": "Die jährliche Auswahl der führenden Startups hebt innovative Unternehmen aus den Bereichen Cybersecurity, Legal Tech und Compliance hervor. Diese Firmen prägen den aktuellen Fokus von Venture-Capital-Investoren."
     },
     {
-      "tag": "VC & TECH",
-      "headline": "Europäischer VC-Markt blickt auf starkes Einhorn-Jahr",
-      "summary": "Im Jahr 2026 wurden in Europa 57 neue Einhörner geboren, was einem Schnitt von mehr als einem neuen Milliarden-Startup pro Woche entspricht. Dies zeigt die anhaltende Reife des europäischen Tech-Ökosystems trotz schwieriger makroökonomischer Bedingungen."
+      "tag": "STARTUPS & VC",
+      "headline": "Erfolgreiches Jahr für Energispeicher-Startups",
+      "summary": "Nach einem starken Jahr 2026 blickt der Markt für neue Energispeichertechnologien jenseits klassischer Lithium-Ionen-Batterien optimistisch in die Zukunft. Venture-Capital-Geber fokussieren sich zunehmend auf skalierbare Lösungen für die globale Netzinfrastruktur."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Unterscheidung zwischen der Unternehmensbewertung vor und nach einer neuen Finanzierungsrunde bestimmt direkt den Verwässerungseffekte für Altgesellschafter.",
-    "details": "Die Pre-Money-Bewertung ist der vereinbarte Wert des Startups vor dem frischen Investment. Addiert man das investierte Kapital (Investment Size) hinzu, erhält man die Post-Money-Bewertung. Für Gründer ist dieser Unterschied essenziell, da der prozentuale Anteil, den neue Investoren für ihr Geld erhalten, exakt auf Basis der Post-Money-Bewertung berechnet wird. Ein Fehler bei dieser Unterscheidung führt bei Cap-Table-Berechnungen sofort zu falschen Beteiligungsverhältnissen.",
-    "takeaway": "Merke: Post-Money equals Pre-Money plus Investment. Wer die Verwässerung in einer Runde berechnen will, teilt das Investment immer durch die Post-Money-Bewertung."
+    "topic": "Das Black-Swan-Konzept",
+    "category": "Historische Finanzereignisse & Krisen",
+    "concept": "Ein Schwarzer Schwan beschreibt ein extrem unwahrscheinliches, unvorhersehbares Ereignis mit massiven, oft systemweiten Konsequenzen für die Märkte.",
+    "details": "Der Begriff, populär gemacht durch Nassim Nicholas Taleb, bricht mit der klassischen Statistik, die oft normalverteilte Risiken annimmt. Solche Extremereignisse – wie der plötzliche Ausbruch unerwarteter geopolitischer Konflikte oder historische Börsencrashes – lassen sich im Vorfeld nicht mathematisch berechnen, weshalb Portfolios stets gegen fatale Tail-Risken abgesichert werden müssen.",
+    "takeaway": "Verlasse dich bei der Risikoanalyse nie allein auf historische Daten, da die wichtigsten Marktbewegungen oft durch unvorhersehbare Ausnahmesituationen ausgelöst werden."
   }
 }
