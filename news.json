@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Scharfe Kritik an US-Vorgehen auf Kuba",
-      "summary": "Die USA ernten bei einer UN-Sondersitzung heftigen Gegenwind von China und Russland wegen des vermeintlichen Waffenarsenals auf Kuba. Auch London und Berlin distanzieren sich zunehmend von dem Militäreinsatz."
+      "headline": "Ukraine: Heftige Kämpfe vor zweitägiger Waffenruhe",
+      "summary": "Kurz vor einer geplanten 48-stündigen Feuerpause zum Jahreswechsel kam es nochmals zu massiven Angriffen. Parallel dazu führten Russland und die Ukraine einen weiteren Gefangenenaustausch durch."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Regierungsbildung in Spanien und Haushaltsstreit in Italien",
-      "summary": "König Felipe VI. hat den Konservativen Feijóo mit der Regierungsbildung beauftragt. In Italien sorgt derweil Giorgia Melonis geplante Bauamnestie kurz vor Jahresende für heftige politische Empörung."
+      "headline": "Kuba im Fokus: USA drängen auf Regimewechsel",
+      "summary": "Nach militärischen Schlägen verstärken die USA den Druck auf den karibischen Inselstaat. Der geopolitische Konflikt strahlt bereits negativ auf die globale Tourismus- und Kreuzfahrtbranche ab."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "DAX-Jahresendrally verliert an Dynamik",
-      "summary": "Nach sechs Gewinnen in Folge verlief der vorletzte Handelstag des Jahres am deutschen Aktienmarkt verhaltener. Anleger in den USA warten derweil gespannt auf frische Impulse der Notenbank Fed."
+      "headline": "Börsenjahr 2026: Zwischen KI-Hype und Zinsängsten",
+      "summary": "Das abgelaufene Börsenjahr war von geopolitischen Schocks, Inflation und einem Wechselbad der Gefühle in der Tech-Branche geprägt. Vor allem der schwächelnde Euro setzt den Märkten zum Jahresende zu."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Johnson & Johnson strebt Pharmagipfel an",
-      "summary": "Der US-Gesundheitskonzern will im Geschäft mit Krebsmedikamenten massiv expandieren und bis zu 100 Milliarden Dollar Umsatz anvisieren. Damit würde das Unternehmen globale Konkurrenten wie Roche und Novartis deutlich überflügeln."
+      "headline": "Zentralbanken unter Druck: Inflation ändert Spielregeln",
+      "summary": "Schneller wechselnde Preise zwingen Notenbanken wie die SNB zu einem aggressiveren Umdenken. Bankenaufseher raten wegen digitaler Risiken und Cyberangriffen sogar zu privaten Bargeldreserven."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "KI-Boom zementiert US-Börsendominanz",
-      "summary": "Neun der zehn wertvollsten Unternehmen der Welt stammen aus den USA, angetrieben von Tech-Giganten wie Apple, Alphabet und Microsoft. Europa und Deutschland verlieren im globalen KI-Wettlauf hingegen weiter an Anschluss."
+      "headline": "Snap zahlt halbe Milliarde im Jugendschutz-Vergleich",
+      "summary": "Um US-Klagen wegen angeblicher App-Sucht bei Minderjährigen abzuwenden, zahlt Snap bis zu 500 Millionen Dollar. Zudem sollen strengere Plattformregeln eingeführt werden."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Behörden warnen vor Cyberattacken auf Banken",
-      "summary": "Angesichts zunehmender digitaler Bedrohungen raten Bankenaufseher und Behörden in der Euro-Zone zu einer Bargeldreserve für den Notfall. Die Risiken der Digitalisierung verhelfen physischem Geld zu einem überraschenden Comeback."
+      "headline": "Meta triumphiert im globalen KI-Wettrennen",
+      "summary": "Im Wettstreit der Tech-Giganten um künstliche Intelligenz setzt sich Meta-Gründer Mark Zuckerberg laut Branchenbeobachtern gegen die Konkurrenz durch. Dabei setzt das Unternehmen auf pragmatische Skalierung statt auf rein komplexeste Modelle."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Nvidia und Future Ventures setzen auf Deep-Tech",
-      "summary": "Nvidia hat seit 2023 in über 100 KI-Startups investiert, während Future Ventures ihren erfolgreichen Fonds klein hält, um in radikale Innovationen wie Atom-Chips zu investieren. Gleichzeitig schrauben Kernkraft-Startups die Größe ihrer Reaktoren nach oben."
+      "headline": "Humane Robotik: XPeng setzt auf enorme Gewinnmargen",
+      "summary": "Der XPeng-Chef prognostiziert, dass das hauseigene Robotik-Geschäft in wenigen Jahren profitabler als die Automobilsparte sein wird. VCs und Tech-Giganten wie Nvidia investieren massiv in diesen Zukunftssektor."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Humane Robotik vor Automobil-Boom",
-      "summary": "XPeng-Chef Xiaopeng He prognostiziert, dass das hauseigene Robotikgeschäft in drei bis vier Jahren profitabler sein wird als die Automobilsparte. Der Übergang von klassischer Mobilität zu humanoider KI treibt neue Venture-Bewertungen an."
+      "headline": "Future Ventures hält neuen Fonds nach SpaceX-Erfolgen klein",
+      "summary": "Nach lukrativen Exits wie SpaceX halten die Investoren ihren neuen Fonds bewusst limitiert. Das Kapital fließt gezielt in risikoreiche Deep-Tech-Wetten wie atomare Halbleiter."
     }
   ],
   "learning": {
-    "topic": "Das Bretton-Woods-System",
-    "category": "Historische Finanzereignisse & Krisen",
-    "concept": "Ein nach dem Zweiten Weltkrieg geschaffenes Währungssystem, das globale Wechselkurse an den US-Dollar koppelte, welcher seinerseits durch Gold gedeckt war.",
-    "details": "Im Jahr 1944 trafen sich Vertreter von 44 Staaten im US-amerikanischen Bretton Woods, um eine stabile Nachkriegsökonomie zu garantieren und ruinöse Währungskriege zu verhindern. Der US-Dollar wurde zur globalen Leitwährung ernannt, die zum festen Kurs von 35 Dollar je Feinunze in Gold einlösbar war, während alle anderen Währungen feste Wechselkurse zum Dollar hielten. Dieses System brach 1971 zusammen, als US-Präsident Richard Nixon die Goldbindung des Dollars einseitig aussetzte, da die USA den steigenden Goldabfluss nicht mehr decken konnten und der Grundstein für das heutige System frei flottierender Fiat-Währungen gelegt wurde.",
-    "takeaway": "Das Ende von Bretton Woods markierte den Übergang zu modernen, flexiblen Wechselkursen und zeigte, dass rein politische Währungsversprechen ohne physische Deckung langfristig an ökonomische Grenzen stoßen."
+    "topic": "Optionen vs. Optionsscheine (Warrants)",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Optionen und Optionsscheine verbriefen beide das Recht, einen Basiswert zu einem bestimmten Preis zu kaufen oder zu verkaufen, unterscheiden sich jedoch grundlegend in Emittent und Handel.",
+    "details": "Während standardisierte Optionen an regulierten Terminbörsen (wie der Eurex) gehandelt und von der Clearingstelle abgesichert werden, handelt es sich bei Optionsscheinen um Inhaberschuldverschreibungen, die direkt von Banken ausgegeben werden. Das bedeutet für Anleger beim Optionsschein ein zusätzliches Kreditrisiko (Emittentenrisiko), sollte die ausgebende Bank zahlungsunfähig werden. Zudem fließen bei Optionsscheinen über die implizite Volatilität und den Spread oft verdeckte Margen des Emittenten in den Preis ein.",
+    "takeaway": "Im institutionellen Handel dominieren standardisierte Optionen, während Optionsscheine vor allem im Retail-Bereich als Hebelprodukte vertrieben werden – stets mit Blick auf das Emittentenrisiko."
   }
 }
