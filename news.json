@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Ukraine: Heftige Kämpfe vor zweitägiger Waffenruhe",
-      "summary": "Kurz vor einer geplanten 48-stündigen Feuerpause zum Jahreswechsel kam es nochmals zu massiven Angriffen. Parallel dazu führten Russland und die Ukraine einen weiteren Gefangenenaustausch durch."
+      "headline": "Trump setzt Importverbot für chinesische Autos in Kraft",
+      "summary": "Mit der Unterschrift von US-Präsident Trump tritt das umstrittene Importverbot für chinesische Fahrzeuge offiziell in Kraft. China protestiert scharf und wirft den USA harten Protektionismus vor."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Kuba im Fokus: USA drängen auf Regimewechsel",
-      "summary": "Nach militärischen Schlägen verstärken die USA den Druck auf den karibischen Inselstaat. Der geopolitische Konflikt strahlt bereits negativ auf die globale Tourismus- und Kreuzfahrtbranche ab."
+      "headline": "Handelsstreit: Trump verhängt Zoll auf raffiniertes Kupfer",
+      "summary": "Der US-Präsident sorgt mit neuen Zöllen auf raffiniertes Kupfer für weltweite Turbulenzen an den Rohstoffmärkten. Die protektionistischen Maßnahmen verschärfen die internationalen Handelsspannungen."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Börsenjahr 2026: Zwischen KI-Hype und Zinsängsten",
-      "summary": "Das abgelaufene Börsenjahr war von geopolitischen Schocks, Inflation und einem Wechselbad der Gefühle in der Tech-Branche geprägt. Vor allem der schwächelnde Euro setzt den Märkten zum Jahresende zu."
+      "headline": "Der Euro auf Talfahrt: Das französische Malaise belastet die Währung",
+      "summary": "Die europäische Gemeinschaftswährung nähert sich wieder der Parität zum US-Dollar an. Vor den Präsidentschaftswahlen in Frankreich fehlt dem Euro jeglicher Erholungsimpuls."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Zentralbanken unter Druck: Inflation ändert Spielregeln",
-      "summary": "Schneller wechselnde Preise zwingen Notenbanken wie die SNB zu einem aggressiveren Umdenken. Bankenaufseher raten wegen digitaler Risiken und Cyberangriffen sogar zu privaten Bargeldreserven."
+      "headline": "Cyberattacken auf Banken: Behörden empfehlen Bargeldreserven",
+      "summary": "Angesichts steigender digitaler Risiken raten die Bankenaufseher der Euro-Zone zu einem privaten Notgroschen zu Hause. Das Comeback des Bargelds spiegelt die wachsenden Sorgen vor Systemausfällen wider."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Snap zahlt halbe Milliarde im Jugendschutz-Vergleich",
-      "summary": "Um US-Klagen wegen angeblicher App-Sucht bei Minderjährigen abzuwenden, zahlt Snap bis zu 500 Millionen Dollar. Zudem sollen strengere Plattformregeln eingeführt werden."
+      "headline": "Zehn Aktien, die das Börsenjahr 2026 prägten",
+      "summary": "KI-Euphorie und historische Börsengänge bestimmten das Marktplaster im Jahr 2026. Gleichzeitig brachten politische Schocks zahlreiche ehemalige Lieblinge zum Absturz."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Meta triumphiert im globalen KI-Wettrennen",
-      "summary": "Im Wettstreit der Tech-Giganten um künstliche Intelligenz setzt sich Meta-Gründer Mark Zuckerberg laut Branchenbeobachtern gegen die Konkurrenz durch. Dabei setzt das Unternehmen auf pragmatische Skalierung statt auf rein komplexeste Modelle."
+      "headline": "XPeng-Chef: Humanoide Roboter werden profitabler als Autos",
+      "summary": "Der Gründer des Autobauers XPeng prognostiziert, dass die Robotik-Sparte in wenigen Jahren mehr Gewinn als das klassische Autogeschäft abwerfen wird. Die Tech-Branche setzt massiv auf humanoide Automatisierung."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Humane Robotik: XPeng setzt auf enorme Gewinnmargen",
-      "summary": "Der XPeng-Chef prognostiziert, dass das hauseigene Robotik-Geschäft in wenigen Jahren profitabler als die Automobilsparte sein wird. VCs und Tech-Giganten wie Nvidia investieren massiv in diesen Zukunftssektor."
+      "headline": "Future Ventures hält neuen Fonds nach SpaceX-Erfolgen klein",
+      "summary": "Nach massiven Renditen durch Investments in SpaceX planen die Partner einen neuen, kompakten Fonds. Das frische Kapital soll in radikale Deep-Tech-Wetten wie Atome-Chips und universelle Impfstoffe fliessen."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Future Ventures hält neuen Fonds nach SpaceX-Erfolgen klein",
-      "summary": "Nach lukrativen Exits wie SpaceX halten die Investoren ihren neuen Fonds bewusst limitiert. Das Kapital fließt gezielt in risikoreiche Deep-Tech-Wetten wie atomare Halbleiter."
+      "headline": "Nvidias Milliarden-Investments in die Startup-Landschaft",
+      "summary": "Der Halbleiterriese hat seine enormen Gewinne genutzt, um sich an über 100 KI- und Robotik-Startups zu beteiligen. Damit sichert sich Nvidia langfristig strategische Einflussnahmen im zukunftsweisenden Technologiesektor."
     }
   ],
   "learning": {
-    "topic": "Optionen vs. Optionsscheine (Warrants)",
-    "category": "Finanzprodukte verständlich erklärt",
-    "concept": "Optionen und Optionsscheine verbriefen beide das Recht, einen Basiswert zu einem bestimmten Preis zu kaufen oder zu verkaufen, unterscheiden sich jedoch grundlegend in Emittent und Handel.",
-    "details": "Während standardisierte Optionen an regulierten Terminbörsen (wie der Eurex) gehandelt und von der Clearingstelle abgesichert werden, handelt es sich bei Optionsscheinen um Inhaberschuldverschreibungen, die direkt von Banken ausgegeben werden. Das bedeutet für Anleger beim Optionsschein ein zusätzliches Kreditrisiko (Emittentenrisiko), sollte die ausgebende Bank zahlungsunfähig werden. Zudem fließen bei Optionsscheinen über die implizite Volatilität und den Spread oft verdeckte Margen des Emittenten in den Preis ein.",
-    "takeaway": "Im institutionellen Handel dominieren standardisierte Optionen, während Optionsscheine vor allem im Retail-Bereich als Hebelprodukte vertrieben werden – stets mit Blick auf das Emittentenrisiko."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Pre-Money-Bewertung ist der Wert eines Startups vor einer Kapitalerhöhung, während die Post-Money-Bewertung diesen Unternehmenswert exakt um das neu zugeführte Investment erhöht.",
+    "details": "Wenn ein Investor 2 Millionen Euro in ein Startup investiert und die Pre-Money-Bewertung auf 8 Millionen Euro vereinbart wird, ergibt das eine Post-Money-Bewertung von 10 Millionen Euro. Der Investor hält nach dem Deal automatisch exakt 20 Prozent Anteile (2 Mio. geteilt durch 10 Mio.). Gründer müssen diesen Unterschied im Term Sheet zwingend verstehen, um zu kalkulieren, wie stark ihre eigenen Anteile durch die Verwässerung schrumpfen.",
+    "takeaway": "Merke dir die einfache Formel: Post-Money Bewertung = Pre-Money Bewertung + Investmentbetrag. Davon leitet sich direkt die prozentuale Beteiligung des Investors ab."
   }
 }
