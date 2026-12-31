@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Trump setzt Importverbot für chinesische Autos in Kraft",
-      "summary": "Mit der Unterschrift von US-Präsident Trump tritt das umstrittene Importverbot für chinesische Fahrzeuge offiziell in Kraft. China protestiert scharf und wirft den USA harten Protektionismus vor."
+      "headline": "Handelskonflikt: US-Präsident verhängt neue Zölle auf raffiniertes Kupfer",
+      "summary": "Mit seinen umstrittenen protektionistischen Maßnahmen sorgt der amerikanische Präsident weltweit für massive Turbulenzen an den Rohstoffmärkten. Die neuen Zölle treffen globale Lieferketten hart."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Handelsstreit: Trump verhängt Zoll auf raffiniertes Kupfer",
-      "summary": "Der US-Präsident sorgt mit neuen Zöllen auf raffiniertes Kupfer für weltweite Turbulenzen an den Rohstoffmärkten. Die protektionistischen Maßnahmen verschärfen die internationalen Handelsspannungen."
+      "headline": "Eskalation um Kuba: CIA-Bericht widerspricht Washingtons Angriffsbegründung",
+      "summary": "Geheimdienstreihen widerlegen die offizielle Argumentation der US-Regierung, wonach eine unmittelbare Gefahr durch kubanische Drohnen bestanden habe. Der Konflikt droht nun auch die internationale Schifffahrt und den Tourismus zu belasten."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Der Euro auf Talfahrt: Das französische Malaise belastet die Währung",
-      "summary": "Die europäische Gemeinschaftswährung nähert sich wieder der Parität zum US-Dollar an. Vor den Präsidentschaftswahlen in Frankreich fehlt dem Euro jeglicher Erholungsimpuls."
+      "headline": "Schwacher Euro und französisches Malaise belasten europäische Währung",
+      "summary": "Die Gemeinschaftswährung nähert sich bedrohlich wieder der Parität zum US-Dollar an. Vor den anstehenden Präsidentschaftswahlen in Frankreich rechnen Beobachter kaum mit einer kurzfristigen Erholung."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Cyberattacken auf Banken: Behörden empfehlen Bargeldreserven",
-      "summary": "Angesichts steigender digitaler Risiken raten die Bankenaufseher der Euro-Zone zu einem privaten Notgroschen zu Hause. Das Comeback des Bargelds spiegelt die wachsenden Sorgen vor Systemausfällen wider."
+      "headline": "Deutsche Autobauer geraten durch chinesische Konkurrenz massiv unter Druck",
+      "summary": "Hohe Kosten, sinkende Umsätze und der Vormarsch chinesischer Hersteller prägten ein schwieriges Jahr für die Branche. Bis zum Jahr 2030 droht den deutschen Autobauern daher weiterer drastischer Stellenabbau."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Zehn Aktien, die das Börsenjahr 2026 prägten",
-      "summary": "KI-Euphorie und historische Börsengänge bestimmten das Marktplaster im Jahr 2026. Gleichzeitig brachten politische Schocks zahlreiche ehemalige Lieblinge zum Absturz."
+      "headline": "Cyberangriffe auf Banken: Behörden raten zu Bargeldreserven zu Hause",
+      "summary": "Wegen steigender Risiken durch digitale Sabotage und Cyberkriminalität empfehlen Bankenaufseher der Euro-Zone einen privaten Notgroschen. Die Bedrohungslage verhilft physischem Bargeld zu einem unerwarteten Comeback."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "XPeng-Chef: Humanoide Roboter werden profitabler als Autos",
-      "summary": "Der Gründer des Autobauers XPeng prognostiziert, dass die Robotik-Sparte in wenigen Jahren mehr Gewinn als das klassische Autogeschäft abwerfen wird. Die Tech-Branche setzt massiv auf humanoide Automatisierung."
+      "headline": "Energiepreisschock droht: Ende des Tankrabatts sorgt für Zapfsäulen-Ansturm",
+      "summary": "Trotz eines neu eingeführten Spritpreisdeckels treiben das Auslaufen des Tankrabatts und steigende Abgaben die Preise für Benzin und Diesel nach oben. Autofahrer weltweit spüren die Belastungen an den Tankstellen."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "Future Ventures hält neuen Fonds nach SpaceX-Erfolgen klein",
-      "summary": "Nach massiven Renditen durch Investments in SpaceX planen die Partner einen neuen, kompakten Fonds. Das frische Kapital soll in radikale Deep-Tech-Wetten wie Atome-Chips und universelle Impfstoffe fliessen."
+      "headline": "KI-Euphorie treibt globale Märkte: Fast 190 neue Unicorns im Jahr 2026",
+      "summary": "Der anhaltende Boom rund um Künstliche Intelligenz hat im abgelaufenen Jahr ein massives Investor-Frenzy ausgelöst. Monatlich erreichten zahlreiche neue Tech-Startups den begehrten Status als Milliarden-Einhorn."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "Nvidias Milliarden-Investments in die Startup-Landschaft",
-      "summary": "Der Halbleiterriese hat seine enormen Gewinne genutzt, um sich an über 100 KI- und Robotik-Startups zu beteiligen. Damit sichert sich Nvidia langfristig strategische Einflussnahmen im zukunftsweisenden Technologiesektor."
+      "headline": "TechCrunch Disrupt Battlefield küret 2026er Top-Startups in Fintech und Proptech",
+      "summary": "Aus Tausenden Bewerbern wurden die 2026er Selektierten in den Bereichen Fintech, Proptech und Smart Cities bekannt gegeben. Die Liste zeigt, welche jungen Unternehmen das Potenzial haben, etablierte Industrien zu revolutionieren."
     }
   ],
   "learning": {
-    "topic": "Pre-Money vs. Post-Money Bewertung",
-    "category": "Tech & VC Deal-Decoder",
-    "concept": "Die Pre-Money-Bewertung ist der Wert eines Startups vor einer Kapitalerhöhung, während die Post-Money-Bewertung diesen Unternehmenswert exakt um das neu zugeführte Investment erhöht.",
-    "details": "Wenn ein Investor 2 Millionen Euro in ein Startup investiert und die Pre-Money-Bewertung auf 8 Millionen Euro vereinbart wird, ergibt das eine Post-Money-Bewertung von 10 Millionen Euro. Der Investor hält nach dem Deal automatisch exakt 20 Prozent Anteile (2 Mio. geteilt durch 10 Mio.). Gründer müssen diesen Unterschied im Term Sheet zwingend verstehen, um zu kalkulieren, wie stark ihre eigenen Anteile durch die Verwässerung schrumpfen.",
-    "takeaway": "Merke dir die einfache Formel: Post-Money Bewertung = Pre-Money Bewertung + Investmentbetrag. Davon leitet sich direkt die prozentuale Beteiligung des Investors ab."
+    "topic": "Der Short Squeeze",
+    "category": "Finanzprodukte verständlich erklärt",
+    "concept": "Ein Short Squeeze beschreibt eine explosive Kettenreaktion am Aktienmarkt, bei der Spekulanten, die auf fallende Kurse gewettet haben, zum massiven, panikartigen Rückkauf gezwungen werden.",
+    "details": "Wenn Investoren Aktien leerverkauft (short) haben, müssen sie diese irgendwann am Markt zurückkaufen, um sie ihrem Broker zurückzugeben. Steigt der Kurs einer solchen Aktie unerwartet stark an – etwa durch positive Nachrichten oder koordinierten Käuferdruck –, geraten die Leerverkäufer unter enormen Margin-Druck. Um unbegrenzte Verluste zu verhindern, müssen sie sofort Aktien kaufen. Dieser zusätzliche Nachfrageschub treibt den Preis noch weiter nach oben, wodurch wie in einem Schraubstock (Squeeze) immer mehr Short-Seller zur Kapitulation gezwungen werden.",
+    "takeaway": "Hohe Short-Quoten bei Aktien sind ein zweischneidiges Schwert: Sie bergen zwar Potenzial für starke Kurskorrekturen nach unten, können bei unerwarteten Wendungen aber auch einen rasanten, extremen Kursfeuersturm nach oben auslösen."
   }
 }
