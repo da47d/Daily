@@ -2,56 +2,56 @@
   "politics": [
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Handelskonflikt: US-Präsident verhängt neue Zölle auf raffiniertes Kupfer",
-      "summary": "Mit seinen umstrittenen protektionistischen Maßnahmen sorgt der amerikanische Präsident weltweit für massive Turbulenzen an den Rohstoffmärkten. Die neuen Zölle treffen globale Lieferketten hart."
+      "headline": "Handelsstreit eskaliert: USA erhöhen Zölle auf kanadische Autos",
+      "summary": "Die US-Regierung hat die Zölle für Autos aus Kanada drastisch auf 35 Prozent erhöht. Kanada kündigte umgehend Gegenmaßnahmen in dem anhaltenden Handelsstreit an."
     },
     {
       "tag": "POLITIK & GLOBAL",
-      "headline": "Eskalation um Kuba: CIA-Bericht widerspricht Washingtons Angriffsbegründung",
-      "summary": "Geheimdienstreihen widerlegen die offizielle Argumentation der US-Regierung, wonach eine unmittelbare Gefahr durch kubanische Drohnen bestanden habe. Der Konflikt droht nun auch die internationale Schifffahrt und den Tourismus zu belasten."
+      "headline": "Konflikt um Kuba: US-Politik belastet internationale Märkte",
+      "summary": "Die USA verstärken unter Trump ihren Druck auf Kuba und vergleichen das Land mit dem Iran. Dies sorgt für wachsende Unsicherheit in der globalen Schifffahrt und der Tourismusbranche."
     }
   ],
   "macro": [
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Schwacher Euro und französisches Malaise belasten europäische Währung",
-      "summary": "Die Gemeinschaftswährung nähert sich bedrohlich wieder der Parität zum US-Dollar an. Vor den anstehenden Präsidentschaftswahlen in Frankreich rechnen Beobachter kaum mit einer kurzfristigen Erholung."
+      "headline": "Schwacher Euro belastet durch europäische Unsicherheiten",
+      "summary": "Der Euro ist so schwach wie seit zwei Jahren nicht mehr und nähert sich der Parität zum US-Dollar. Vor allem die politischen und wirtschaftlichen Sorgen in Frankreich setzen die Gemeinschaftswährung massiv unter Druck."
     },
     {
       "tag": "MACRO ECONOMY",
-      "headline": "Deutsche Autobauer geraten durch chinesische Konkurrenz massiv unter Druck",
-      "summary": "Hohe Kosten, sinkende Umsätze und der Vormarsch chinesischer Hersteller prägten ein schwieriges Jahr für die Branche. Bis zum Jahr 2030 droht den deutschen Autobauern daher weiterer drastischer Stellenabbau."
+      "headline": "Neuer Mindestlohn in Deutschland auf 14,60 Euro gestiegen",
+      "summary": "Zum Jahreswechsel wurde der gesetzliche Mindestlohn in Deutschland angehoben. Insbesondere der Einzelhandel kritisiert diesen Schritt als zusätzliche Belastung."
     }
   ],
   "buzz": [
     {
       "tag": "TOP STORIES",
-      "headline": "Cyberangriffe auf Banken: Behörden raten zu Bargeldreserven zu Hause",
-      "summary": "Wegen steigender Risiken durch digitale Sabotage und Cyberkriminalität empfehlen Bankenaufseher der Euro-Zone einen privaten Notgroschen. Die Bedrohungslage verhilft physischem Bargeld zu einem unerwarteten Comeback."
+      "headline": "Rekordjahr für Unicorns: Fast 190 neue Startups im Jahr 2026",
+      "summary": "Angetrieben von einer anhaltenden KI-Euphorie hat eine globale Investorenwelle im vergangenen Jahr fast 190 neue Unicorns hervorgebracht. Die enormen Bewertungen spiegeln den technologischen Umbruch wider."
     },
     {
       "tag": "TOP STORIES",
-      "headline": "Energiepreisschock droht: Ende des Tankrabatts sorgt für Zapfsäulen-Ansturm",
-      "summary": "Trotz eines neu eingeführten Spritpreisdeckels treiben das Auslaufen des Tankrabatts und steigende Abgaben die Preise für Benzin und Diesel nach oben. Autofahrer weltweit spüren die Belastungen an den Tankstellen."
+      "headline": "Grossbritannien führt striktes Tabak-Kaufverbot ein",
+      "summary": "Mit einem neuen Gesetz will Großbritannien langfristig eine rauchfreie Gesellschaft schaffen. Jüngere Jahrgänge ab 2009 dürfen ab sofort keine Tabakwaren mehr erwerben."
     }
   ],
   "vc": [
     {
       "tag": "STARTUPS & VC",
-      "headline": "KI-Euphorie treibt globale Märkte: Fast 190 neue Unicorns im Jahr 2026",
-      "summary": "Der anhaltende Boom rund um Künstliche Intelligenz hat im abgelaufenen Jahr ein massives Investor-Frenzy ausgelöst. Monatlich erreichten zahlreiche neue Tech-Startups den begehrten Status als Milliarden-Einhorn."
+      "headline": "SPACs erleben Comeback für Robotik- und Tech-Firmen",
+      "summary": "Special Purpose Acquisition Companies (SPACs) sind als Börsengang-Vehikel zurück. Vor allem aufstrebende Robotik-Unternehmen nutzen diesen Weg für den schnellen Gang an den Kapitalmarkt."
     },
     {
       "tag": "STARTUPS & VC",
-      "headline": "TechCrunch Disrupt Battlefield küret 2026er Top-Startups in Fintech und Proptech",
-      "summary": "Aus Tausenden Bewerbern wurden die 2026er Selektierten in den Bereichen Fintech, Proptech und Smart Cities bekannt gegeben. Die Liste zeigt, welche jungen Unternehmen das Potenzial haben, etablierte Industrien zu revolutionieren."
+      "headline": "US-Regierung sichert sich direkte Startup-Anteile",
+      "summary": "Die FAA beteiligt sich direkt an einem vielversprechenden KI-Startup, das die Optimierung des Flugverkehrs vorantreibt. Solche direkten Staatsbeteiligungen an jungen Technologie-Firmen gewinnen zunehmend an Relevanz."
     }
   ],
   "learning": {
-    "topic": "Der Short Squeeze",
-    "category": "Finanzprodukte verständlich erklärt",
-    "concept": "Ein Short Squeeze beschreibt eine explosive Kettenreaktion am Aktienmarkt, bei der Spekulanten, die auf fallende Kurse gewettet haben, zum massiven, panikartigen Rückkauf gezwungen werden.",
-    "details": "Wenn Investoren Aktien leerverkauft (short) haben, müssen sie diese irgendwann am Markt zurückkaufen, um sie ihrem Broker zurückzugeben. Steigt der Kurs einer solchen Aktie unerwartet stark an – etwa durch positive Nachrichten oder koordinierten Käuferdruck –, geraten die Leerverkäufer unter enormen Margin-Druck. Um unbegrenzte Verluste zu verhindern, müssen sie sofort Aktien kaufen. Dieser zusätzliche Nachfrageschub treibt den Preis noch weiter nach oben, wodurch wie in einem Schraubstock (Squeeze) immer mehr Short-Seller zur Kapitulation gezwungen werden.",
-    "takeaway": "Hohe Short-Quoten bei Aktien sind ein zweischneidiges Schwert: Sie bergen zwar Potenzial für starke Kurskorrekturen nach unten, können bei unerwarteten Wendungen aber auch einen rasanten, extremen Kursfeuersturm nach oben auslösen."
+    "topic": "Pre-Money vs. Post-Money Bewertung",
+    "category": "Tech & VC Deal-Decoder",
+    "concept": "Die Pre-Money-Bewertung beschreibt den Wert eines Startups vor einer neuen Finanzierungsrunde, während die Post-Money-Bewertung das frische Kapital direkt addiert.",
+    "details": "Wenn ein Investor 2 Millionen Euro in ein Startup investiert und die Post-Money-Bewertung bei 10 Millionen Euro liegt, beträgt die Pre-Money-Bewertung exakt 8 Millionen Euro. Der Investor hält nach dem Deal genau 20 Prozent der Anteile (2 Mio. geteilt durch 10 Mio.). Für Gründer ist dieser Unterschied entscheidend, da er bestimmt, wie stark ihre eigenen Anteile durch die Kapitalerhöhung verwässert werden.",
+    "takeaway": "Achte bei Term Sheets immer darauf, ob von Pre- oder Post-Money gesprochen wird, um den tatsächlichen Eigentümeranteil und die Verwässerung exakt zu berechnen."
   }
 }
